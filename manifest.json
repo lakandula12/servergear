@@ -1,10 +1,40 @@
 {
- "version": "ccf60cf13267d493",
+ "version": "8b6f49609fb4fae9",
  "files": [
   {
    "path": "index.html",
-   "sha256": "5b7a2825531762dc4d0dfe67fc849fb6df1b95d367752a3359626aa9571e57d7",
-   "size": 138634
+   "sha256": "12afb96f4b3e57f0c83eeafc5f5d709dd70603c7e2100b97377490ae57de2612",
+   "size": 147874
+  },
+  {
+   "path": "img/ag_aghanim_blessing.png",
+   "sha256": "80d5e9b12909817af1ce92620afc089b47b26d7bf4dfdc59c0084366da570ea3",
+   "size": 739
+  },
+  {
+   "path": "img/ag_aghanim_scepter.png",
+   "sha256": "5f53cd4faf2d94975e4e21c38b84848ff572eda88d68b90fb295f5fe86a4918c",
+   "size": 2915
+  },
+  {
+   "path": "img/ag_aghanim_shard.png",
+   "sha256": "1de7120e8becbc263436907a6595d2b1433db8788ceb3fee1596577b555ca718",
+   "size": 3007
+  },
+  {
+   "path": "img/ag_hero.png",
+   "sha256": "b6d7d3012c66a0808a9676deadbd7f97e02b7bab6d81c0336c3bd5c6a6842eba",
+   "size": 4008
+  },
+  {
+   "path": "img/ag_recipe_scepter.png",
+   "sha256": "54c9e9f460a959aacf131e5ceec1a7adcd1c9540f9bbfa5ae47c08523e97020a",
+   "size": 6862
+  },
+  {
+   "path": "img/ag_recipe_shard.png",
+   "sha256": "9d8207577afe961ec7ea6b6ce9259a8b1ff8647f9479a11b381edbf90a19bb9a",
+   "size": 6649
   },
   {
    "path": "img/dl_app.png",
@@ -683,7 +713,7 @@
   }
  ],
  "app": {
-  "versionCode": 5,
+  "versionCode": 6,
   "url": "https://github.com/lakandula12/servergear/releases/latest"
  }
 }
