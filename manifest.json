@@ -1,10 +1,10 @@
 {
- "version": "85e50f69ddd863ec",
+ "version": "678ef3d347536ef4",
  "files": [
   {
    "path": "index.html",
-   "sha256": "e0ba550bec2cf140619cd0846602eab1c264ac4594c15ab07da4506d327af1e3",
-   "size": 135405
+   "sha256": "3fc563f0a075c45e1035abd6681affb0188cedaca859e874b7838a9ecce9f472",
+   "size": 136380
   },
   {
    "path": "img/dl_app.png",
@@ -475,6 +475,11 @@
    "path": "img/sg_stalker.png",
    "sha256": "f70b0b18b2a0e5bc470974e4757d83777151fafc18437bf8d32249671c5eee88",
    "size": 10130
+  },
+  {
+   "path": "img/sg_undying_aegis.png",
+   "sha256": "86254aba94c5318f551b616e0125f6d392ef621c89f37d11c3845e7b6c8c4ba6",
+   "size": 2711
   },
   {
    "path": "img/sg_warden_axe.png",
