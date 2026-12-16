@@ -1,10 +1,10 @@
 {
- "version": "bdd3817c86e57fa5",
+ "version": "1c1e1f938acb61f2",
  "files": [
   {
    "path": "index.html",
-   "sha256": "0abbe3828ce2c3a9436ea0e99dd6dc531550d3b1632aae9793cda32f68f89496",
-   "size": 157742
+   "sha256": "5ebc6e3aa739db8d1315f8ec38227ca3a8f0f5ecc0573763298c785683830955",
+   "size": 157820
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -13,8 +13,8 @@
   },
   {
    "path": "img/ag_aghanim_scepter.png",
-   "sha256": "5f53cd4faf2d94975e4e21c38b84848ff572eda88d68b90fb295f5fe86a4918c",
-   "size": 2915
+   "sha256": "9cdc476466e6219634288416a592194c0e89c19e7fa72b0399990355ebc10020",
+   "size": 2811
   },
   {
    "path": "img/ag_aghanim_shard.png",
@@ -23,8 +23,8 @@
   },
   {
    "path": "img/ag_hero.png",
-   "sha256": "b6d7d3012c66a0808a9676deadbd7f97e02b7bab6d81c0336c3bd5c6a6842eba",
-   "size": 4008
+   "sha256": "a82f640be1fec3d0836626039b3b3281fd4c680846032802354fa8ccfd5943d5",
+   "size": 3877
   },
   {
    "path": "img/dl_app.png",
@@ -338,8 +338,8 @@
   },
   {
    "path": "img/rc_aghanim_aghanim_scepter.png",
-   "sha256": "9a774dbbd40a9ba290fb1992d33fb3f2cf44bb5ebd7af8935dd04aec3ba80972",
-   "size": 9367
+   "sha256": "641d294e04d878a9ac7f36ac511e8fd6d46a0d42fcb4ca98650bda2fec6972c6",
+   "size": 9197
   },
   {
    "path": "img/rc_aghanim_aghanim_shard.png",
