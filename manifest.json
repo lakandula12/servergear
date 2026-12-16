@@ -1,10 +1,10 @@
 {
- "version": "6796be5d770032ab",
+ "version": "85e50f69ddd863ec",
  "files": [
   {
    "path": "index.html",
-   "sha256": "74f28ab42081d0c3f5f352e93a3b103dcb7043b62286845f433793817157e784",
-   "size": 135359
+   "sha256": "e0ba550bec2cf140619cd0846602eab1c264ac4594c15ab07da4506d327af1e3",
+   "size": 135405
   },
   {
    "path": "img/dl_app.png",
@@ -678,7 +678,7 @@
   }
  ],
  "app": {
-  "versionCode": 4,
+  "versionCode": 5,
   "url": "https://github.com/lakandula12/servergear/releases/latest"
  }
 }
