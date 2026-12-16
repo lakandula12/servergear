@@ -1,5 +1,5 @@
 {
- "version": "759f784c4781ad02",
+ "version": "3ea21f3d4866ea55",
  "files": [
   {
    "path": "index.html",
@@ -8,8 +8,8 @@
   },
   {
    "path": "img/ag_aghanim_blessing.png",
-   "sha256": "c1feccdd836584ca4415977f6d05f9c4d64fecf5e4181231d8b12467ae7c147d",
-   "size": 5821
+   "sha256": "484aeca3c83fbb4bee6fb0a907a9019b3a1c7123cf3cb9397a77e2549fb60694",
+   "size": 7393
   },
   {
    "path": "img/ag_aghanim_scepter.png",
