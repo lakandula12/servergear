@@ -28,14 +28,14 @@ nav img{width:24px;height:24px;image-rendering:pixelated}
 /* cover */
 .cover{background:#1b1822;text-align:center}
 .cover p{max-width:62ch;margin:14px auto 0;color:#cfc8d6;font-size:17px}
-.trio{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:clamp(8px,3vw,40px);margin-top:30px;align-items:end}
-.trio a{text-decoration:none;display:block;padding:18px 10px 14px;border-radius:14px}
+.trio{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(8px,3vw,40px);margin-top:30px;align-items:end}
+.trio a{text-decoration:none;display:block;padding:18px 10px 14px;border-radius:14px;grid-column:span 2}.trio a:nth-child(5){grid-column:2/span 2}
 .trio a:hover{transform:translateY(-3px)}
 @media(prefers-reduced-motion:reduce){.trio a:hover{transform:none}}
 .trio img{height:clamp(150px,28vw,300px);width:auto;image-rendering:pixelated;filter:drop-shadow(0 12px 10px rgba(0,0,0,.45))}
 .trio b{display:block;font:700 clamp(17px,2.4vw,24px) "Pixelify Sans",sans-serif;margin-top:12px}
 .trio span{font-size:14px;opacity:.85}
-.t-vs{background:#5b3a62;color:#f4f1c9}.t-tb{background:#0f4a48;color:#d8fbf6}.t-ed{background:#221b2b;color:#eadcf5}.t-sc{background:#0d3a42;color:#dff9fb}.t-gn{background:#5a3d18;color:#fff3dc}
+.t-vs{background:#5b3a62;color:#f4f1c9}.t-tb{background:#0f4a48;color:#d8fbf6}.t-ed{background:#221b2b;color:#eadcf5}.t-sc{background:#0d3a42;color:#dff9fb}.t-gn{background:#5a3d18;color:#fff3dc}.t-wd{background:#123a46;color:#dff9fb}.t-rf{background:#3b2f2b;color:#f8efe6}
 /* Sculk figure: full size, may extend past its card; 8% taller because the crown's spikes rise above the head */
 .trio .t-sc{position:relative;z-index:1}.trio .t-sc img{display:block;height:calc(clamp(150px,28vw,300px) * 1.08);width:auto;max-width:none;position:relative;left:50%;transform:translateX(-50%)}
 .legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:14px;margin-top:26px;text-align:left}
@@ -121,6 +121,11 @@ nav img{width:24px;height:24px;image-rendering:pixelated}
 .dl button:disabled{opacity:.5;cursor:default}
 .dl a{color:#9fe9f0;font-size:13px}
 .dlmsg{min-height:1.4em;font-weight:700}
+@media(min-width:641px){.sc.wds .hero,.sc.rfs .hero{grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr)}}
+.wds .hero{background:#123a46;color:#e8fbfc}.wds .hero .figs b{color:#29dfeb}
+.rfs{--panel:#1e2630;--acc:#ffb35c;background:#0f1419;color:#eef2f5}.rfs .alt{background:#0a0d11}
+.rfs .hero{background:#3b2f2b;color:#f8efe6}.rfs .hero .figs b{color:#ffb35c}
+.sc .lede a{color:inherit;font-weight:800}
 .wdhero{display:grid;grid-template-columns:1fr auto;gap:24px;align-items:center;margin-bottom:20px}
 .wdhero .worn{width:207px;height:auto;filter:drop-shadow(0 12px 10px rgba(0,0,0,.5))}
 @media(max-width:640px){.wdhero{grid-template-columns:1fr}.wdhero .worn{justify-self:center}}
@@ -161,6 +166,8 @@ footer p{margin:4px auto}
  <a href="#tidebound"><img src="img/tb_prismarine_helmet.png" alt="">Tidebound</a>
  <a href="#ender"><img src="img/ed_ender_dragon_helmet.png" alt="">Dragon Forge</a>
  <a href="#sculk"><img src="img/gp_sculk_crown.png" alt="">Sculk</a>
+ <a href="#warden"><img src="img/sg_warden_helmet_horned.png" alt="">Warden</a>
+ <a href="#reinforced"><img src="img/sg_reinforced_helmet.png" alt="">Reinforced</a>
  <a href="#gilded"><img src="img/gn_gilded_helmet.png" alt="">Gilded</a>
  <a href="#glazed"><img src="img/gz_honey_cake.png" alt="">Glazed</a>
  <a href="#commands">Op commands</a>
@@ -168,12 +175,14 @@ footer p{margin:4px auto}
 </div></nav>
 <header id="top" class="cover band">
  <h1>Server gear wiki</h1>
- <p>Everything about the five custom gear sets on this server, plus Glazed honey foods: where the materials drop, how to forge each piece, and what every item does. Pick a set to jump to it.</p>
+ <p>Everything about the seven custom gear sets on this server, plus Glazed honey foods: where the materials drop, how to forge each piece, and what every item does. Pick a set to jump to it.</p>
  <div class="trio">
   <a class="t-vs" href="#voidshell"><img src="img/vs_worn.png" alt="Voidshell armor" width="236" height="463"><b>Voidshell</b><span>Shulker armor that ranks up</span></a>
   <a class="t-tb" href="#tidebound"><img src="img/tb_worn.png" alt="Prismarine armor" width="236" height="463"><b>Tidebound</b><span>The Prismarine set</span></a>
   <a class="t-ed" href="#ender"><img src="img/ed_worn.png" alt="Dragon Forge armor" width="236" height="466"><b>Dragon Forge</b><span>Forged from the dragon</span></a>
   <a class="t-sc" href="#sculk"><img src="img/sc_worn.png" alt="Full Sculk armor" width="366" height="466"><b>Sculk Gear</b><span>Grown in Ancient Cities</span></a>
+  <a class="t-wd" href="#warden"><img src="img/sg_warden_worn.png" alt="Warden armor" width="276" height="527"><b>Warden Gear</b><span>The Warden's own hide</span></a>
+  <a class="t-rf" href="#reinforced"><img src="img/sg_reinforced_worn.png" alt="Reinforced armor" width="285" height="527"><b>Reinforced</b><span>The Keeper's bones</span></a>
   <a class="t-gn" href="#gilded"><img src="img/gn_worn.png" alt="Gilded armor" width="236" height="466"><b>Gilded Gear</b><span>Gold from the Bastions</span></a>
  </div>
  <div class="legend">
@@ -186,7 +195,7 @@ footer p{margin:4px auto}
 <section id="voidshell" class="world vs">
  <div class="hero band">
   <div class="htext">
-   <p class="tag">Set 1 of 5 · End · Shulker hunting</p>
+   <p class="tag">Set 1 of 7 · End · Shulker hunting</p>
    <h2>Voidshell</h2>
    <p class="lede">The Sturdy Shulker armor. You earn it by hunting Shulkers while you float, then it grows stronger as you fight in it.</p>
    <div class="figs"><div><b>20</b><span>total armor</span></div><div><b>3</b><span>ranks to unlock</span></div><div><b>40%</b><span>damage taken in Shell Lock</span></div></div>
@@ -230,7 +239,7 @@ footer p{margin:4px auto}
 <section id="tidebound" class="world tb">
  <div class="hero band">
   <div class="htext">
-   <p class="tag">Set 2 of 5 · Ocean · Guardians and Monuments</p>
+   <p class="tag">Set 2 of 7 · Ocean · Guardians and Monuments</p>
    <h2>Tidebound</h2>
    <p class="lede">Late-game Prismarine gear forged from the deep. Hunt Guardians, swear the Blood Oath on an Elder, and forge the Prismarine Set, the Soldier Shield, the Prismarine Shell and the Relics.</p>
    <div class="figs"><div><b>20</b><span>items</span></div><div><b>1</b><span>set</span></div><div><b>3</b><span>Relics</span></div></div>
@@ -319,7 +328,7 @@ footer p{margin:4px auto}
 <section id="ender" class="world ed">
  <div class="hero band">
   <div class="htext">
-   <p class="tag">Set 3 of 5 · The End · Dragon slaying</p>
+   <p class="tag">Set 3 of 7 · The End · Dragon slaying</p>
    <h2>Dragon Forge</h2>
    <p class="lede">Gear made from the dragon itself. Slay the Ender Dragon for its scales, take hearts from the End, and forge them at a Dragon Forge you build yourself.</p>
    <div class="figs"><div><b>82</b><span>scales for everything</span></div><div><b>15</b><span>pieces</span></div><div><b>150s</b><span>Dragon Heart cooldown</span></div></div>
@@ -361,10 +370,10 @@ footer p{margin:4px auto}
 <section id="sculk" class="world sc">
  <div class="hero band">
   <div class="htext">
-   <p class="tag">Set 4 of 5 · Deep Dark · Ancient Cities</p>
+   <p class="tag">Set 4 of 7 · Deep Dark · Ancient Cities</p>
    <h2>Sculk Gear</h2>
-   <p class="lede">Late-game gear grown in the Deep Dark. Loot Ancient Cities to forge Sculk gear and awaken it with Warden Hearts, upgrade Netherite into Warden gear, and brave the Stalkers hiding in Ancient Vases for the Sonorous Staff and Soul Elytra. Everything gets stronger near a Sculk Catalyst.</p>
-   <div class="figs"><div><b>7</b><span>Sculk pieces</span></div><div><b>9</b><span>Warden pieces</span></div><div><b>5</b><span>Deep Dark creatures</span></div><div><b>2</b><span>enchantments</span></div><div><b>11</b><span>blocks of Catalyst range</span></div></div>
+   <p class="lede">Late-game gear grown in the Deep Dark. Loot Ancient Cities to forge Sculk gear, then awaken it with Warden Hearts. Everything gets stronger near a Sculk Catalyst. The Deep Dark has two more sets: <a href="#warden">Warden gear</a> and <a href="#reinforced">Reinforced gear</a>.</p>
+   <div class="figs"><div><b>7</b><span>pieces</span></div><div><b>1</b><span>trinket</span></div><div><b>2</b><span>enchantments</span></div><div><b>11</b><span>blocks of Catalyst range</span></div></div>
   </div>
   <img class="showcase" src="img/sc_showcase.png" alt="Three players in full Sculk armor: one raising the Sculk Greatsword, one swinging the Sculk Greataxe, one holding the Sculk Warped Arm" width="1200" height="356">
  </div>
@@ -396,15 +405,26 @@ footer p{margin:4px auto}
    <div class="ab"><b>Sculk</b><span>Netherite stats. Tools and weapons 2,231 durability, Warped Arm 600, Crown 507, Carapace 692.</span></div>
    <div class="ab"><b>Awakened</b><span>+0.5 weapon damage; tools and weapons 2,701 durability, Warped Arm 1,000. Crown 607 and Carapace 792 durability, each with 4 armor toughness and 0.2 knockback resistance. Glints, and unlocks its ability.</span></div></div>
  </div>
- <div class="band wd" id="warden">
-  <div class="wdhero">
-   <div>
-    <p class="tag">Ancient Cities · Wardens</p>
-    <h3>Warden gear</h3>
-    <p class="wide">From the Deeper and Darker mod: Netherite upgraded with the Warden's own hide. Every piece has an ability from the start and gets stronger near a Sculk Catalyst, like Sculk gear. New Warden Helmets come with horns.</p>
-   </div>
-   <img class="worn" src="img/sg_warden_worn.png" alt="Full Warden armor worn, with the horned helmet" width="207" height="395">
+ <div class="band" id="enchantments">
+  <h3>Enchantments</h3>
+  <p class="wide">Two Deep Dark enchantments, found only as enchanted books: in Ancient City chests (Sculk Smite 12%, Catalysis 6%) and from Stalkers. Use the book at an anvil like any enchanted book. Two books of the same level make the next level, and a grindstone removes the enchantment. On a weapon it shows as a gray line at the top of the description.</p>
+  <div class="cards"><article class="card"><img class="ic" src="img/sg_enchanted_book_sculk_smite.png" alt="Sculk Smite I–V" width="64" height="64" loading="lazy"><div><h4>Sculk Smite I–V</h4><p class="kind">Enchanted book · swords, axes, mace</p>
+<ul class="stats"><li>Can't share a weapon with Sharpness, Smite, Bane of Arthropods, Density, Breach or Impaling</li></ul><div class="ab"><b>Harder hits against sculk creatures</b><span>+2.5 melee damage per level against the Warden and every Deep Dark creature here: Stalkers, Sculk Leeches, the Shattered, Sculk Snappers and Shriek Worms (+12.5 at V).</span></div></div></article><article class="card"><img class="ic" src="img/sg_enchanted_book_catalysis.png" alt="Catalysis I–III" width="64" height="64" loading="lazy"><div><h4>Catalysis I–III</h4><p class="kind">Enchanted book · swords, axes, mace</p>
+<ul class="stats"><li>Land-claim plugins can stop the spread in protected areas</li></ul><div class="ab"><b>Your kills feed the sculk</b><span>Kills spread sculk around the body, like a Sculk Catalyst. Bigger mobs and higher levels spread further (up to 96 blocks), and Sculk Sensors sometimes sprout. With Catalysis III, killing a mob with 100+ max health, such as a Warden or a Stalker, has a 10% chance to grow a new Sculk Catalyst: another place to Resonate.</span></div></div></article></div>
+ </div>
+</section>
+<section id="warden" class="world sc wds">
+ <div class="hero band">
+  <div class="htext">
+   <p class="tag">Set 5 of 7 · Deep Dark · Wardens</p>
+   <h2>Warden Gear</h2>
+   <p class="lede">From the Deeper and Darker mod: Netherite upgraded with the Warden's own hide. Every piece has an ability from the start and gets stronger near a Sculk Catalyst, like Sculk gear. New Warden Helmets come with horns. Ancient Cities also hide the creatures that drop Soul gear.</p>
+   <div class="figs"><div><b>9</b><span>pieces</span></div><div><b>6</b><span>creatures</span></div><div><b>2</b><span>Soul items</span></div></div>
   </div>
+  <img class="worn" src="img/sg_warden_worn.png" alt="Full Warden armor worn, with the horned helmet" width="276" height="527">
+ </div>
+ <div class="band">
+  <h3>Forging it</h3>
   <ol class="steps"><li><div class="sic"><img class="ic" src="img/sg_warden_hide.png" alt="1 · Warden Hide" width="64" height="64" loading="lazy"></div><div><b>1 · Warden Hide</b><p>Every Warden a player kills drops 1–3 Warden Hide. Ancient City chests also hold Hide 20% of the time.</p></div></li><li><div class="sic"><img class="ic" src="img/sg_reinforced_echo_shard.png" alt="2 · Reinforced Echo Shard" width="64" height="64" loading="lazy"></div><div><b>2 · Reinforced Echo Shard</b><p>Craft 4 Warden Hide, 4 Phantom Membranes and an Echo Shard into a Reinforced Echo Shard.</p></div></li><li><div class="sic"><img class="ic" src="img/sg_warden_upgrade_smithing_template.png" alt="3 · Warden Upgrade" width="64" height="64" loading="lazy"></div><div><b>3 · Warden Upgrade</b><p>Ancient City chests hold a Warden Upgrade template 10% of the time. Copy one with 7 Diamonds and a block of Sculk to get 2.</p></div></li><li><div class="sic"><img class="ic" src="img/sg_warden_sword.png" alt="4 · Upgrade Netherite" width="64" height="64" loading="lazy"></div><div><b>4 · Upgrade Netherite</b><p>At a Smithing Table: Warden Upgrade + a Netherite piece + a Reinforced Echo Shard. Enchantments, wear, name and trims carry over.</p></div></li></ol>
   <div class="recipes">
    <div class="recipe"><p class="where">Crafting Table</p><div class="eq"><span class="tok"><img class="ic" src="img/sg_warden_hide.png" alt="4 Warden Hide" width="64" height="64" loading="lazy"><span>4 Warden Hide</span></span><span class="plus">+</span><span class="chip">4 Phantom Membranes</span><span class="plus">+</span><span class="chip">Echo Shard</span><span class="arrow">→</span><span class="tok"><img class="ic" src="img/sg_reinforced_echo_shard.png" alt="Reinforced Echo Shard" width="64" height="64" loading="lazy"><span>Reinforced Echo Shard</span></span></div></div>
@@ -426,7 +446,7 @@ footer p{margin:4px auto}
  </div>
  <div class="band alt" id="ancient-city">
   <h3>Ancient City creatures</h3>
-  <p class="wide">Ancient Vases now line every Ancient City, including cities you have already explored. Break them carefully: some hide a Stalker or a swarm of Sculk Leeches. Their drops make the Soul gear below.</p>
+  <p class="wide">Ancient Vases now line every Ancient City, including cities you have already explored. Break them carefully: some hide a Stalker or a swarm of Sculk Leeches. Their drops make the <a href="#soul-gear">Soul gear</a> below.</p>
   <div class="cards"><article class="card mob"><img class="mobimg" src="img/sg_stalker.png" alt="Stalker" width="79" height="240" style="height:240px" loading="lazy"><div><h4>Stalker</h4><p class="kind">Blind mini-boss · released from Ancient Vases</p><ul class="stats"><li>200 health, 15 damage per hit (more on Hard)</li><li>Drops a Soul Crystal (more with Looting) and 30 XP</li><li>20% chance of a Sculk Smite II–IV book</li><li>A boss bar shows while you are within 32 blocks</li></ul><div class="ab"><b>Hunts by sound</b><span>It is blind. It only chases players it has heard within 16 blocks, and forgets you after 8s of silence. Sneak, or wear Warden Boots, to slip past. Hitting it always gives you away.</span></div><div class="ab"><b>Sonic ring</b><span>After a 1.5s wind-up it blasts everything within 10 blocks for 6 damage that ignores armor, knocks you back and calls 1–3 Sculk Leeches. Every 22s.</span></div></div></article><article class="card mob"><img class="mobimg" src="img/sg_sculk_leech.png" alt="Sculk Leech" width="118" height="80" style="height:80px" loading="lazy"><div><h4>Sculk Leech</h4><p class="kind">Swarm mob · from vases and the Stalker&#x27;s ring</p><ul class="stats"><li>4 health, 1 damage</li><li>60% chance of Soul Dust (+10% per Looting level), 3 XP</li></ul><div class="ab"><b>Latch</b><span>A bite has a 30% chance to latch on: 1 damage a second for 6s that ignores armor. Sneak to shake every Leech off.</span></div></div></article><article class="card mob"><img class="mobimg" src="img/sg_ancient_vase.png" alt="Ancient Vase" width="115" height="140" style="height:140px" loading="lazy"><div><h4>Ancient Vase</h4><p class="kind">Block · in every Ancient City, old ones too</p><ul class="stats"><li>A Decorated Pot with four skull faces, about 50–60 per city</li><li>Arrows can't break it</li><li>Drops: Bone 50%, Soul Dust 15%, Echo Shard 5%</li></ul><div class="ab"><b>Something stirs</b><span>Breaking one (outside Creative) releases something 16% of the time: usually 2–4 Sculk Leeches, otherwise a Stalker.</span></div></div></article></div>
  </div>
  <div class="band" id="deep-dark">
@@ -437,7 +457,29 @@ footer p{margin:4px auto}
 <ul class="stats"></ul><div class="ab"><b>Mends Warden gear</b><span>Use it at an anvil like a Reinforced Echo Shard: each bone repairs a quarter of a Warden piece's durability.</span></div></div></article><article class="card"><img class="ic" src="img/sg_shattered_head.png" alt="Shattered Head" width="64" height="64" loading="lazy"><div><h4>Shattered Head</h4><p class="kind">Helmet · rare Shattered drop</p>
 <ul class="stats"><li>No armor</li><li>Shows the Shattered's head when worn</li></ul><div class="ab"><b>Shatter Burst</b><span>When a hit drops you below 30% health, the head bursts into bone shards: 6 damage and a hard knockback to everything within 4 blocks, and Resistance II for 3s. Recharges in 90s; a bony crack tells you it's ready.</span></div><div class="ab"><b>Kin</b><span>The Shattered never hear you, so you can walk right past them. Hitting one still gives you away.</span></div></div></article></div>
  </div>
- <div class="band alt" id="keeper">
+ <div class="band alt" id="soul-gear">
+  <h3>Soul gear</h3>
+  <div class="mats"><div><span class="tok"><img class="ic" src="img/sg_soul_crystal.png" alt="Soul Crystal" width="64" height="64" loading="lazy"><span>Soul Crystal</span></span><span>Dropped by Stalkers</span></div><div><span class="tok"><img class="ic" src="img/sg_soul_dust.png" alt="Soul Dust" width="64" height="64" loading="lazy"><span>Soul Dust</span></span><span>Dropped by Sculk Leeches and Sculk Snappers, found in vases</span></div></div>
+  <div class="recipes">
+   <div class="recipe"><p class="where">Crafting Table · top row: Soul Crystal, Warden Heart, Soul Crystal · bottom row: Bone Block, Reinforced Echo Shard, Bone Block</p><div class="eq"><span class="tok"><img class="ic" src="img/sg_soul_crystal.png" alt="2 Soul Crystals" width="64" height="64" loading="lazy"><span>2 Soul Crystals</span></span><span class="plus">+</span><span class="tok"><img class="ic" src="img/sg_warden_heart.png" alt="Warden Heart" width="64" height="64" loading="lazy"><span>Warden Heart</span></span><span class="plus">+</span><span class="chip">2 Bone Blocks</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/sg_reinforced_echo_shard.png" alt="Reinforced Echo Shard" width="64" height="64" loading="lazy"><span>Reinforced Echo Shard</span></span><span class="arrow">→</span><span class="tok"><img class="ic" src="img/sg_sonorous_staff.png" alt="Sonorous Staff" width="64" height="64" loading="lazy"><span>Sonorous Staff</span></span></div></div>
+   <div class="recipe"><p class="where">Crafting Table · Elytra in the middle, Soul Crystal above it, Soul Dust on each side, Phantom Membranes in the corners</p><div class="eq"><span class="chip">Elytra</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/sg_soul_crystal.png" alt="Soul Crystal" width="64" height="64" loading="lazy"><span>Soul Crystal</span></span><span class="plus">+</span><span class="tok"><img class="ic" src="img/sg_soul_dust.png" alt="2 Soul Dust" width="64" height="64" loading="lazy"><span>2 Soul Dust</span></span><span class="plus">+</span><span class="chip">4 Phantom Membranes</span><span class="arrow">→</span><span class="tok"><img class="ic" src="img/sg_soul_elytra.png" alt="Soul Elytra" width="64" height="64" loading="lazy"><span>Soul Elytra</span></span></div><p class="note">The Elytra's enchantments and wear carry over.</p></div>
+  </div>
+  <div class="cards"><article class="card"><img class="ic" src="img/sg_sonorous_staff.png" alt="Sonorous Staff" width="64" height="64" loading="lazy"><div><h4>Sonorous Staff</h4><p class="kind">Weapon · 250 durability · repair with Soul Crystals</p>
+<ul class="stats"><li><b>Near a Catalyst:</b> cooldown 12s</li></ul><div class="ab"><b>Sonic Beam</b><span>Hold right-click to charge (full in 3s, at least 0.5s), then let go. A sonic beam flies up to 40 blocks, stops at walls, pierces every enemy in its path and ignores armor: 4 damage barely charged, 30 fully charged. Players take 30% of that. 20s cooldown, 1 durability.</span></div></div></article><article class="card"><img class="ic" src="img/sg_soul_elytra.png" alt="Soul Elytra" width="64" height="64" loading="lazy"><div><h4>Soul Elytra</h4><p class="kind">Elytra · 864 durability · repair with Soul Crystals</p>
+<ul class="stats"><li><b>Near a Catalyst:</b> cooldown 8s</li></ul><div class="ab"><b>Soul Boost</b><span>Sneak while gliding for a 1.5s boost about as strong as a firework rocket, no rockets needed. 15s cooldown, 2 durability.</span></div></div></article></div>
+ </div>
+</section>
+<section id="reinforced" class="world sc rfs">
+ <div class="hero band">
+  <div class="htext">
+   <p class="tag">Set 6 of 7 · The Nether · the Keeper</p>
+   <h2>Reinforced Gear</h2>
+   <p class="lede">Netherite forged with the scrap of the Keeper's bones. It's made only from Nether materials and Sculk Scrap, without Warden gear. Its stats match the other late-game sets: what sets it apart is that piglins fear it, the pickaxe breaks bedrock, and a Warden Heart awakens an ability in every piece.</p>
+   <div class="figs"><div><b>10</b><span>pieces</span></div><div><b>1</b><span>boss</span></div><div><b>5%</b><span>Undying Aegis drop chance</span></div></div>
+  </div>
+  <img class="worn" src="img/sg_reinforced_worn.png" alt="Full Reinforced armor worn" width="285" height="527">
+ </div>
+ <div class="band" id="keeper">
   <p class="tag">Boss · the Nether</p>
   <h3>The Keeper</h3>
   <p class="wide">Long ago, one Warden followed the souls down out of the Deep Dark and into the Nether. The fire burned away its hide and left only bone, but it never left. It became the Keeper, guardian of the soul fire, and it still answers when one of its eggs is given back to the flames.</p>
@@ -449,17 +491,10 @@ footer p{margin:4px auto}
 <ul class="stats"><li>Makes Sculk Ingots for Reinforced gear</li><li>Doesn't burn in lava</li></ul></div></article><article class="card"><img class="ic" src="img/sg_warden_heart.png" alt="Warden Heart" width="64" height="64" loading="lazy"><div><h4>Warden Heart</h4><p class="kind">50% chance</p>
 <ul class="stats"><li>Awakens Sculk and Reinforced gear</li></ul></div></article><article class="card"><img class="ic" src="img/sg_reinforced_echo_shard.png" alt="Reinforced Echo Shards" width="64" height="64" loading="lazy"><div><h4>Reinforced Echo Shards</h4><p class="kind">2–4, always</p>
 <ul class="stats"><li>Plus 250 XP</li></ul></div></article><article class="card"><img class="ic" src="img/sg_undying_aegis.png" alt="Undying Aegis" width="64" height="64" loading="lazy"><div><h4>Undying Aegis</h4><p class="kind">Trinket · 5% chance (+1% per Looting level)</p>
-<ul class="stats"><li>Stacks to 1</li></ul><div class="ab"><b>Reincarnation</b><span>When you would die, you don't. For 5s you can't be hurt or move while the Aegis hovers over you and a golden ring counts down, then it shatters and you rise at full health with 3s of protection. Void and lava deaths bring you back on the last solid ground you stood on.</span></div><div class="ab"><b>Trinket</b><span>Works from anywhere in your inventory and is never used up: it recharges for 20 minutes, counted while you're offline too. A Totem of Undying in your hand is used first.</span></div><div class="ab"><b>Never lost</b><span>Dropped, it never despawns, glows gold, can't burn or be blown up, and floats back up out of the void.</span></div><div class="ab"><b>Only one</b><span>Only one Aegis exists on the server at a time: the Keeper won't drop another while it's out there. It can't be stored (chests, ender chests, shulker boxes, bundles, hoppers, item frames): carry it or drop it. If nobody sees it for 7 days (say its holder stops playing), it counts as lost and the Keeper can drop a new one; the old one then crumbles into Sculk Scrap.</span></div></div></article></div>
+<ul class="stats"><li>Stacks to 1</li></ul><div class="ab"><b>Reincarnation</b><span>When you would die, you don't. For 5s you can't be hurt or move while the Aegis hovers over you and a golden ring counts down, then it shatters and you rise at full health with 3s of protection. Void and lava deaths bring you back on the last solid ground you stood on.</span></div><div class="ab"><b>Trinket</b><span>Works from anywhere in your inventory and is never used up: it recharges for 20 minutes, counted while you're offline too. A Totem of Undying in your hand is used first.</span></div><div class="ab"><b>Never lost</b><span>Dropped, it never despawns, glows gold, can't burn or be blown up, and floats back up out of the void.</span></div><div class="ab"><b>Only one</b><span>Only one Aegis exists on the server at a time: the Keeper won't drop another while it's out there. It can't be stored (chests, ender chests, shulker boxes, bundles, hoppers): carry it, drop it, or show it off in an item frame. It only saves you from your own inventory. If nobody sees it for 7 days (say its holder stops playing), it counts as lost and the Keeper can drop a new one; the old one then crumbles into Sculk Scrap.</span></div></div></article></div>
  </div>
- <div class="band wd" id="reinforced">
-  <div class="wdhero">
-   <div>
-    <p class="tag">The Nether · the Keeper</p>
-    <h3>Reinforced gear</h3>
-    <p class="wide">Netherite forged with the scrap of the Keeper's bones. It's made only from Nether materials and Sculk Scrap, without Warden gear. Its stats match the other late-game sets: what sets it apart is that piglins fear it, the pickaxe breaks bedrock, and a Warden Heart awakens an ability in every piece.</p>
-   </div>
-   <img class="worn" src="img/sg_reinforced_worn.png" alt="Full Reinforced armor worn" width="285" height="527">
-  </div>
+ <div class="band alt">
+  <h3>Forging it</h3>
   <ol class="steps"><li><div class="sic"><img class="ic" src="img/sg_sculk_scrap.png" alt="1 · Sculk Scrap" width="64" height="64" loading="lazy"></div><div><b>1 · Sculk Scrap</b><p>Defeat the Keeper. It always drops 2–4 Sculk Scrap.</p></div></li><li><div class="sic"><img class="ic" src="img/sg_sculk_ingot.png" alt="2 · Sculk Ingot" width="64" height="64" loading="lazy"></div><div><b>2 · Sculk Ingot</b><p>Craft 2 Sculk Scrap, 2 Gold Ingots and a Netherite Ingot into a Sculk Ingot, in any arrangement.</p></div></li><li><div class="sic"><img class="ic" src="img/sg_reinforced_sword.png" alt="3 · Upgrade Netherite" width="64" height="64" loading="lazy"></div><div><b>3 · Upgrade Netherite</b><p>At a Smithing Table: Netherite Upgrade + a Netherite piece + a Sculk Ingot. Enchantments, wear, name and trims carry over.</p></div></li><li><div class="sic"><img class="ic" src="img/sg_warden_heart.png" alt="4 · Awaken" width="64" height="64" loading="lazy"></div><div><b>4 · Awaken</b><p>At a Smithing Table: Sculk Transmuter + a Reinforced piece + a Warden Heart wakes its ability.</p></div></li></ol>
   <div class="recipes">
    <div class="recipe"><p class="where">Crafting Table · shapeless</p><div class="eq"><span class="tok"><img class="ic" src="img/sg_sculk_scrap.png" alt="2 Sculk Scrap" width="64" height="64" loading="lazy"><span>2 Sculk Scrap</span></span><span class="plus">+</span><span class="chip">2 Gold Ingots</span><span class="plus">+</span><span class="chip">Netherite Ingot</span><span class="arrow">→</span><span class="tok"><img class="ic" src="img/sg_sculk_ingot.png" alt="Sculk Ingot" width="64" height="64" loading="lazy"><span>Sculk Ingot</span></span></div></div>
@@ -483,30 +518,12 @@ footer p{margin:4px auto}
 <ul class="stats"><li>+0.5 attack damage over Netherite</li><li>2,701 durability</li></ul><div class="ab"><b>Awakened: Soul Lance</b><span>Hit while sprinting or charging and a soul bolt shoots through up to 3 enemies behind your target, 6 damage each.</span></div></div></article></div>
   <p class="note">Bedrock breaking asks land-claim plugins first, so protected areas stay safe. Server owners can turn it off or change the rules in the config.</p>
  </div>
- <div class="band">
-  <h3>Soul gear</h3>
-  <div class="mats"><div><span class="tok"><img class="ic" src="img/sg_soul_crystal.png" alt="Soul Crystal" width="64" height="64" loading="lazy"><span>Soul Crystal</span></span><span>Dropped by Stalkers</span></div><div><span class="tok"><img class="ic" src="img/sg_soul_dust.png" alt="Soul Dust" width="64" height="64" loading="lazy"><span>Soul Dust</span></span><span>Dropped by Sculk Leeches and Sculk Snappers, found in vases</span></div></div>
-  <div class="recipes">
-   <div class="recipe"><p class="where">Crafting Table · top row: Soul Crystal, Warden Heart, Soul Crystal · bottom row: Bone Block, Reinforced Echo Shard, Bone Block</p><div class="eq"><span class="tok"><img class="ic" src="img/sg_soul_crystal.png" alt="2 Soul Crystals" width="64" height="64" loading="lazy"><span>2 Soul Crystals</span></span><span class="plus">+</span><span class="tok"><img class="ic" src="img/sg_warden_heart.png" alt="Warden Heart" width="64" height="64" loading="lazy"><span>Warden Heart</span></span><span class="plus">+</span><span class="chip">2 Bone Blocks</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/sg_reinforced_echo_shard.png" alt="Reinforced Echo Shard" width="64" height="64" loading="lazy"><span>Reinforced Echo Shard</span></span><span class="arrow">→</span><span class="tok"><img class="ic" src="img/sg_sonorous_staff.png" alt="Sonorous Staff" width="64" height="64" loading="lazy"><span>Sonorous Staff</span></span></div></div>
-   <div class="recipe"><p class="where">Crafting Table · Elytra in the middle, Soul Crystal above it, Soul Dust on each side, Phantom Membranes in the corners</p><div class="eq"><span class="chip">Elytra</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/sg_soul_crystal.png" alt="Soul Crystal" width="64" height="64" loading="lazy"><span>Soul Crystal</span></span><span class="plus">+</span><span class="tok"><img class="ic" src="img/sg_soul_dust.png" alt="2 Soul Dust" width="64" height="64" loading="lazy"><span>2 Soul Dust</span></span><span class="plus">+</span><span class="chip">4 Phantom Membranes</span><span class="arrow">→</span><span class="tok"><img class="ic" src="img/sg_soul_elytra.png" alt="Soul Elytra" width="64" height="64" loading="lazy"><span>Soul Elytra</span></span></div><p class="note">The Elytra's enchantments and wear carry over.</p></div>
-  </div>
-  <div class="cards"><article class="card"><img class="ic" src="img/sg_sonorous_staff.png" alt="Sonorous Staff" width="64" height="64" loading="lazy"><div><h4>Sonorous Staff</h4><p class="kind">Weapon · 250 durability · repair with Soul Crystals</p>
-<ul class="stats"><li><b>Near a Catalyst:</b> cooldown 12s</li></ul><div class="ab"><b>Sonic Beam</b><span>Hold right-click to charge (full in 3s, at least 0.5s), then let go. A sonic beam flies up to 40 blocks, stops at walls, pierces every enemy in its path and ignores armor: 4 damage barely charged, 30 fully charged. Players take 30% of that. 20s cooldown, 1 durability.</span></div></div></article><article class="card"><img class="ic" src="img/sg_soul_elytra.png" alt="Soul Elytra" width="64" height="64" loading="lazy"><div><h4>Soul Elytra</h4><p class="kind">Elytra · 864 durability · repair with Soul Crystals</p>
-<ul class="stats"><li><b>Near a Catalyst:</b> cooldown 8s</li></ul><div class="ab"><b>Soul Boost</b><span>Sneak while gliding for a 1.5s boost about as strong as a firework rocket, no rockets needed. 15s cooldown, 2 durability.</span></div></div></article></div>
- </div>
- <div class="band alt" id="enchantments">
-  <h3>Enchantments</h3>
-  <p class="wide">Two Deep Dark enchantments, found only as enchanted books: in Ancient City chests (Sculk Smite 12%, Catalysis 6%) and from Stalkers. Use the book at an anvil like any enchanted book. Two books of the same level make the next level, and a grindstone removes the enchantment. On a weapon it shows as a gray line at the top of the description.</p>
-  <div class="cards"><article class="card"><img class="ic" src="img/sg_enchanted_book_sculk_smite.png" alt="Sculk Smite I–V" width="64" height="64" loading="lazy"><div><h4>Sculk Smite I–V</h4><p class="kind">Enchanted book · swords, axes, mace</p>
-<ul class="stats"><li>Can't share a weapon with Sharpness, Smite, Bane of Arthropods, Density, Breach or Impaling</li></ul><div class="ab"><b>Harder hits against sculk creatures</b><span>+2.5 melee damage per level against the Warden and every Deep Dark creature here: Stalkers, Sculk Leeches, the Shattered, Sculk Snappers and Shriek Worms (+12.5 at V).</span></div></div></article><article class="card"><img class="ic" src="img/sg_enchanted_book_catalysis.png" alt="Catalysis I–III" width="64" height="64" loading="lazy"><div><h4>Catalysis I–III</h4><p class="kind">Enchanted book · swords, axes, mace</p>
-<ul class="stats"><li>Land-claim plugins can stop the spread in protected areas</li></ul><div class="ab"><b>Your kills feed the sculk</b><span>Kills spread sculk around the body, like a Sculk Catalyst. Bigger mobs and higher levels spread further (up to 96 blocks), and Sculk Sensors sometimes sprout. With Catalysis III, killing a mob with 100+ max health, such as a Warden or a Stalker, has a 10% chance to grow a new Sculk Catalyst: another place to Resonate.</span></div></div></article></div>
- </div>
 </section>
 
 <section id="gilded" class="world gn">
  <div class="hero band">
   <div class="htext">
-   <p class="tag">Set 5 of 5 · Nether · Bastions</p>
+   <p class="tag">Set 7 of 7 · Nether · Bastions</p>
    <h2>Gilded Gear</h2>
    <p class="lede">Netherite dressed in gold. Gilded armor keeps Piglins friendly, and tempering it means raiding Bastions for the crests of Piglin Brutes, who never come back.</p>
    <div class="figs"><div><b>9</b><span>pieces</span></div><div><b>9</b><span>Brute Crests to temper all</span></div><div><b>50%</b><span>crest drop chance</span></div></div>

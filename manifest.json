@@ -1,10 +1,10 @@
 {
- "version": "ceb4c11fec83e768",
+ "version": "ccf60cf13267d493",
  "files": [
   {
    "path": "index.html",
-   "sha256": "60e0feef7e8cdaf985d08a26c706ed8770c953527af859f2ad64a3b34d8d3019",
-   "size": 137000
+   "sha256": "5b7a2825531762dc4d0dfe67fc849fb6df1b95d367752a3359626aa9571e57d7",
+   "size": 138634
   },
   {
    "path": "img/dl_app.png",
