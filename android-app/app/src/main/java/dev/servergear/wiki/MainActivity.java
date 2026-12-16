@@ -3,26 +3,46 @@ package dev.servergear.wiki;
 import android.app.Activity;
 import android.content.ActivityNotFoundException;
 import android.content.Intent;
+import android.content.pm.PackageInfo;
 import android.graphics.Color;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
+import android.util.TypedValue;
+import android.view.Gravity;
+import android.view.View;
 import android.webkit.WebResourceRequest;
 import android.webkit.WebSettings;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
+import android.widget.FrameLayout;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import android.widget.Toast;
 
-/** The Server gear wiki, full screen. The page and its pictures ship inside the app (assets/wiki), so it works offline. */
+import java.io.File;
+
+/**
+ * The Server gear wiki, full screen. A copy ships inside the app (assets/wiki) so it always works offline;
+ * on launch the app fetches the latest wiki from GitHub Pages (see {@link WikiUpdater}) and shows that from then on.
+ * If a newer app build is out, a banner links to it.
+ */
 public class MainActivity extends Activity {
 
-    private static final String HOME = "file:///android_asset/wiki/index.html";
+    private static final String BUNDLED = "file:///android_asset/wiki/index.html";
     private WebView web;
+    private LinearLayout root;
 
     @Override
     protected void onCreate(Bundle saved) {
         super.onCreate(saved);
+        root = new LinearLayout(this);
+        root.setOrientation(LinearLayout.VERTICAL);
+        root.setBackgroundColor(Color.parseColor("#1b1822"));
         web = new WebView(this);
         web.setBackgroundColor(Color.parseColor("#1b1822"));
-        setContentView(web);
+        root.addView(web, new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, 0, 1f));
+        setContentView(root);
 
         WebSettings s = web.getSettings();
         s.setJavaScriptEnabled(true);
@@ -30,6 +50,7 @@ public class MainActivity extends Activity {
         s.setLoadWithOverviewMode(true);
         s.setUseWideViewPort(true);
         s.setBuiltInZoomControls(false);
+        s.setAllowFileAccess(true);   // the downloaded wiki lives in the app's own files
 
         web.setWebViewClient(new WebViewClient() {
             @Override
@@ -44,7 +65,60 @@ public class MainActivity extends Activity {
         });
 
         if (saved != null) web.restoreState(saved);
-        else web.loadUrl(HOME);
+        else web.loadUrl(home());
+
+        new WikiUpdater(this, versionCode(), new WikiUpdater.Listener() {
+            @Override public void wikiUpdated() {
+                runOnUiThread(() -> {
+                    if (isFinishing()) return;
+                    String url = web.getUrl();
+                    String hash = url != null && url.contains("#") ? url.substring(url.indexOf('#')) : "";
+                    web.loadUrl(home() + hash);
+                    Toast.makeText(MainActivity.this, "Wiki updated", Toast.LENGTH_SHORT).show();
+                });
+            }
+            @Override public void newApp(String url) {
+                runOnUiThread(() -> { if (!isFinishing()) showBanner(url); });
+            }
+        }).start();
+    }
+
+    /** the downloaded wiki if there is one, else the copy inside the app */
+    private String home() {
+        File f = WikiUpdater.current(this);
+        return f != null ? Uri.fromFile(f).toString() : BUNDLED;
+    }
+
+    private long versionCode() {
+        try {
+            PackageInfo pi = getPackageManager().getPackageInfo(getPackageName(), 0);
+            return Build.VERSION.SDK_INT >= 28 ? pi.getLongVersionCode() : pi.versionCode;
+        } catch (Exception e) { return Long.MAX_VALUE; }
+    }
+
+    private int dp(int v) { return (int) TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, v, getResources().getDisplayMetrics()); }
+
+    private void showBanner(String url) {
+        FrameLayout bar = new FrameLayout(this);
+        bar.setBackgroundColor(Color.parseColor("#2b6f73"));
+        TextView msg = new TextView(this);
+        msg.setText("A new version of the app is out. Tap to download it.");
+        msg.setTextColor(Color.WHITE);
+        msg.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        msg.setPadding(dp(16), dp(12), dp(48), dp(12));
+        msg.setOnClickListener(v -> {
+            try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url))); } catch (ActivityNotFoundException ignored) { }
+        });
+        TextView close = new TextView(this);
+        close.setText("✕");
+        close.setTextColor(Color.WHITE);
+        close.setTextSize(TypedValue.COMPLEX_UNIT_SP, 18);
+        close.setPadding(dp(16), dp(10), dp(16), dp(10));
+        close.setContentDescription("Dismiss");
+        close.setOnClickListener(v -> bar.setVisibility(View.GONE));
+        bar.addView(msg, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.WRAP_CONTENT));
+        bar.addView(close, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.END | Gravity.CENTER_VERTICAL));
+        root.addView(bar, 0);
     }
 
     @Override
