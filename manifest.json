@@ -1,5 +1,5 @@
 {
- "version": "1c1e1f938acb61f2",
+ "version": "1c6fab5dac31187f",
  "files": [
   {
    "path": "index.html",
@@ -13,8 +13,8 @@
   },
   {
    "path": "img/ag_aghanim_scepter.png",
-   "sha256": "9cdc476466e6219634288416a592194c0e89c19e7fa72b0399990355ebc10020",
-   "size": 2811
+   "sha256": "8ee9c38f86ed90ae3ae9260229260b0a244c6f0e309c2d9086fad4856b755a2d",
+   "size": 2729
   },
   {
    "path": "img/ag_aghanim_shard.png",
@@ -23,8 +23,8 @@
   },
   {
    "path": "img/ag_hero.png",
-   "sha256": "a82f640be1fec3d0836626039b3b3281fd4c680846032802354fa8ccfd5943d5",
-   "size": 3877
+   "sha256": "25bf08a10344cfaf27b016467d75d993940ee49e6eb9424a994031dcd44d1ca4",
+   "size": 3778
   },
   {
    "path": "img/dl_app.png",
@@ -338,8 +338,8 @@
   },
   {
    "path": "img/rc_aghanim_aghanim_scepter.png",
-   "sha256": "641d294e04d878a9ac7f36ac511e8fd6d46a0d42fcb4ca98650bda2fec6972c6",
-   "size": 9197
+   "sha256": "df31033d6534cae3d2476b8c1bb7714cfb52734919772a545e995de3abe72257",
+   "size": 9065
   },
   {
    "path": "img/rc_aghanim_aghanim_shard.png",
