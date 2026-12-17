@@ -1,10 +1,10 @@
 {
- "version": "92e3cce86b486473",
+ "version": "ee972910571073da",
  "files": [
   {
    "path": "index.html",
-   "sha256": "945d03f3ebc2e747b7d8ab9c7cb77a212290b853db53032884aed9a0893d4132",
-   "size": 164312
+   "sha256": "e3589b8b01283cd3e8d472340b80f1ccc3f10c81d3125f8d8f08a08a17f87076",
+   "size": 164649
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -23,33 +23,33 @@
   },
   {
    "path": "img/ag_dagon_1_big.png",
-   "sha256": "222a5955a0668216bcf45967220513de8a8febf46f81a346cd81b9ceab227b31",
-   "size": 112672
+   "sha256": "5328519d7f24dccf5e908488c0554efcc9ddda46da6a2fc51d1bcc71621e36e6",
+   "size": 8841
   },
   {
    "path": "img/ag_dagon_2_big.png",
-   "sha256": "09586c20f41382e9ba4898921960e350934c6845c12ba132346274f604379f71",
-   "size": 128803
+   "sha256": "70a5a403fd74081f4e63993225293ae9c1080c368476d1f72541c9178345266a",
+   "size": 9776
   },
   {
    "path": "img/ag_dagon_3_big.png",
-   "sha256": "3da86e115709281a1e8abc67bf3d7653aa8a5cb69404eb567e2f2875d36db099",
-   "size": 131447
+   "sha256": "d6fe22be6ba806a48933003c78f8931152614e1b2a6d3262d2c0a1b8758eeab2",
+   "size": 9969
   },
   {
    "path": "img/ag_dagon_4_big.png",
-   "sha256": "7a40c0a11908f95fa282a1ac8d8def897ac0554aa7fb0aa00ba62563f8fff837",
-   "size": 152832
+   "sha256": "6f2c96341826e41711ca82d8df202df3b8278c4b0be32687339fc129b1aeacef",
+   "size": 10806
   },
   {
    "path": "img/ag_dagon_5.png",
-   "sha256": "f084b49113e48e89ca3bb621b28363b3d9b5704defdd3cb92985fb88aa38e570",
-   "size": 124364
+   "sha256": "38252cfdb3c07ee075722b67cf218fddd2e791ea4be7e06aa2fdd8a8fb1153d1",
+   "size": 8125
   },
   {
    "path": "img/ag_dagon_5_big.png",
-   "sha256": "de5d222cbf02fd8e28505f3b0752d0673384c5face938f56f8d01a172ede0069",
-   "size": 159539
+   "sha256": "6f2c96341826e41711ca82d8df202df3b8278c4b0be32687339fc129b1aeacef",
+   "size": 10806
   },
   {
    "path": "img/ag_hero.png",
@@ -378,13 +378,13 @@
   },
   {
    "path": "img/rc_aghanim_dagon_1.png",
-   "sha256": "c8ea34bb636c8980e2f70f3377702ba287fe73fc7212cd9c479ff068b73fb130",
-   "size": 5483
+   "sha256": "7029490663fd47786f442470942b1942eebde6afae837078c4812787d29b2528",
+   "size": 5659
   },
   {
    "path": "img/rc_aghanim_dagon_2.png",
-   "sha256": "83d6cfae59aa79f394292808b3eb6837c90d8ea40110d85a5464de6b20242500",
-   "size": 12761
+   "sha256": "aa0ad7aa1168eb3c01c01ffb4c0faf84e1fd6b6b895e31c466f0a7f686d49b49",
+   "size": 12920
   },
   {
    "path": "img/rc_gildedgear_gilded_ember.png",
