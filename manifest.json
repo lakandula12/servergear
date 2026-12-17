@@ -1,10 +1,10 @@
 {
- "version": "1ba61dd71cebe921",
+ "version": "9c780e71753656c0",
  "files": [
   {
    "path": "index.html",
-   "sha256": "c0385d436218de4f2820e64787b9979e7bcb05ee0b179179875f19b8cb635884",
-   "size": 164680
+   "sha256": "cb91974a6d659987472d3550bad66169a582a4d3e0cc85fa16c197ff06b9a308",
+   "size": 165527
   },
   {
    "path": "img/ag_aghanim_blessing.png",
