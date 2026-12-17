@@ -1,10 +1,10 @@
 {
- "version": "9c780e71753656c0",
+ "version": "f9324c763bd1fed3",
  "files": [
   {
    "path": "index.html",
-   "sha256": "cb91974a6d659987472d3550bad66169a582a4d3e0cc85fa16c197ff06b9a308",
-   "size": 165527
+   "sha256": "a97903e34db1859aedd9023bb5805e503ddb4e8d1f14d46af5128d4948d132d9",
+   "size": 180075
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -267,6 +267,11 @@
    "size": 914
   },
   {
+   "path": "img/gx_exchange_book.png",
+   "sha256": "b3688b3056ce6dfd73d8dc7b6b6f8f51e819e480719eca841fefdb17fc25c671",
+   "size": 3918
+  },
+  {
    "path": "img/gz_caramelized_apple.png",
    "sha256": "eb083837ee5a7c13b1b2cda14f5c7b37143db980e614b792589b1944d385edbb",
    "size": 800
@@ -385,6 +390,11 @@
    "path": "img/rc_aghanim_dagon_2.png",
    "sha256": "bbf67ab28f0e57b9dae47f93430fc192ea256d0ee09ef33f8f3502a326cd21cf",
    "size": 11259
+  },
+  {
+   "path": "img/rc_gearexchange_exchange_book.png",
+   "sha256": "1b4e28b28d567bd712888ce2f6154d00fb8a110d0ba06d949e089a011ba41e9f",
+   "size": 7544
   },
   {
    "path": "img/rc_gildedgear_gilded_ember.png",
