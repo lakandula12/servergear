@@ -1,5 +1,5 @@
 {
- "version": "8f356913a663db4b",
+ "version": "92e3cce86b486473",
  "files": [
   {
    "path": "index.html",
@@ -23,33 +23,33 @@
   },
   {
    "path": "img/ag_dagon_1_big.png",
-   "sha256": "dfbd004c1ca93de86c91ea43aecd5216c2ef70f0f7817de1ac88af0a4cf6da92",
-   "size": 108090
+   "sha256": "222a5955a0668216bcf45967220513de8a8febf46f81a346cd81b9ceab227b31",
+   "size": 112672
   },
   {
    "path": "img/ag_dagon_2_big.png",
-   "sha256": "2b05ebf0f23726f93bf2b0f6aee975f2b3f5ed243fef79de6cb6532d4a8c0ce8",
-   "size": 124424
+   "sha256": "09586c20f41382e9ba4898921960e350934c6845c12ba132346274f604379f71",
+   "size": 128803
   },
   {
    "path": "img/ag_dagon_3_big.png",
-   "sha256": "e4f8d9bbce8bee6c903661f513a73f4d7a1a906ef965a4b52d265ebe3e7aeb27",
-   "size": 128536
+   "sha256": "3da86e115709281a1e8abc67bf3d7653aa8a5cb69404eb567e2f2875d36db099",
+   "size": 131447
   },
   {
    "path": "img/ag_dagon_4_big.png",
-   "sha256": "7ac43f863536328d9f9f74e934bafc671813ea3f9a883ddc2e0ef660e1a56a97",
-   "size": 148952
+   "sha256": "7a40c0a11908f95fa282a1ac8d8def897ac0554aa7fb0aa00ba62563f8fff837",
+   "size": 152832
   },
   {
    "path": "img/ag_dagon_5.png",
-   "sha256": "57e56c7e6b4dd56bb1050520d1a916349e0a7e5ae8a166fc6bf30e655babe21d",
-   "size": 123111
+   "sha256": "f084b49113e48e89ca3bb621b28363b3d9b5704defdd3cb92985fb88aa38e570",
+   "size": 124364
   },
   {
    "path": "img/ag_dagon_5_big.png",
-   "sha256": "287b36149d7b99e416eb12521ac7871a69ed8dd593e9a590c69bc41d1229ac46",
-   "size": 159481
+   "sha256": "de5d222cbf02fd8e28505f3b0752d0673384c5face938f56f8d01a172ede0069",
+   "size": 159539
   },
   {
    "path": "img/ag_hero.png",
@@ -378,13 +378,13 @@
   },
   {
    "path": "img/rc_aghanim_dagon_1.png",
-   "sha256": "2b9241f033f02a192162fadd6b76612dfdd5195e2b88d58ec7d8d048bd9cbf76",
-   "size": 5302
+   "sha256": "c8ea34bb636c8980e2f70f3377702ba287fe73fc7212cd9c479ff068b73fb130",
+   "size": 5483
   },
   {
    "path": "img/rc_aghanim_dagon_2.png",
-   "sha256": "b96cfbc21b3cf00b933da4f6b3020ea32a124609b79a7c0deec2094e203768ce",
-   "size": 12513
+   "sha256": "83d6cfae59aa79f394292808b3eb6837c90d8ea40110d85a5464de6b20242500",
+   "size": 12761
   },
   {
    "path": "img/rc_gildedgear_gilded_ember.png",
