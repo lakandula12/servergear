@@ -1,10 +1,10 @@
 {
- "version": "6e28e30eaeca98db",
+ "version": "edc6cce8ddf1b34f",
  "files": [
   {
    "path": "index.html",
-   "sha256": "c5d0e7ef23bfcb9fd37decb0cbaadb308cb7d623c15bdcd04e408bb12f009892",
-   "size": 180810
+   "sha256": "9fab06bedd378f24fea161439ec528c1681731e33b06610140a7e0f0f108309b",
+   "size": 196961
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -845,6 +845,81 @@
    "path": "img/sg_warden_worn.png",
    "sha256": "b4358cb71b61d44455d45609633643941cc74204787c196b7a1b32322a554f21",
    "size": 7782
+  },
+  {
+   "path": "img/st_altar_of_the_accursed.png",
+   "sha256": "d54ac5013a73084ce63461645bcaf41c17e42cbb6a23c4d79679b1313ea48ab7",
+   "size": 3641
+  },
+  {
+   "path": "img/st_altar_of_the_sacred.png",
+   "sha256": "437e3536a4789285ef35a88e3b316c2ef2e4e86a6daccc9525f203692656fd34",
+   "size": 3248
+  },
+  {
+   "path": "img/st_chorus_plating.png",
+   "sha256": "f08d020c3dcaff8297dd4979a3480d8a3ef0a32c56c910666d660869997e4ff8",
+   "size": 758
+  },
+  {
+   "path": "img/st_empress_wings.png",
+   "sha256": "47e00fe40dde8832f3001247107758a5fd849ed094d935b3ac323be892673fba",
+   "size": 1066
+  },
+  {
+   "path": "img/st_enderite_shard.png",
+   "sha256": "057354120011ec551de9ed91048b661df5bdd6e0246cb0d50f26b792df28e9dd",
+   "size": 923
+  },
+  {
+   "path": "img/st_enderite_upgrade_smithing_template.png",
+   "sha256": "1aca648d9621bd3efd618a9e8bdf183c88a7484fb7d7b0c47d596cab96a06ec0",
+   "size": 791
+  },
+  {
+   "path": "img/st_flesh_piglin.png",
+   "sha256": "1f6c7037f9561b9e8003512bd6222710125617e605d4d9ebe37cb389bf6ea25b",
+   "size": 959
+  },
+  {
+   "path": "img/st_hallowed_ingot.png",
+   "sha256": "6bc03904715cef8348711a0e920db6e152483e4e4eaa0d734163e85ad799d1ad",
+   "size": 808
+  },
+  {
+   "path": "img/st_life_crystal.png",
+   "sha256": "490927923c2cf976aa9d5f858c85a9f14bc2e39338ba15215626bdec22363f2d",
+   "size": 819
+  },
+  {
+   "path": "img/st_pixie_dust.png",
+   "sha256": "100128481a69d3794860c5fab26d0e88064a60e262df32b4dfe59d56b73329fe",
+   "size": 691
+  },
+  {
+   "path": "img/st_purpur_key.png",
+   "sha256": "a84f2789f1c4634655a37fb4a0342086248e38381d82bf66ab14be49498e5086",
+   "size": 784
+  },
+  {
+   "path": "img/st_sand_rune.png",
+   "sha256": "9b036725c2a6d321e419fb85fa14a03fcec3c8675b3d24d2fba22c42ca335011",
+   "size": 881
+  },
+  {
+   "path": "img/st_shulker_helmet.png",
+   "sha256": "d47bb1b43737ab7c9b9ebb6ee1216823b363df0c44039346e02760a994148003",
+   "size": 469
+  },
+  {
+   "path": "img/st_starlight_soot.png",
+   "sha256": "100128481a69d3794860c5fab26d0e88064a60e262df32b4dfe59d56b73329fe",
+   "size": 691
+  },
+  {
+   "path": "img/st_voided_zombie.png",
+   "sha256": "c66760b89b0d6838cde1a9a00cff01653791be16f22bae10454e368b8ab2796f",
+   "size": 877
   },
   {
    "path": "img/tb_blood_oath_template.png",
