@@ -1,10 +1,10 @@
 {
- "version": "edc6cce8ddf1b34f",
+ "version": "a15b6fec9149ee88",
  "files": [
   {
    "path": "index.html",
-   "sha256": "9fab06bedd378f24fea161439ec528c1681731e33b06610140a7e0f0f108309b",
-   "size": 196961
+   "sha256": "898982ca38e703b79038894a84ebf9651b7c56afc0d10f1b6b790aa197d1914f",
+   "size": 283782
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -577,6 +577,411 @@
    "size": 11789
   },
   {
+   "path": "img/rc_stellarity_armor_champion_boots.png",
+   "sha256": "8c8cb006a0bde4a5626e6403e76151467b0cf8e23948f0b8214c878d0091b1d7",
+   "size": 7498
+  },
+  {
+   "path": "img/rc_stellarity_armor_champion_chestplate.png",
+   "sha256": "54faeb9d588e2a977263189007924df9f14d59e6ff62f44fd0872eaf86ab69c7",
+   "size": 9708
+  },
+  {
+   "path": "img/rc_stellarity_armor_champion_helmet.png",
+   "sha256": "741599aa2686a38a9f1b7a4b51afa8f58067ca0b08b67ef79f7e019b7e62ee68",
+   "size": 7314
+  },
+  {
+   "path": "img/rc_stellarity_armor_champion_leggings.png",
+   "sha256": "afaf6931df0c33e5a84571356767834b1f5525e9163696304168a616fd1a6886",
+   "size": 6917
+  },
+  {
+   "path": "img/rc_stellarity_armor_floral_boots.png",
+   "sha256": "a0076975f9d91f3b612c202f05fbb749ac9e5e1e5ece2d4aedd594016874ae77",
+   "size": 13607
+  },
+  {
+   "path": "img/rc_stellarity_armor_floral_chestplate.png",
+   "sha256": "2786e25ca5a233fdae02276d54005747ce8e13e1181917827795f39ec07cd506",
+   "size": 15371
+  },
+  {
+   "path": "img/rc_stellarity_armor_floral_helmet.png",
+   "sha256": "cb76c7db628ebf592f8593c7c10bd945045b04be60e8462ce5d760f1934840a9",
+   "size": 13204
+  },
+  {
+   "path": "img/rc_stellarity_armor_floral_leggings.png",
+   "sha256": "10196296d6b7e0206b4b7aece1aad16ee5aef445a8e42a383c7a8c27f9051182",
+   "size": 13775
+  },
+  {
+   "path": "img/rc_stellarity_armor_hallowed_boots.png",
+   "sha256": "ffbee708c3f7b843613c12bca112d27118da7d8ee81e1e08b37509aa41c31253",
+   "size": 8245
+  },
+  {
+   "path": "img/rc_stellarity_armor_hallowed_chestplate.png",
+   "sha256": "cd30dfcb9f7d299cb5ca9f702b051f4db5827f92df76d1f66bc2f18fda607181",
+   "size": 10424
+  },
+  {
+   "path": "img/rc_stellarity_armor_hallowed_helmet.png",
+   "sha256": "63de86b115b6f4a054f4ee2259d6aa24d260ae09bba0994a3b2f3c47c0b01bf8",
+   "size": 8302
+  },
+  {
+   "path": "img/rc_stellarity_armor_hallowed_leggings.png",
+   "sha256": "2d552ff3feaf627bb5fbef97a12647eb55a8b11c06e2fc202121cb6808aaa055",
+   "size": 8821
+  },
+  {
+   "path": "img/rc_stellarity_armor_shulker_boots.png",
+   "sha256": "30e5338df2eba4448b45975930f02dffda8a362699e3e3320928d450458d445c",
+   "size": 7216
+  },
+  {
+   "path": "img/rc_stellarity_armor_shulker_chestplate.png",
+   "sha256": "78acb216b5e06fd6caa4c038a1a34f38f4bbd3e482356c22a12879b219d58fd0",
+   "size": 9687
+  },
+  {
+   "path": "img/rc_stellarity_armor_shulker_helmet.png",
+   "sha256": "66bff358f535d5254a901e0e09a3310749c70a480f877ac6284261c20da2e6f3",
+   "size": 6666
+  },
+  {
+   "path": "img/rc_stellarity_armor_shulker_leggings.png",
+   "sha256": "2bf2428fbc4d732c9d4a54e8377755d4bddfa37d6acd29b88d690cc2f1968f0c",
+   "size": 8199
+  },
+  {
+   "path": "img/rc_stellarity_book_endonomicon.png",
+   "sha256": "b33cdd049a54b3bc9a459b4b2d8bc54cf527f137a7dc8e5fe88f0e49a4717fc1",
+   "size": 10273
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_experience_bottle.png",
+   "sha256": "f676a3b965fbeb937dfac331e6e9a5ebbad0b31c3459b8fbb7755062101a916f",
+   "size": 9142
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_food_candied_chorus_fruit.png",
+   "sha256": "16f2405ff16b60bc11d4f84750176b9471b04a14e5913147d0ed13913c9a57e0",
+   "size": 9037
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_food_chorus_juice.png",
+   "sha256": "c708d5b6e76b003e81c80653a250bd6eec7e4ad7359eac51fa0c9d443ec4c667",
+   "size": 6125
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_food_chorus_pie.png",
+   "sha256": "887e90d2f7f299c1066e94fed59f7b260d184c1af5003df7444969d853ffffda",
+   "size": 8973
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_food_chorus_stew.png",
+   "sha256": "8c814a4b65129746abe3cbb44aa1023cdad9992704b5cd23ce9d115a34fcbc07",
+   "size": 13285
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_food_fried_chorus_fruit.png",
+   "sha256": "613d677a908ebf464c81ea74b61eb739acb34c3d32a07a3dd8121d151c467e70",
+   "size": 9092
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_food_frozen_carpaccio.png",
+   "sha256": "daf0c67733b6572ad12054d03110f0e889f890f3e97c157774073ea689446963",
+   "size": 12542
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_food_golden_chorus_fruit.png",
+   "sha256": "85c9eadb3ac07863cdba6446894c1ad45b5da531f40e3fc92ab6d18f3b0a4580",
+   "size": 13706
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_food_grilled_enderman_flesh.png",
+   "sha256": "ddba5b9a1faaf2680adfb63bddb9394167ce29635ff03b4e53b61fbf8fefaf49",
+   "size": 8568
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_food_pho.png",
+   "sha256": "9ac2ffac2eef5990dd1a18e0288a966944c817610a8e5a2d15422ee857c0df02",
+   "size": 8447
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_food_prismatic_sushi.png",
+   "sha256": "9a4e8b70d1bd8e320012d9ba568d1c7585cf926a536609250a0ef5ad12c02cd0",
+   "size": 9325
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_food_shepherd_pie.png",
+   "sha256": "c98162eee49b5f4c103a5003e4351115d379567bec595696a3c30c691002fe32",
+   "size": 13705
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_food_sushi.png",
+   "sha256": "8b895c6893d4c9bdbf1f820065493f3618d62f005cf9584c1df69ef6fe3d114b",
+   "size": 9298
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_blind_rage_potion.png",
+   "sha256": "81915b6f203fcb0be3b150b9b92e7c864cfa45bbd941acc676120f303538e894",
+   "size": 8612
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_blind_rage_potion_ext.png",
+   "sha256": "fac5028033d5de4cf0f8470b557d4df76acf436ffb5746ca7c2edc645c48e880",
+   "size": 7838
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_endurance_potion.png",
+   "sha256": "0e083758c6f335bdf7f4596c73f7ab4e2ebdf284d24e9118011ce837454269df",
+   "size": 8522
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_endurance_potion_ext.png",
+   "sha256": "9403e44c4944d9c12735895dea993619b29dec15ff430098d7fcbbfb4e79ed11",
+   "size": 7972
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_endurance_potion_ii.png",
+   "sha256": "c189feccc5e14504ac89f26eab31954ce9c15aff089a0f7e77229fb797f2a116",
+   "size": 8012
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_entanglement_potion.png",
+   "sha256": "14bbc5a6410f219dc9dddf193b5fda1e50123447f38992dd7946d13b9445d596",
+   "size": 8620
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_entanglement_potion_ext.png",
+   "sha256": "158f1c01eb045b863aff5cb04ab61f0e6d6d5dc6366fcbdfba26559a405a370c",
+   "size": 7971
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_entanglement_potion_ii.png",
+   "sha256": "3ac69fcce16e623d179caca15d8f234512cbfad9d4a3d69dbbd4c1f47b1c1e6c",
+   "size": 8005
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_frost_cloud_potion.png",
+   "sha256": "9c568dc8f58edc32d161ca3165533540c71e9233743ea9869d0cb6bf81e31df8",
+   "size": 12283
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_hellfire_treader_potion.png",
+   "sha256": "d523e91ccb9ce6895dbe3044fa0fbd72853b6fbebf139c563ad2931c4268817f",
+   "size": 8516
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_hellfire_treader_potion_ext.png",
+   "sha256": "b6a7226787e11dc725667744640edecf48b77eb42e9f5a4a226dc5dd64ee3b0b",
+   "size": 7870
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_hellfire_treader_potion_ii.png",
+   "sha256": "2c5d6560317e21890a40d47480e6327e6ecde23816472b762a7c3991f36e7824",
+   "size": 7909
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_lifeforce_potion.png",
+   "sha256": "863b78a10915ba896df5ac06edfe019d3c4848f6b6bf9e6717f29a458d92e206",
+   "size": 8663
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_lifeforce_potion_ext.png",
+   "sha256": "835e6406657712e63c2a9d4819e626aea578e295b4515dc489343bd8d2e9c947",
+   "size": 7964
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_lifeforce_potion_ii.png",
+   "sha256": "10a0899f0be0f4f9105598937b543094b02e0c2a741fd0fe997b56f0258d9c26",
+   "size": 7997
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_luck_potion.png",
+   "sha256": "57d5cc1f5b191e2f1708a1ec60035507bb1ae32571aea9b8a521da9b90f6710a",
+   "size": 8746
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_poseidons_nectar.png",
+   "sha256": "919f306a2cd670b8fba95b305a864fd84e7c3be4b8351b60777dd53a48ab795e",
+   "size": 9298
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_red_potion.png",
+   "sha256": "0be54e0cdadda46fc44d72c2d1d040840a0b4a73373a7481d826ece05394f571",
+   "size": 13813
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_regeneraga.png",
+   "sha256": "b866b56587cd3b0d42e49a5c33279d4967212a7c44d0b2a319580dea169e8ba8",
+   "size": 9500
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_regeneraga_ii.png",
+   "sha256": "d10b3310d51101c503978a1e0818a3e6c3d831f8d7d36a26de576607cc1b1c36",
+   "size": 7925
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_royal_jelly.png",
+   "sha256": "466234624bce155e010a92a613afc9b1407bc198bc9a6b4b0a8ff881d33a0a0d",
+   "size": 8488
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_royal_jelly_ii.png",
+   "sha256": "a1227ca27d2d6020d2df532d19d1a5ed76db4a8a895c9bffed31fdfffa939a3f",
+   "size": 8015
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_spelunker_potion.png",
+   "sha256": "f0f8dcf7a06b24705c33cfe267a813b5c84337c010ef7d6e4e5d8f033d6032f6",
+   "size": 8270
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_spelunker_potion_ext.png",
+   "sha256": "70240b26253d9b1f65d9ae4b6e7ee1feed66e5b8f9a9a419f5683564303ad864",
+   "size": 7853
+  },
+  {
+   "path": "img/rc_stellarity_cauldron_potion_spelunker_potion_ii.png",
+   "sha256": "f42b782487f524370b10f91753ae3a192242a25dc2122502adee1cb890c6589c",
+   "size": 7892
+  },
+  {
+   "path": "img/rc_stellarity_material_chorus_plating.png",
+   "sha256": "dcfe2f871f302a471c3ec9019d951851da719dc0f4599cd619149bf1625a6986",
+   "size": 8204
+  },
+  {
+   "path": "img/rc_stellarity_spellbook_book_of_conveyance.png",
+   "sha256": "e8748681d7462cf38b2dea8ec46f4002942850b2e8376b378a567f4c5b87b799",
+   "size": 11405
+  },
+  {
+   "path": "img/rc_stellarity_spellbook_book_of_jinx.png",
+   "sha256": "64f50282be62e567138de17adf5ce0b9ac33addc36d02f3e5ea218c05fa7df79",
+   "size": 11869
+  },
+  {
+   "path": "img/rc_stellarity_template_copy.png",
+   "sha256": "2d8c771d376c3be2089d786747fd7de2ac97c828c71b46b5d04f6338dcf368db",
+   "size": 13455
+  },
+  {
+   "path": "img/rc_stellarity_tool_shulker_axe.png",
+   "sha256": "e6b043e1e065f00a630cdabf047cfe5e381b1504dc5185dad1a342064f77f456",
+   "size": 8363
+  },
+  {
+   "path": "img/rc_stellarity_tool_shulker_hoe.png",
+   "sha256": "793dad8c3c89d473578b68f5e2ac9965a4ca678d3d443c23f843731effe89d42",
+   "size": 8162
+  },
+  {
+   "path": "img/rc_stellarity_tool_shulker_pickaxe.png",
+   "sha256": "411e09468347f282db290961349920c9982c8f0aa7fdc60d827da87f130f9ede",
+   "size": 8303
+  },
+  {
+   "path": "img/rc_stellarity_tool_shulker_shovel.png",
+   "sha256": "52a7f2918c8d4ddbb454b6311d35433f885438bd6bc1bd14093e69ef4c060d61",
+   "size": 8023
+  },
+  {
+   "path": "img/rc_stellarity_tool_shulker_spear.png",
+   "sha256": "6912e2d772e5dadf268253c2d8c30f279af54960f89ac269dce1fb48a895d485",
+   "size": 8891
+  },
+  {
+   "path": "img/rc_stellarity_tool_shulker_sword.png",
+   "sha256": "cda69d005e5ab92c75bd7ff83e7de8c8b93c9573b15ad80a0f4f1de1ca2cb5c0",
+   "size": 9211
+  },
+  {
+   "path": "img/rc_stellarity_trinket_crest_of_the_end.png",
+   "sha256": "70bcfcea99224ebb42c3c9e73da86cf3e1ee08d09efccf54d891def4d7bfc354",
+   "size": 9527
+  },
+  {
+   "path": "img/rc_stellarity_trinket_satchel_of_voids.png",
+   "sha256": "bb2d57b850c22ace04684f4e8d72a82cfc66014c0a72716884927b439af70a31",
+   "size": 10941
+  },
+  {
+   "path": "img/rc_stellarity_void_pendant_amethyst.png",
+   "sha256": "84803bbfb93e9443b6cc9d61f6d8252d82eb8b3694b0fde157ac1febfa9eab79",
+   "size": 8936
+  },
+  {
+   "path": "img/rc_stellarity_void_pendant_copper.png",
+   "sha256": "b374e117942186b398177f4033266859993ae5dc75abef4c55c736937311d269",
+   "size": 9002
+  },
+  {
+   "path": "img/rc_stellarity_void_pendant_diamond.png",
+   "sha256": "44cfca5f23d4f3afbf1bdaa45d92989621a88ba3c58688de17ee555618753b5e",
+   "size": 9008
+  },
+  {
+   "path": "img/rc_stellarity_void_pendant_emerald.png",
+   "sha256": "81437f98d8a8cfc2c72f553995b50d3db072157ef2358deafb73d99b6955e966",
+   "size": 8897
+  },
+  {
+   "path": "img/rc_stellarity_void_pendant_gold.png",
+   "sha256": "d0df70f324fc4bc514427606ded5c51150e8f50b65cf5b5116e6cc55970b9ab3",
+   "size": 8954
+  },
+  {
+   "path": "img/rc_stellarity_void_pendant_iron.png",
+   "sha256": "064328dab682655ff34b68600e480582ef66cf36c15ff389e1c31a0e66461cb2",
+   "size": 8911
+  },
+  {
+   "path": "img/rc_stellarity_void_pendant_lapis.png",
+   "sha256": "3590216a5b864e912ffd15dd0e6fe8ddaf65f54c26a51ba55c8c399ef4f1cc1b",
+   "size": 8969
+  },
+  {
+   "path": "img/rc_stellarity_void_pendant_netherite.png",
+   "sha256": "9c4bf8c526097ef90b1d44ba5ecc08ddafabb97e954d9bf5fc9aadd237e15021",
+   "size": 8999
+  },
+  {
+   "path": "img/rc_stellarity_void_pendant_quartz.png",
+   "sha256": "fd097203c011c893987baa0b9dfe3cc47bbafcd702e2734dc6702665672d4fae",
+   "size": 9135
+  },
+  {
+   "path": "img/rc_stellarity_weapon_sandstorm_trident.png",
+   "sha256": "d4d0bcc2e44d2d684146833aea801563f0b262c857a03887160fdb0cf7932de6",
+   "size": 8529
+  },
+  {
+   "path": "img/rc_stellarity_weapon_spectral_fury.png",
+   "sha256": "eef97fe4f7ad529ff4231015aa51219dea20882a84a567613a0f276441cd5bc2",
+   "size": 10253
+  },
+  {
+   "path": "img/rc_stellarity_weapon_tamaris.png",
+   "sha256": "3faad399dab2e45dae09b1de072a319dd37cff7541241a0a7dfed6bb97732e01",
+   "size": 9249
+  },
+  {
+   "path": "img/rc_stellaritybridge_altar_of_the_accursed.png",
+   "sha256": "ab94040bb95200ccc9757d299718fdc65a555eaf3bbc65f86d7eb46d08f6be4f",
+   "size": 22454
+  },
+  {
+   "path": "img/rc_stellaritybridge_altar_of_the_sacred.png",
+   "sha256": "2fb1116ea59c3c55afe0af4464555d1da54049189032a90f848defc44c224169",
+   "size": 24624
+  },
+  {
    "path": "img/rc_tidebound_blood_oath_template_copy.png",
    "sha256": "3e3155d943e5c4e85bdd078318b216545cd7994587f0330b3f16859bfc880765",
    "size": 12312
@@ -862,9 +1267,9 @@
    "size": 758
   },
   {
-   "path": "img/st_empress_wings.png",
-   "sha256": "47e00fe40dde8832f3001247107758a5fd849ed094d935b3ac323be892673fba",
-   "size": 1066
+   "path": "img/st_dragon_wings.png",
+   "sha256": "740ffeadd6f7b35de5ab6e755c14f8614bf4d5424c1abd92dd14242ede7f3321",
+   "size": 706
   },
   {
    "path": "img/st_enderite_shard.png",
@@ -877,9 +1282,34 @@
    "size": 791
   },
   {
-   "path": "img/st_flesh_piglin.png",
-   "sha256": "1f6c7037f9561b9e8003512bd6222710125617e605d4d9ebe37cb389bf6ea25b",
-   "size": 959
+   "path": "img/st_face_ender_cat.png",
+   "sha256": "ce17cfd03e171ceee8890ad1b088203b98a1ead90c34afb13ef3668a3d9c20cd",
+   "size": 377
+  },
+  {
+   "path": "img/st_face_ender_chicken.png",
+   "sha256": "145bcdc65d92064024c9baf58c9e65dbaa7426ab2a27b108211d15c27a539ca7",
+   "size": 417
+  },
+  {
+   "path": "img/st_face_ender_cow.png",
+   "sha256": "3356ff3fa9eea24b6fa5f1110181769bbcb98607254f20d2abf6c27be7beca1b",
+   "size": 506
+  },
+  {
+   "path": "img/st_face_ender_pig.png",
+   "sha256": "9752c9d3a3e5d014a00b067220a88e4c2fb2c21501d01a3e3949b239c4765e3f",
+   "size": 464
+  },
+  {
+   "path": "img/st_face_ender_wolf.png",
+   "sha256": "2e94e7e2a0a4bb866658955aa37e0d66ae5a69b473959ec141a10032cc91944b",
+   "size": 485
+  },
+  {
+   "path": "img/st_gilded_purpur_key.png",
+   "sha256": "34314643ceb2d801f367c886a9ffb8adcc2be705c042d6177156cd2cf8cff948",
+   "size": 908
   },
   {
    "path": "img/st_hallowed_ingot.png",
@@ -892,9 +1322,9 @@
    "size": 819
   },
   {
-   "path": "img/st_pixie_dust.png",
-   "sha256": "100128481a69d3794860c5fab26d0e88064a60e262df32b4dfe59d56b73329fe",
-   "size": 691
+   "path": "img/st_pixie_in_a_jar.png",
+   "sha256": "70169a315f18ea46ba60ea5ab429baf82072c93e77ca8418beff1e5b20e731bc",
+   "size": 3404
   },
   {
    "path": "img/st_purpur_key.png",
@@ -907,9 +1337,9 @@
    "size": 881
   },
   {
-   "path": "img/st_shulker_helmet.png",
-   "sha256": "d47bb1b43737ab7c9b9ebb6ee1216823b363df0c44039346e02760a994148003",
-   "size": 469
+   "path": "img/st_shulker_body.png",
+   "sha256": "5976701bd3770887620109c8928c65b5a0580d7f303bb85d33451a93215df24c",
+   "size": 590
   },
   {
    "path": "img/st_starlight_soot.png",
@@ -917,9 +1347,759 @@
    "size": 691
   },
   {
-   "path": "img/st_voided_zombie.png",
-   "sha256": "c66760b89b0d6838cde1a9a00cff01653791be16f22bae10454e368b8ab2796f",
-   "size": 877
+   "path": "img/st_winged_key.png",
+   "sha256": "880cd4b2d44e38f4e5b535fa61a455ba9841f5908a859603e74eb190e1c8208c",
+   "size": 946
+  },
+  {
+   "path": "img/stg_armor_champion.png",
+   "sha256": "1c5cb6c9bd11837fad5afabafd747a9a01c07068801cd4fde4caf2b02c62b98b",
+   "size": 40367
+  },
+  {
+   "path": "img/stg_armor_floral.png",
+   "sha256": "842dc08953badeca0a575d4f9017ddf09cba68c0ae3a4db0ca45aae490e5743a",
+   "size": 45777
+  },
+  {
+   "path": "img/stg_armor_hallowed.png",
+   "sha256": "4920815e7820ab82066a8298cc3942eff035c688397a52d143177748d4fbdfe1",
+   "size": 10967
+  },
+  {
+   "path": "img/stg_armor_shulker.png",
+   "sha256": "9cdd78e55670d01f94785265cadafb31efc5ad22466ab5bc077e808387984be6",
+   "size": 40528
+  },
+  {
+   "path": "img/stg_empress.png",
+   "sha256": "c060d09ab0fcee36de243b4f318a0d180c2e09511ad431b536ec3d78dff32456",
+   "size": 53522
+  },
+  {
+   "path": "img/stg_empress_day.gif",
+   "sha256": "0abd655735df2663cf900bd1a7edcf35cde4c5a4fff8dbaadb40d008e5fdf26d",
+   "size": 309228
+  },
+  {
+   "path": "img/stg_empress_night.gif",
+   "sha256": "b9ad5fc6bcae068c095c424b06fad625eab074d9a53d85aa7195cb752834e6d5",
+   "size": 309182
+  },
+  {
+   "path": "img/stg_empress_radiant.gif",
+   "sha256": "c9378898f4a72bb19aa4673014b100924e8ea97169e8c67ea6bc2e74428c391f",
+   "size": 309150
+  },
+  {
+   "path": "img/stg_void_fishing.png",
+   "sha256": "7f08bdcf7ae1eae0eefbf628984fc3e7908879cf377797f3c3feebe2317d548b",
+   "size": 116710
+  },
+  {
+   "path": "img/sti_armor_champion_boots.png",
+   "sha256": "ed29bddb00c53434da11506ca29b500608428032312e786b92830f99a1f79ae3",
+   "size": 374
+  },
+  {
+   "path": "img/sti_armor_champion_chestplate.png",
+   "sha256": "4f1b65096d473a06598a5581c9606ba007dc8fda8dfe5d75bb429fe4fe74a35f",
+   "size": 606
+  },
+  {
+   "path": "img/sti_armor_champion_helmet.png",
+   "sha256": "1333e2441946e52aaaf4d1c0602350a622b207f12a6a84cf1fe20b72b4b8b24e",
+   "size": 386
+  },
+  {
+   "path": "img/sti_armor_champion_leggings.png",
+   "sha256": "8d112fc001d7f88246936013aa0fe8d6184b44c8cbc1dbce854936d06a39d7b8",
+   "size": 358
+  },
+  {
+   "path": "img/sti_armor_elytra_dragon_wings.png",
+   "sha256": "5760cd1fce4baf87ce66d0ffff7a38913f2aceb89760cdc80b6aa066a8184e87",
+   "size": 487
+  },
+  {
+   "path": "img/sti_armor_elytra_empress_wings.png",
+   "sha256": "a2f0b8795403957a64496e5225504643b7b2474549154d26398dcccbbaa008b8",
+   "size": 797
+  },
+  {
+   "path": "img/sti_armor_elytra_phantom_wings.png",
+   "sha256": "efa2bbff5a8ce93dc719ae121e25bf2da4759334df7868f567361831e2c9a551",
+   "size": 475
+  },
+  {
+   "path": "img/sti_armor_floral_boots.png",
+   "sha256": "9c013048d08e1efc9f9b4f0e40f09306a46c18f828d5968c9ad93935af999de0",
+   "size": 463
+  },
+  {
+   "path": "img/sti_armor_floral_chestplate.png",
+   "sha256": "f163c566c55337d93305cf841ac87a278f0292592000ff82d1f8bfe5e85ee437",
+   "size": 638
+  },
+  {
+   "path": "img/sti_armor_floral_helmet.png",
+   "sha256": "6e9a049b139ea330f2d1db79d2312a47a46938c92ef787bca7e7c7e34c0ba540",
+   "size": 472
+  },
+  {
+   "path": "img/sti_armor_floral_leggings.png",
+   "sha256": "9e62596e4c156d53216f0e874d94becb2424a62d63b6e706169e75bdfc2ae1f1",
+   "size": 515
+  },
+  {
+   "path": "img/sti_armor_hallowed_boots.png",
+   "sha256": "09d737bdf2ab3b72510ffafd50c04513bb62bdd98984cc997c74ae59f86fe6af",
+   "size": 583
+  },
+  {
+   "path": "img/sti_armor_hallowed_chestplate.png",
+   "sha256": "f37e3d40de69f64d79e1ddf599f5f35766a426f3f506ee1b5c52cbf478a7ff01",
+   "size": 776
+  },
+  {
+   "path": "img/sti_armor_hallowed_helmet.png",
+   "sha256": "05d517934f0493578c71e1c290f8dee9fc0eadd15b95f548b9c34e7f3ae318d1",
+   "size": 593
+  },
+  {
+   "path": "img/sti_armor_hallowed_leggings.png",
+   "sha256": "41b7c62ea755a5ffecdb230fae9e139915c5a1e565fa45aaea99cda20f46066f",
+   "size": 584
+  },
+  {
+   "path": "img/sti_armor_reinforced_horse_armor.png",
+   "sha256": "dcd560f20e44b4436c7c992b72bdad7310e89a82d6394ed7fd46f7c98c1dfd10",
+   "size": 432
+  },
+  {
+   "path": "img/sti_armor_shulker_boots.png",
+   "sha256": "13bda91bdd1b9fa2cf8f1685e6a46c63bc88d83fea841450ed57747c42926744",
+   "size": 351
+  },
+  {
+   "path": "img/sti_armor_shulker_chestplate.png",
+   "sha256": "73d2fa332a18982d4b9dcc2a6806455fba69b7eefc6efaafc66308cc4340e08d",
+   "size": 653
+  },
+  {
+   "path": "img/sti_armor_shulker_helmet.png",
+   "sha256": "63fc39328f03948efd2a59e00ed3170a3b01bc10377db09b585a7b39129710b4",
+   "size": 335
+  },
+  {
+   "path": "img/sti_armor_shulker_leggings.png",
+   "sha256": "444a02e35c9c9b825e67b73e32cb89e4797dbef6412eb740f57ba402b68e0598",
+   "size": 439
+  },
+  {
+   "path": "img/sti_book_endonomicon.png",
+   "sha256": "2992f13cdddc90509cd1134a1676a18c7e372adcb2799f465de98ba5c06a867c",
+   "size": 740
+  },
+  {
+   "path": "img/sti_book_flavors_of_the_void.png",
+   "sha256": "0ceec570b70b3877d26f4b58d60bb1e8bd752c6ed49d595117f2118efc6bd193",
+   "size": 841
+  },
+  {
+   "path": "img/sti_food_candied_chorus_fruit.png",
+   "sha256": "fbab902246dc9e18e5f2b4ef9d6a123f7bd43d88d0c83e27260cb238ab5ad6ba",
+   "size": 687
+  },
+  {
+   "path": "img/sti_food_chorus_juice.png",
+   "sha256": "6b210b5920c4ec15abb7a43f9f3f81fd89c29a16fe2d57631a0b743b4984f729",
+   "size": 301
+  },
+  {
+   "path": "img/sti_food_chorus_pie.png",
+   "sha256": "6f5c4ee5fe6b329ad8359de14aa785c3b830b82b58f5905b82f8e1146dd613ac",
+   "size": 525
+  },
+  {
+   "path": "img/sti_food_chorus_stew.png",
+   "sha256": "9a1aca76c6d89b67e602231c7dc2b95f999c42f0cd944257fbb55051033b800a",
+   "size": 441
+  },
+  {
+   "path": "img/sti_food_enderman_flesh.png",
+   "sha256": "59f9ff444c71a0d324d33936df5056c1e242e09bb67bec47829a7e1fd620951e",
+   "size": 604
+  },
+  {
+   "path": "img/sti_food_fish_amethyst_budfish.png",
+   "sha256": "019dc5100b32bae6cbb6b9f4b44dfde44f798bea6b822744c35bdf34713100a2",
+   "size": 646
+  },
+  {
+   "path": "img/sti_food_fish_bubblefish.png",
+   "sha256": "a72dc520ce71239aa328015841a52f46c59a8f0a5fd4a8eb9968fb035805539d",
+   "size": 352
+  },
+  {
+   "path": "img/sti_food_fish_crimson_tigerfish.png",
+   "sha256": "28cc6d7891f3f54027751008719255c94cbf9237563c7dfdf1b451b5645e3107",
+   "size": 615
+  },
+  {
+   "path": "img/sti_food_fish_crystal_heartfish.png",
+   "sha256": "ff418a60f88c7ea375afb121e4b508b47fb89a5eba74f43f52167b6ffa0d1808",
+   "size": 651
+  },
+  {
+   "path": "img/sti_food_fish_ender_koi.png",
+   "sha256": "13452e01a633ec6fe983c80adfc8163197c826e84b5f42a6eab2b48fe364a9f3",
+   "size": 735
+  },
+  {
+   "path": "img/sti_food_fish_flarefin_koi.png",
+   "sha256": "3dae8a040dbc195a4ff509face47f5f4d8c427376be7a027a182264f4078a7be",
+   "size": 602
+  },
+  {
+   "path": "img/sti_food_fish_fleshy_piranha.png",
+   "sha256": "420da9ed58887195de004a2fd180dc745e5524ffe4c18dc819dce1ee530c122d",
+   "size": 654
+  },
+  {
+   "path": "img/sti_food_fish_frost_minnow.png",
+   "sha256": "26e09821db5a4825f43d1cb39abd58e859c4223c0a5ef1bf00d4a08d735f5b5e",
+   "size": 465
+  },
+  {
+   "path": "img/sti_food_fish_goosh.png",
+   "sha256": "b894d3434e4cf3653cbd751808873aab7368c31ea0a119c6eb71122c132a8b6c",
+   "size": 672
+  },
+  {
+   "path": "img/sti_food_fish_overgrown_cod.png",
+   "sha256": "cff20e5cad32e0c582d64e0c9e06a9bd39854cd60704a6295baa66eee79c66e9",
+   "size": 634
+  },
+  {
+   "path": "img/sti_food_fish_potassifish.png",
+   "sha256": "11ea97d67b94629b763467e34e4917037427f6e256f78358b8c47f5b5c538735",
+   "size": 610
+  },
+  {
+   "path": "img/sti_food_fish_prismite.png",
+   "sha256": "6843a67e2d0c59b8df2cb0d51f76cd7ea5164b66eed5a138d12faeeee542dcef",
+   "size": 604
+  },
+  {
+   "path": "img/sti_food_fish_pufferfish.png",
+   "sha256": "513e9005812cad1c1dbf99ab38e009ea818589b86612827e56918dbf54d504e8",
+   "size": 731
+  },
+  {
+   "path": "img/sti_food_fried_chorus_fruit.png",
+   "sha256": "87c9daf735ca982029def9a11bb17524c01bf429d831cbe02a00a1f59eb4360a",
+   "size": 681
+  },
+  {
+   "path": "img/sti_food_frozen_carpaccio.png",
+   "sha256": "a061e87c375954e35760a03a7d1f13fcd40a3a79860e17c9901ad13c2ba69dc2",
+   "size": 564
+  },
+  {
+   "path": "img/sti_food_golden_chorus_fruit.png",
+   "sha256": "aa98de2dba00fab73d21074b2302515aab131b274a40dd72e000350f00a884a9",
+   "size": 541
+  },
+  {
+   "path": "img/sti_food_grilled_enderman_flesh.png",
+   "sha256": "3fe693cc9012ab05f1caa3f84f8b9ca689537e447aa59d5ee7b79b74d6e19791",
+   "size": 516
+  },
+  {
+   "path": "img/sti_food_loaf_of_plenty.png",
+   "sha256": "c935a8172fd8884374c56cf41f2df248e3c725e06cfa7592dcae73ea44e316a2",
+   "size": 473
+  },
+  {
+   "path": "img/sti_food_pho.png",
+   "sha256": "12fb353a638f6bdbbea04092be23790045f5ed50a2ce74bdc5937d727117436b",
+   "size": 586
+  },
+  {
+   "path": "img/sti_food_prismatic_sushi.png",
+   "sha256": "530763faa68434d1c28b85c8bf3f5cf5d0048aa9cd329e4e94499eeb51860e2b",
+   "size": 642
+  },
+  {
+   "path": "img/sti_food_shepherd_pie.png",
+   "sha256": "fd620ed5cb6f48a9a10eaca396e68a80410c22272e35b9e5c2b043e5eed10fe6",
+   "size": 770
+  },
+  {
+   "path": "img/sti_food_shulker_body.png",
+   "sha256": "6f3d22bb0e269db3549260839756d27a9024648045183477f275f1d233f7f48d",
+   "size": 2048
+  },
+  {
+   "path": "img/sti_food_sushi.png",
+   "sha256": "8961accf4a128680075972d4a626e08138c65f1547568f79f9563487e9c447ac",
+   "size": 636
+  },
+  {
+   "path": "img/sti_food_suspicious_stew_absorption.png",
+   "sha256": "0be9c99e5ebc9b52023e50692dc30bf3dec412f384659174c67fd9c77c2e18a9",
+   "size": 440
+  },
+  {
+   "path": "img/sti_food_suspicious_stew_levitation.png",
+   "sha256": "0be9c99e5ebc9b52023e50692dc30bf3dec412f384659174c67fd9c77c2e18a9",
+   "size": 440
+  },
+  {
+   "path": "img/sti_food_suspicious_stew_strength.png",
+   "sha256": "0be9c99e5ebc9b52023e50692dc30bf3dec412f384659174c67fd9c77c2e18a9",
+   "size": 440
+  },
+  {
+   "path": "img/sti_ingredients_ender_egg.png",
+   "sha256": "6a9fe99f8c218fcf382db12a3f43277ea634db8e32c7ef92a01dfa4c5c8ab628",
+   "size": 507
+  },
+  {
+   "path": "img/sti_keys_gilded_purpur_key.png",
+   "sha256": "17ffba866a49b095c4b4764996459fa81f9d53b95ecc9f908863be9495153cb0",
+   "size": 652
+  },
+  {
+   "path": "img/sti_keys_purpur_key.png",
+   "sha256": "e310115774e1da0b4dc55312e117b26b53aa357cfa8acfbbaf0605236848fd98",
+   "size": 536
+  },
+  {
+   "path": "img/sti_keys_winged_key.png",
+   "sha256": "fc4ca2384e33371dd8b01d7cb44e8ccf2b9214cc0d2c3106353b342c1f12c359",
+   "size": 684
+  },
+  {
+   "path": "img/sti_maps_chapel_of_light.png",
+   "sha256": "7198d59710ddbb70f99d5f42833d1d13b41a3938151a38f2de12e27318af069b",
+   "size": 688
+  },
+  {
+   "path": "img/sti_maps_end_city.png",
+   "sha256": "57792b1d8aa672ed9e0e88f5a93fe092297d3ff9b45bd3f97e92ed1025c0adba",
+   "size": 1004
+  },
+  {
+   "path": "img/sti_maps_floating_treasure.png",
+   "sha256": "ed56513878186797f972ae80babd55f355c6154c4d991407cffaf974afa371ca",
+   "size": 654
+  },
+  {
+   "path": "img/sti_maps_village.png",
+   "sha256": "7a5ea56f9e2ecedb505864b7eb6ba9b57ae6ec3bf10d44104998fc5decb8f04d",
+   "size": 690
+  },
+  {
+   "path": "img/sti_material_chorus_petal.png",
+   "sha256": "a5bbab50c674add52929e989519cde13cd491a8666818396e9d04ecf29e4bbe5",
+   "size": 485
+  },
+  {
+   "path": "img/sti_material_chorus_plating.png",
+   "sha256": "500d64537229028d2beb287137b08b1ec178fd7d59bf61a1b53f8ceffb854554",
+   "size": 508
+  },
+  {
+   "path": "img/sti_material_empty_enchanted_book.png",
+   "sha256": "821e2cd85837d9fe0d18eb3ba729c6b8b25c93fd4e8e8434ab98150991f271e6",
+   "size": 640
+  },
+  {
+   "path": "img/sti_material_enderite_shard.png",
+   "sha256": "17cfeec9acc633c386dbe58c36e6346b377c6d6441bf959be15ff362a4f7bda8",
+   "size": 669
+  },
+  {
+   "path": "img/sti_material_enderite_smithing_template.png",
+   "sha256": "d33de3071d18e432eca0e70169cbbff07723d12bb7b1081438bcd2ab8825e365",
+   "size": 559
+  },
+  {
+   "path": "img/sti_material_hallowed_ingot.png",
+   "sha256": "5ea6fdbfb9386714ab61e5ade1679a23a588596eeece82ddd9d91201689d1b77",
+   "size": 596
+  },
+  {
+   "path": "img/sti_material_sand_rune.png",
+   "sha256": "75d211e9f4f4279f49fe8967920f4b8a4a975f7ad1d25b08eec85199900454a2",
+   "size": 625
+  },
+  {
+   "path": "img/sti_material_starlight_soot.png",
+   "sha256": "75f26904214cb456de6f6fa8e3da14ace4cfe0c148af46c3fffe0b59c219b0e5",
+   "size": 480
+  },
+  {
+   "path": "img/sti_music_disc_deviants_light_music_box.png",
+   "sha256": "d55e44fe566511ab51a34feea2f3a85b1d771db79a8100f03b9db86621e5c278",
+   "size": 393
+  },
+  {
+   "path": "img/sti_music_disc_fires_of_hokkai.png",
+   "sha256": "099ea400b233ba8b43598822adcaed4700f8e15662037092a9cb061a24123e0e",
+   "size": 466
+  },
+  {
+   "path": "img/sti_music_disc_precipice_stereo.png",
+   "sha256": "135ff105a828c102fb43f8265675e1bcd41dc7d804cabd7bdeaf23a72a32d3c0",
+   "size": 557
+  },
+  {
+   "path": "img/sti_potion_amarene.png",
+   "sha256": "0a0195c96c52a42d1a3d14e74ef3c04277a0b6c28280a8ffc55b9747551141c9",
+   "size": 499
+  },
+  {
+   "path": "img/sti_potion_blind_rage_potion.png",
+   "sha256": "8c60798b8d282f05d6d6a99e11072b74d6336cf22f9afef12161d0b6a63d865a",
+   "size": 478
+  },
+  {
+   "path": "img/sti_potion_endurance_potion.png",
+   "sha256": "92871b251e62e8a031128a1daf090f14e2c53eb023196adf03d0b07e4a0e0106",
+   "size": 502
+  },
+  {
+   "path": "img/sti_potion_entanglement_potion.png",
+   "sha256": "f3ae5d8db4fe9be9679ef499dce922d8de5a722afaaf65cd8024c3dc1261a834",
+   "size": 507
+  },
+  {
+   "path": "img/sti_potion_frost_cloud_potion.png",
+   "sha256": "2c3e31a8e654831a18400dbdaddcf5b8fa28516ac26de22960e9c8839eca21d7",
+   "size": 453
+  },
+  {
+   "path": "img/sti_potion_hellfire_treader_potion.png",
+   "sha256": "a35ab376860bab9fcb20421c4a86e74751c776f7536a113a724087ad04de1641",
+   "size": 479
+  },
+  {
+   "path": "img/sti_potion_lifeforce_potion.png",
+   "sha256": "548fb72534b769c1c976f0798d4e53108aabb899ae6912154f8035fe16ce3123",
+   "size": 493
+  },
+  {
+   "path": "img/sti_potion_luck_potion.png",
+   "sha256": "92871b251e62e8a031128a1daf090f14e2c53eb023196adf03d0b07e4a0e0106",
+   "size": 502
+  },
+  {
+   "path": "img/sti_potion_poseidons_nectar.png",
+   "sha256": "30492fc6108db424effc6122ab78130b30628523e88c501e21bac58742f97aae",
+   "size": 504
+  },
+  {
+   "path": "img/sti_potion_red_potion.png",
+   "sha256": "c26f523febc4f71a04702c7344a1ffd0cb6830bb1f84cee56387994042dc30a5",
+   "size": 482
+  },
+  {
+   "path": "img/sti_potion_regeneraga.png",
+   "sha256": "2f40eb50a8c50b0c7adde168395badb27ae0cadf8fc0ed9353983af00f9a68a9",
+   "size": 485
+  },
+  {
+   "path": "img/sti_potion_royal_jelly.png",
+   "sha256": "95a7973cd8b86ed66f2d65b130fc5e39668e3adf3cc4bfa446449aeea1a5e358",
+   "size": 481
+  },
+  {
+   "path": "img/sti_potion_spelunker_potion.png",
+   "sha256": "22ee6f4cd4599702a6790f38b3c838f1c554f16ce2a00112cec6759a1a468b10",
+   "size": 484
+  },
+  {
+   "path": "img/sti_spawn_egg_flesh_piglin.png",
+   "sha256": "0ec381b13561f4ab1974b5a2ca603afe5a6aa13a934eba06a50ee175c9a2edce",
+   "size": 722
+  },
+  {
+   "path": "img/sti_spawn_egg_voided_silverfish.png",
+   "sha256": "2a69b4689dcc301b610f78f5122522731a32e9ea5a5099e3ba6ed093267c752f",
+   "size": 650
+  },
+  {
+   "path": "img/sti_spawn_egg_voided_skeleton.png",
+   "sha256": "a92788206d678a73960cba3011ebfa68ffdd2d72c4b994c50420c4973171adc3",
+   "size": 610
+  },
+  {
+   "path": "img/sti_spawn_egg_voided_slime.png",
+   "sha256": "353bca91f560d67164ab882825322615fc4285b31d5ceca59d121cf749a3cd3c",
+   "size": 559
+  },
+  {
+   "path": "img/sti_spawn_egg_voided_zombie.png",
+   "sha256": "78eb14b851285df9a5c706084d82197b6a4a2f0371c4aa63f83a5ab371498d14",
+   "size": 643
+  },
+  {
+   "path": "img/sti_spellbook_book_of_conveyance.png",
+   "sha256": "1a7e993415e5c25ffd81e5cdf98830a622eab03f7ea799a993ee8be04d552a36",
+   "size": 729
+  },
+  {
+   "path": "img/sti_spellbook_book_of_jinx.png",
+   "sha256": "6fac1173984877f7f3aaa20670061fae952740d0193a9b8011cf2fe3d30c438f",
+   "size": 781
+  },
+  {
+   "path": "img/sti_spellbook_book_of_light.png",
+   "sha256": "9352fac22a85f348096c6dbddce256e82bd7c143df9b06107569fa8a8866f5f1",
+   "size": 762
+  },
+  {
+   "path": "img/sti_spellbook_book_of_obstruct.png",
+   "sha256": "fea55bccb4e4e448d12da0f3cef0753beb772f3fd7334ffb7e80623719f2eb09",
+   "size": 732
+  },
+  {
+   "path": "img/sti_spellbook_book_of_return.png",
+   "sha256": "d750085fbaa275cb6719f373cf18c99786c310a4d579fc03c36e166ddadb1f67",
+   "size": 746
+  },
+  {
+   "path": "img/sti_spellbook_book_of_updraft.png",
+   "sha256": "800578bf548c1367684b5a1add3bb4f13067178a0d3e4c9cf4d2e2cb7541bafc",
+   "size": 605
+  },
+  {
+   "path": "img/sti_tool_fisher_of_voids.png",
+   "sha256": "5b24584b5397a805a77ae307c22586ed1c80e4b762e0a6de400da4de88ab9973",
+   "size": 504
+  },
+  {
+   "path": "img/sti_tool_shulker_axe.png",
+   "sha256": "31d4ffbb1fc9b33ee4c05cf9e5cacfa606f4fce8eff8ae06f2bd57d8f3546d85",
+   "size": 519
+  },
+  {
+   "path": "img/sti_tool_shulker_hoe.png",
+   "sha256": "baab0e80898ccc27acef51569e72ab00193f1bf5be21b0223cdd79016269629f",
+   "size": 507
+  },
+  {
+   "path": "img/sti_tool_shulker_pickaxe.png",
+   "sha256": "55bd26244bf423850f96eca63ab19f2daa347229693184df452d6b14dee44394",
+   "size": 524
+  },
+  {
+   "path": "img/sti_tool_shulker_shovel.png",
+   "sha256": "8e1729be7934fa46b3bd55bf0fdb021fa6d7a10f5b37f366455caad77fc91b36",
+   "size": 467
+  },
+  {
+   "path": "img/sti_tool_shulker_spear.png",
+   "sha256": "d4d7d0f7ab80a4ec92855f029e1e8e62a79de4e47fc0937b56f7192b22f34ee5",
+   "size": 511
+  },
+  {
+   "path": "img/sti_tool_shulker_sword.png",
+   "sha256": "78dc3525e20ad67adbc1b683794ba161b8b636a2c36b12a71cdaf400c449d715",
+   "size": 590
+  },
+  {
+   "path": "img/sti_trinket_bell_flower.png",
+   "sha256": "a32f9a71687f2647df780362913cf2630b95fa07a5de1736e8031210f0bfd9bc",
+   "size": 299
+  },
+  {
+   "path": "img/sti_trinket_copper_elektra_shield.png",
+   "sha256": "f4a3338164d2244f7dde9ddb63292d8ae7060fe18a6e1e94a1c626eb526d54cb",
+   "size": 1023
+  },
+  {
+   "path": "img/sti_trinket_crest_of_the_end.png",
+   "sha256": "144f9aa1d0a76eeceb3c98ee13a998e48163720aba0489a8e755ce907f0e57e8",
+   "size": 1208
+  },
+  {
+   "path": "img/sti_trinket_decayed_clover.png",
+   "sha256": "26b9069f8a7e9a6454dc27508f583b5853c4d145d56b897432afa2e2c3273dd9",
+   "size": 797
+  },
+  {
+   "path": "img/sti_trinket_duskberry.png",
+   "sha256": "823f904414f41c620b31f98ede145182b55364ddb847d0fc76b098c17109b18c",
+   "size": 689
+  },
+  {
+   "path": "img/sti_trinket_enderman_hand.png",
+   "sha256": "ecd842ed22f3e73231fcf36bca51d92b2519cc55f053878ce1c59008c2837848",
+   "size": 509
+  },
+  {
+   "path": "img/sti_trinket_life_crystal.png",
+   "sha256": "53511eeb4a4af711b0dff0ae8cc681b8d80b80fa3f3345cee86c57df9a9f8e2e",
+   "size": 678
+  },
+  {
+   "path": "img/sti_trinket_prismatic_pearl.png",
+   "sha256": "6483ca8c56a899ad175b2f025eae8de68bf7dc53a4e0e202b3c982d042dda523",
+   "size": 519
+  },
+  {
+   "path": "img/sti_trinket_radiant_jewel.png",
+   "sha256": "7d4a330cac0ceb0764b3ac11b7b2830f8723738bda4fae4eee52733faae1c43e",
+   "size": 505
+  },
+  {
+   "path": "img/sti_trinket_satchel_of_voids.png",
+   "sha256": "1b400e48f420822965650908261ce84c9d5b0b66bdea1ffb410417b97a4c211c",
+   "size": 641
+  },
+  {
+   "path": "img/sti_trinket_soaring_insignia.png",
+   "sha256": "156e8a2621f7eb001be1415651c3194d71a2d1206f63d771d85d944cc5b9f6b5",
+   "size": 738
+  },
+  {
+   "path": "img/sti_trinket_starstruck_shield.png",
+   "sha256": "35853be9f5c217cf6b34187d77d657642a8b5ad34828321fe5cc44da955d5ef4",
+   "size": 1064
+  },
+  {
+   "path": "img/sti_trinket_void_pendant.png",
+   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
+   "size": 575
+  },
+  {
+   "path": "img/sti_trinket_void_pendant_amethyst.png",
+   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
+   "size": 575
+  },
+  {
+   "path": "img/sti_trinket_void_pendant_copper.png",
+   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
+   "size": 575
+  },
+  {
+   "path": "img/sti_trinket_void_pendant_diamond.png",
+   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
+   "size": 575
+  },
+  {
+   "path": "img/sti_trinket_void_pendant_emerald.png",
+   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
+   "size": 575
+  },
+  {
+   "path": "img/sti_trinket_void_pendant_gold.png",
+   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
+   "size": 575
+  },
+  {
+   "path": "img/sti_trinket_void_pendant_iron.png",
+   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
+   "size": 575
+  },
+  {
+   "path": "img/sti_trinket_void_pendant_lapis.png",
+   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
+   "size": 575
+  },
+  {
+   "path": "img/sti_trinket_void_pendant_netherite.png",
+   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
+   "size": 575
+  },
+  {
+   "path": "img/sti_trinket_void_pendant_quartz.png",
+   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
+   "size": 575
+  },
+  {
+   "path": "img/sti_weapon_ancient_wooden_sword.png",
+   "sha256": "ed24cd743adeb8acd8068d621d57b932abaaa6829e57be2b4eb0da58ca25f049",
+   "size": 424
+  },
+  {
+   "path": "img/sti_weapon_call_of_the_void.png",
+   "sha256": "610d418643e25651540d77d8ac4ab8616602fe7e933ad9d8fe6204543ab65364",
+   "size": 613
+  },
+  {
+   "path": "img/sti_weapon_dragonblade.png",
+   "sha256": "136e311fbcedaa6554b60ddf1cd1b293db55dd45a62182d4555dd51aae5b6109",
+   "size": 869
+  },
+  {
+   "path": "img/sti_weapon_fluffy_hammer.png",
+   "sha256": "c9162fbc4bc7a87ef4aa7f97068476006ad4234479bc355de07e850b7fcbf261",
+   "size": 705
+  },
+  {
+   "path": "img/sti_weapon_harvester.png",
+   "sha256": "870e119d3fe032c59576b42505328940d4c82ecddd8994b2627c05c71ad17ae3",
+   "size": 651
+  },
+  {
+   "path": "img/sti_weapon_kaleidoscope.png",
+   "sha256": "a809509acb64681ff448b08b28200165d512490231d43ba4e9c062ceaba44a8c",
+   "size": 509
+  },
+  {
+   "path": "img/sti_weapon_prismatic_punch.png",
+   "sha256": "1d1e44c8a0f5f93757478dfb4b4950de2faf2e3aeb9815f31a20745a08ad91e7",
+   "size": 715
+  },
+  {
+   "path": "img/sti_weapon_prismember.png",
+   "sha256": "f2254ab1462e818ea9bfd0617f98ea057f65d4d1b46b088a970654ea562673ee",
+   "size": 652
+  },
+  {
+   "path": "img/sti_weapon_sandstorm_trident.png",
+   "sha256": "653128b505c9658339d110d7127b5540a4ab5d8abf23d087c7d392cfd350ea8f",
+   "size": 450
+  },
+  {
+   "path": "img/sti_weapon_sharanga.png",
+   "sha256": "535d512fc4a1c318a83c71c46f56bff6aab9f8e3475ed2bee162fd492cf4181f",
+   "size": 582
+  },
+  {
+   "path": "img/sti_weapon_slayer_crossbow.png",
+   "sha256": "3a6d44a0f67162c2267108d1a27472480f1f366efc46b08736bc55842ff83271",
+   "size": 841
+  },
+  {
+   "path": "img/sti_weapon_spectral_fury.png",
+   "sha256": "23b2af8259a64ee76f50d3a4fd24d37a38cfe29eb542f0168403521ecbc91f82",
+   "size": 570
+  },
+  {
+   "path": "img/sti_weapon_starless_scythe.png",
+   "sha256": "52f851922c36a6b6c0529d3282791f88220927e78e25efa9750bb79995d2bdc0",
+   "size": 632
+  },
+  {
+   "path": "img/sti_weapon_stellar_striker.png",
+   "sha256": "c4ee5c13cbc9fd893667fab35c6339b93c1f4c41f4a8d66c175198dbf282922e",
+   "size": 643
+  },
+  {
+   "path": "img/sti_weapon_tamaris.png",
+   "sha256": "4d106597b02c9894a714382bad3ef056530671f07b656ff97dbfc8b6980cc433",
+   "size": 460
+  },
+  {
+   "path": "img/sti_weapon_the_beginning_and_the_end.png",
+   "sha256": "14d7dc1a91f97de02e409980b03d4c9ff0369e2db3520bc194a56069fe5cdc7e",
+   "size": 582
   },
   {
    "path": "img/tb_blood_oath_template.png",
