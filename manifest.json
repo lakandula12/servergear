@@ -1,10 +1,10 @@
 {
- "version": "4dc82ebce12f5a2a",
+ "version": "6e28e30eaeca98db",
  "files": [
   {
    "path": "index.html",
-   "sha256": "1091710c4dfd71e3629565489c64daf8a197a9290cf1e7256405e882f7e1ec93",
-   "size": 180313
+   "sha256": "c5d0e7ef23bfcb9fd37decb0cbaadb308cb7d623c15bdcd04e408bb12f009892",
+   "size": 180810
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -73,8 +73,8 @@
   },
   {
    "path": "img/ed_dragon_scale.png",
-   "sha256": "8d4527fa96597c0b5efa0b7a2cbf03c765260593c72d7cda8725c41dfe3c441b",
-   "size": 589
+   "sha256": "1ec1f62f3081d926142a75825630e247d2d7d494d7e1cd51bdbdc8136e8334d1",
+   "size": 2256
   },
   {
    "path": "img/ed_ender_dragon_axe.png",
@@ -153,8 +153,8 @@
   },
   {
    "path": "img/ed_heart_of_the_end.png",
-   "sha256": "ae6edeb7d8549914276cec8d6c8b70b9498af320a34197e72b5d489b8a89ebb5",
-   "size": 551
+   "sha256": "82b2bb7793d1a02884998b0ec8e7f03e8d374308ab21b5fa066be287ba65ca55",
+   "size": 3029
   },
   {
    "path": "img/ed_worn.png",
