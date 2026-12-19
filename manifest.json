@@ -1,9 +1,9 @@
 {
- "version": "a15b6fec9149ee88",
+ "version": "b61acdd233c09010",
  "files": [
   {
    "path": "index.html",
-   "sha256": "898982ca38e703b79038894a84ebf9651b7c56afc0d10f1b6b790aa197d1914f",
+   "sha256": "977957d8f378cab29d6b8c153bf9663ed48b00785868c2c73142b24885407ec9",
    "size": 283782
   },
   {
@@ -903,8 +903,8 @@
   },
   {
    "path": "img/rc_stellarity_trinket_crest_of_the_end.png",
-   "sha256": "70bcfcea99224ebb42c3c9e73da86cf3e1ee08d09efccf54d891def4d7bfc354",
-   "size": 9527
+   "sha256": "16dbda554caddac3674dc87d38c1bfa8c50492374914bb5ff5fac7f41b917d75",
+   "size": 11664
   },
   {
    "path": "img/rc_stellarity_trinket_satchel_of_voids.png",
@@ -913,48 +913,48 @@
   },
   {
    "path": "img/rc_stellarity_void_pendant_amethyst.png",
-   "sha256": "84803bbfb93e9443b6cc9d61f6d8252d82eb8b3694b0fde157ac1febfa9eab79",
-   "size": 8936
+   "sha256": "772dff1eb8462ab896d107d27619910c377b2d8bd90e12e7d97732281d0b3be4",
+   "size": 10934
   },
   {
    "path": "img/rc_stellarity_void_pendant_copper.png",
-   "sha256": "b374e117942186b398177f4033266859993ae5dc75abef4c55c736937311d269",
-   "size": 9002
+   "sha256": "59c3660edf2093e8d6a1598b62874f32f56fdb32c034684b5f7aa6df12deef0d",
+   "size": 10381
   },
   {
    "path": "img/rc_stellarity_void_pendant_diamond.png",
-   "sha256": "44cfca5f23d4f3afbf1bdaa45d92989621a88ba3c58688de17ee555618753b5e",
-   "size": 9008
+   "sha256": "f2694ed6189e6a4c49cc6a66754615017f8617d06c0fe9ea154f00528ee3bbb9",
+   "size": 10892
   },
   {
    "path": "img/rc_stellarity_void_pendant_emerald.png",
-   "sha256": "81437f98d8a8cfc2c72f553995b50d3db072157ef2358deafb73d99b6955e966",
-   "size": 8897
+   "sha256": "e2ed626f2ab75c36509a44d400d3d4c728e27b10f0fa6b5eab94cd7d84c89b10",
+   "size": 10805
   },
   {
    "path": "img/rc_stellarity_void_pendant_gold.png",
-   "sha256": "d0df70f324fc4bc514427606ded5c51150e8f50b65cf5b5116e6cc55970b9ab3",
-   "size": 8954
+   "sha256": "c6ce08bf2a5a13e3402a25795df7da1e38c522eea5fdaea8d12142d4ec4d338b",
+   "size": 10450
   },
   {
    "path": "img/rc_stellarity_void_pendant_iron.png",
-   "sha256": "064328dab682655ff34b68600e480582ef66cf36c15ff389e1c31a0e66461cb2",
-   "size": 8911
+   "sha256": "a6a014abb4bc7a89f291dd2ae53a97fb124c4e4504ce95c7c62d0b9762b470dd",
+   "size": 10278
   },
   {
    "path": "img/rc_stellarity_void_pendant_lapis.png",
-   "sha256": "3590216a5b864e912ffd15dd0e6fe8ddaf65f54c26a51ba55c8c399ef4f1cc1b",
-   "size": 8969
+   "sha256": "edb15503ab86562b04594b94d1173e76799f893a218502f8a8dd0888a331597f",
+   "size": 10911
   },
   {
    "path": "img/rc_stellarity_void_pendant_netherite.png",
-   "sha256": "9c4bf8c526097ef90b1d44ba5ecc08ddafabb97e954d9bf5fc9aadd237e15021",
-   "size": 8999
+   "sha256": "6930ad3d8a2ff223063a6f13d0e4e9295340ebba5623b8dbb6342772e31d69db",
+   "size": 10185
   },
   {
    "path": "img/rc_stellarity_void_pendant_quartz.png",
-   "sha256": "fd097203c011c893987baa0b9dfe3cc47bbafcd702e2734dc6702665672d4fae",
-   "size": 9135
+   "sha256": "c05057b0e4d64cc722fe3d01193e3f4422dadae7e24594afb578a5a3a788b940",
+   "size": 10897
   },
   {
    "path": "img/rc_stellarity_weapon_sandstorm_trident.png",
@@ -1918,13 +1918,13 @@
   },
   {
    "path": "img/sti_trinket_copper_elektra_shield.png",
-   "sha256": "f4a3338164d2244f7dde9ddb63292d8ae7060fe18a6e1e94a1c626eb526d54cb",
-   "size": 1023
+   "sha256": "57c0fa59f5fcefed65143258a4fe031cce372be3830c4a8c3c9c326abb0b1939",
+   "size": 855
   },
   {
    "path": "img/sti_trinket_crest_of_the_end.png",
-   "sha256": "144f9aa1d0a76eeceb3c98ee13a998e48163720aba0489a8e755ce907f0e57e8",
-   "size": 1208
+   "sha256": "33681ee8b8b2f33e13c4e96bfd49c213c69e485b3492ed28c910e7d65add8580",
+   "size": 925
   },
   {
    "path": "img/sti_trinket_decayed_clover.png",
@@ -1948,8 +1948,8 @@
   },
   {
    "path": "img/sti_trinket_prismatic_pearl.png",
-   "sha256": "6483ca8c56a899ad175b2f025eae8de68bf7dc53a4e0e202b3c982d042dda523",
-   "size": 519
+   "sha256": "73b4050ccfdffc94af95c8304902304229289afbd1d234f8cbc929274feebb64",
+   "size": 631
   },
   {
    "path": "img/sti_trinket_radiant_jewel.png",
@@ -1968,8 +1968,8 @@
   },
   {
    "path": "img/sti_trinket_starstruck_shield.png",
-   "sha256": "35853be9f5c217cf6b34187d77d657642a8b5ad34828321fe5cc44da955d5ef4",
-   "size": 1064
+   "sha256": "fd65bf805bf5818120c80a5ff1cbcf56217214bed4b9ce0f1a2a2790dd166636",
+   "size": 863
   },
   {
    "path": "img/sti_trinket_void_pendant.png",
@@ -1978,48 +1978,48 @@
   },
   {
    "path": "img/sti_trinket_void_pendant_amethyst.png",
-   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
-   "size": 575
+   "sha256": "122d8b44f7eb04fada31ec96a50373494b171ffd6dcd7cf460c06cbfd8407826",
+   "size": 674
   },
   {
    "path": "img/sti_trinket_void_pendant_copper.png",
-   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
-   "size": 575
+   "sha256": "e1de5e9f2e676bce4e95e3392057e3429fc01796f7d309289e04c77d359f5bee",
+   "size": 704
   },
   {
    "path": "img/sti_trinket_void_pendant_diamond.png",
-   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
-   "size": 575
+   "sha256": "1e2f8b4cbd2d65090033fdf850e71ff72e4385dd56d5f7087bd776bf540791f2",
+   "size": 705
   },
   {
    "path": "img/sti_trinket_void_pendant_emerald.png",
-   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
-   "size": 575
+   "sha256": "9573dd1b97d58beebbb0efc8113fe847622727b4892d7997bb641d08aefc12a1",
+   "size": 740
   },
   {
    "path": "img/sti_trinket_void_pendant_gold.png",
-   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
-   "size": 575
+   "sha256": "6bedc0193e0cf81656b3f7d00d5ada6b36391c0f9dccbcef885048866ab909ff",
+   "size": 723
   },
   {
    "path": "img/sti_trinket_void_pendant_iron.png",
-   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
-   "size": 575
+   "sha256": "005153deee760db55b9630c0945a2331987c171a9a9c962ffab5dd27050a990e",
+   "size": 698
   },
   {
    "path": "img/sti_trinket_void_pendant_lapis.png",
-   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
-   "size": 575
+   "sha256": "ebcbc4003f8a44d63f7274be11f1a884da3939ada45c12a552c8bab21d8c72b6",
+   "size": 704
   },
   {
    "path": "img/sti_trinket_void_pendant_netherite.png",
-   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
-   "size": 575
+   "sha256": "462ea018c9b099b6f9835f7bc669c8627eae887c7d4b3932d60503bfb1aa04f8",
+   "size": 641
   },
   {
    "path": "img/sti_trinket_void_pendant_quartz.png",
-   "sha256": "c40d293e1de8d0de6fd49c77b64d02a8a82217294cab1045e7e5373bbcbbf0eb",
-   "size": 575
+   "sha256": "9894e0729b959d2277d3696185269148a223847bb8a53146c71f57767616c90f",
+   "size": 716
   },
   {
    "path": "img/sti_weapon_ancient_wooden_sword.png",
