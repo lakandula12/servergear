@@ -118,13 +118,19 @@ public class MainActivity extends Activity {
         banner = bar;
         bar.setBackgroundColor(Color.parseColor("#2b6f73"));
         TextView msg = new TextView(this);
-        msg.setText("A new version of the app is out. Tap to download it.");
+        msg.setText("A new version of the app is out. Tap Update to install it.");
         msg.setTextColor(Color.WHITE);
         msg.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
-        msg.setPadding(dp(16), dp(12), dp(48), dp(12));
-        msg.setOnClickListener(v -> {
-            try { startActivity(new Intent(Intent.ACTION_VIEW, Uri.parse(url))); } catch (ActivityNotFoundException ignored) { }
-        });
+        msg.setPadding(dp(16), dp(12), dp(140), dp(12));
+        View.OnClickListener update = v -> AppUpdater.start(this, versionCode(), url);
+        msg.setOnClickListener(update);
+        TextView btn = new TextView(this);
+        btn.setText("Update");
+        btn.setTextColor(Color.parseColor("#2b6f73"));
+        btn.setBackgroundColor(Color.WHITE);
+        btn.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15);
+        btn.setPadding(dp(14), dp(6), dp(14), dp(6));
+        btn.setOnClickListener(update);
         TextView close = new TextView(this);
         close.setText("✕");
         close.setTextColor(Color.WHITE);
@@ -133,6 +139,9 @@ public class MainActivity extends Activity {
         close.setContentDescription("Dismiss");
         close.setOnClickListener(v -> bar.setVisibility(View.GONE));
         bar.addView(msg, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT, FrameLayout.LayoutParams.WRAP_CONTENT));
+        FrameLayout.LayoutParams bl = new FrameLayout.LayoutParams(FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.END | Gravity.CENTER_VERTICAL);
+        bl.rightMargin = dp(48);
+        bar.addView(btn, bl);
         bar.addView(close, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.WRAP_CONTENT, FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.END | Gravity.CENTER_VERTICAL));
         root.addView(bar, 0);
     }
