@@ -1,10 +1,10 @@
 {
- "version": "d809189d8a4ccd38",
+ "version": "60cd6861a480990d",
  "files": [
   {
    "path": "index.html",
-   "sha256": "51e45b21b74a2b4a0b7d24f300195c2d4f0da336961fa86e5373e613122ff8ed",
-   "size": 476390
+   "sha256": "78436cdf82f0268fb528a2ba10bf327a385a0fcc2096f975968e98156651bdeb",
+   "size": 488270
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -178,8 +178,8 @@
   },
   {
    "path": "img/ba_goliath_look.png",
-   "sha256": "99b9a7b2b1c81ca1d4b5f21c266571560ed6cf7ac1b27c55d5e7dd750198accd",
-   "size": 5019
+   "sha256": "912f8f7ae839dce5e7a9bfbc7a918187b13edb8479866220254279fd8befaa70",
+   "size": 4668
   },
   {
    "path": "img/ba_goliath_pickaxe.png",
@@ -228,13 +228,13 @@
   },
   {
    "path": "img/ba_piglin_look_gold.png",
-   "sha256": "a44922b3062ca1ca9666a59fe035838de9b0ceb412aba91267c062e77bf608f7",
-   "size": 4923
+   "sha256": "b529ab5c9321ca1beaed510b0eee03ca01609fddce5a8fd587cb16041180452f",
+   "size": 4581
   },
   {
    "path": "img/ba_piglin_look_netherite.png",
-   "sha256": "4b0545c312309f87e722ec1356eadad9c3d4b4a1f28a7ac8ad65a422f40725b9",
-   "size": 4953
+   "sha256": "a331b761c3c0424db7a0e6c0878f54887a096824d93b209a7b52d69aa637dbae",
+   "size": 4590
   },
   {
    "path": "img/ba_piglin_shield_copper.png",
@@ -270,6 +270,41 @@
    "path": "img/ba_pride_of_the_piglins.png",
    "sha256": "d4977d83033d2a7b60ad258f8abe60af5e20cff882c3b13d0a6404b773ee82ae",
    "size": 15737
+  },
+  {
+   "path": "img/ba_royal_greatsword.png",
+   "sha256": "1e7ab02a10eb64c95dc00d39711d6ba4d8acebcfd5d1d7ef936ea7364c74fd96",
+   "size": 4549
+  },
+  {
+   "path": "img/ba_royal_look_gold.png",
+   "sha256": "ebdf4b7f9ef506664a168bca3eef367109c0e8064d2ae7cea8a7b64229d7a974",
+   "size": 4766
+  },
+  {
+   "path": "img/ba_royal_look_netherite.png",
+   "sha256": "db0caced681ec4a404a4eefb0dd08868a84c5ebe9d60d5385d9f3e406f2f80d0",
+   "size": 5124
+  },
+  {
+   "path": "img/ba_royal_mace.png",
+   "sha256": "de84bb2e5663bffbb702873c2ec5365f1f3dfc042369366236ad5200295de4d5",
+   "size": 12051
+  },
+  {
+   "path": "img/ba_royal_shield.png",
+   "sha256": "197bd01f118b54104bf24acffeb39be91ce7455f93ab26b55f9243073a92732a",
+   "size": 9296
+  },
+  {
+   "path": "img/ba_royal_trim.png",
+   "sha256": "bccb7a62076ac22a7a6ba612232bb4730abb07316a75f17978da309f19d1896e",
+   "size": 759
+  },
+  {
+   "path": "img/ba_warlord.png",
+   "sha256": "7767d9da37e1216edb12d4c62af5c6f395929f7803001f37da0683ead40b01bc",
+   "size": 33846
   },
   {
    "path": "img/dl_app.png",
