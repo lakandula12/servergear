@@ -1,5 +1,5 @@
 {
- "version": "6b49c054528a4558",
+ "version": "594ea2083f8d7855",
  "files": [
   {
    "path": "index.html",
@@ -98,8 +98,8 @@
   },
   {
    "path": "img/ba_goliath_look.png",
-   "sha256": "dd5f78e5fd172acdb53b0602e470a01c0a03ecd725b6fcb0300fe7b3c59e703c",
-   "size": 4891
+   "sha256": "9b308be72f5a93ee6a989b281129789755a6fb909080fd92a0bd748dd08983e7",
+   "size": 4966
   },
   {
    "path": "img/ba_goliath_pickaxe.png",
@@ -138,13 +138,13 @@
   },
   {
    "path": "img/ba_piglin_look_gold.png",
-   "sha256": "4c8dde9901a8193b6f4217d0be437e78cccb4c0fe1f15caafec22d27d6ea1a80",
-   "size": 4957
+   "sha256": "a44922b3062ca1ca9666a59fe035838de9b0ceb412aba91267c062e77bf608f7",
+   "size": 4923
   },
   {
    "path": "img/ba_piglin_look_netherite.png",
-   "sha256": "a1fae79c9a4de643fdf2f17953243d5b25ad92191425e5d8cd0a02a528ec1cd2",
-   "size": 4889
+   "sha256": "4b0545c312309f87e722ec1356eadad9c3d4b4a1f28a7ac8ad65a422f40725b9",
+   "size": 4953
   },
   {
    "path": "img/ba_piglin_shield_copper.png",
