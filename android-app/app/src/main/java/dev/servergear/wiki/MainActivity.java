@@ -32,6 +32,9 @@ public class MainActivity extends Activity {
     private static final String BUNDLED = "file:///android_asset/wiki/index.html";
     private WebView web;
     private LinearLayout root;
+    private View banner;
+    private WikiUpdater running;
+    private long lastCheck;
 
     @Override
     protected void onCreate(Bundle saved) {
@@ -66,8 +69,16 @@ public class MainActivity extends Activity {
 
         if (saved != null) web.restoreState(saved);
         else web.loadUrl(home());
+    }
 
-        new WikiUpdater(this, versionCode(), new WikiUpdater.Listener() {
+    /** checks for a newer wiki every time the app comes to the front (at most every 2 minutes), not only on a cold start */
+    @Override
+    protected void onResume() {
+        super.onResume();
+        long now = System.currentTimeMillis();
+        if ((running != null && running.isAlive()) || now - lastCheck < 120_000) return;
+        lastCheck = now;
+        running = new WikiUpdater(this, versionCode(), new WikiUpdater.Listener() {
             @Override public void wikiUpdated() {
                 runOnUiThread(() -> {
                     if (isFinishing()) return;
@@ -78,9 +89,10 @@ public class MainActivity extends Activity {
                 });
             }
             @Override public void newApp(String url) {
-                runOnUiThread(() -> { if (!isFinishing()) showBanner(url); });
+                runOnUiThread(() -> { if (!isFinishing() && banner == null) showBanner(url); });
             }
-        }).start();
+        });
+        running.start();
     }
 
     /** the downloaded wiki if there is one, else the copy inside the app */
@@ -100,6 +112,7 @@ public class MainActivity extends Activity {
 
     private void showBanner(String url) {
         FrameLayout bar = new FrameLayout(this);
+        banner = bar;
         bar.setBackgroundColor(Color.parseColor("#2b6f73"));
         TextView msg = new TextView(this);
         msg.setText("A new version of the app is out. Tap to download it.");
