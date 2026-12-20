@@ -1,10 +1,10 @@
 {
- "version": "66ae0aae16eef0e0",
+ "version": "6b49c054528a4558",
  "files": [
   {
    "path": "index.html",
-   "sha256": "76433822830ff83085ba28a60b920b293e5611b0bd4c748768e056b3df73d348",
-   "size": 410593
+   "sha256": "99ebab32ab6e8e8e392fc19a066005f90909e9d3a2f15275dfcc0d0d25ad5faa",
+   "size": 416605
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -62,9 +62,19 @@
    "size": 6662
   },
   {
+   "path": "img/ba_axeblade_gilded.png",
+   "sha256": "7524e3d0473f4e15a9498f301b4ce0443835ecb28fa9b0611e531c220bd8153e",
+   "size": 6204
+  },
+  {
    "path": "img/ba_double_axe.png",
    "sha256": "5331a1e6821c334254f93aa25c42e690a000285c08d68d389e74d6405c9bb26b",
    "size": 8390
+  },
+  {
+   "path": "img/ba_double_axe_gilded.png",
+   "sha256": "75634a1d7014155f7a93dd24dc089a9887d0a5515e9bffb430e39564b78baefc",
+   "size": 7783
   },
   {
    "path": "img/ba_gilded_piglin_shield.png",
@@ -72,14 +82,59 @@
    "size": 11384
   },
   {
+   "path": "img/ba_golden_goliath_template.png",
+   "sha256": "a66d50b21ab019ad412f9f8a1d4d042795c75e11f7a0e29263bc4ff420a07c12",
+   "size": 747
+  },
+  {
+   "path": "img/ba_goliath_axe.png",
+   "sha256": "8039c5457b93e366230e9e53d0cb7e223e661f447d4ea3fef33bdaa08089c5dd",
+   "size": 865
+  },
+  {
+   "path": "img/ba_goliath_hoe.png",
+   "sha256": "42bc4daad1ee3b63b166e7aea7a3cc1531343d5a4f44bd48ffc546b494980a77",
+   "size": 792
+  },
+  {
+   "path": "img/ba_goliath_look.png",
+   "sha256": "dd5f78e5fd172acdb53b0602e470a01c0a03ecd725b6fcb0300fe7b3c59e703c",
+   "size": 4891
+  },
+  {
+   "path": "img/ba_goliath_pickaxe.png",
+   "sha256": "bb9559f79f0458292537d21675432fd587870cd50d56f5ac5271133857c4ed9d",
+   "size": 831
+  },
+  {
+   "path": "img/ba_goliath_shovel.png",
+   "sha256": "6c0a43a9d8a0f315d7c49458e5a7b18de72b68e6449c3d9b79aeec9f7ffd6b04",
+   "size": 802
+  },
+  {
+   "path": "img/ba_goliath_sword.png",
+   "sha256": "d5bc3ee3634727b2bb89d6007ffaeeffc42ca12e1c63ccee3ea64a191b4764c8",
+   "size": 883
+  },
+  {
    "path": "img/ba_highland_axe.png",
    "sha256": "761f3e920410616258170b1f30c0372b6d4a2e7d903b6853c0b1041f900c1065",
    "size": 4830
   },
   {
+   "path": "img/ba_highland_axe_gilded.png",
+   "sha256": "5c237b29ab7985b8143cb7301160adf7d44380025c09e377d1fe0409b30efd58",
+   "size": 4617
+  },
+  {
    "path": "img/ba_morning_star.png",
    "sha256": "5c33d2138e77cc8cfb1c2da043613568faf53ce98ed3fbabb1cd40d7e7fe3c2f",
    "size": 7327
+  },
+  {
+   "path": "img/ba_morning_star_gilded.png",
+   "sha256": "3f653c5a089feeda8ca20af27c4b1dd4907b7d003c32a4198fb15831d860b6d2",
+   "size": 6427
   },
   {
    "path": "img/ba_piglin_look_gold.png",
