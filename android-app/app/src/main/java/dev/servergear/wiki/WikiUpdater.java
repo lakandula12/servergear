@@ -2,6 +2,7 @@ package dev.servergear.wiki;
 
 import android.content.Context;
 import android.content.SharedPreferences;
+import android.content.res.AssetManager;
 
 import org.json.JSONArray;
 import org.json.JSONObject;
@@ -18,15 +19,20 @@ import java.security.MessageDigest;
 
 /**
  * Keeps a copy of the latest wiki in the app's files. Reads manifest.json from GitHub Pages; when its version
- * differs from the saved one, downloads every file (reusing unchanged ones, checking each SHA-256) into a new
- * folder and switches to it only once everything arrived. Any failure leaves the current copy as it was.
+ * differs from the wiki being shown, downloads every changed file (checking each SHA-256) into a new folder and
+ * switches to it only once everything arrived. Any failure leaves the current copy as it was.
+ * Unchanged files are taken from the wiki inside the app, the last download, or an earlier unfinished try at the
+ * same version, so a slow connection still gets there over a few launches.
+ * A download only counts while it is newer than the app: after installing a new APK, its own wiki is shown until
+ * the site has something newer still.
  */
 final class WikiUpdater extends Thread {
 
     static final String BASE = "https://lakandula12.github.io/servergear/";
-    private static final String PREFS = "wiki", KEY_DIR = "dir", KEY_VERSION = "version";
+    private static final String PREFS = "wiki", KEY_DIR = "dir", KEY_VERSION = "version", KEY_BASE = "base";
 
     interface Listener {
+        void downloading();
         void wikiUpdated();
         void newApp(String url);
     }
@@ -45,12 +51,27 @@ final class WikiUpdater extends Thread {
 
     private static SharedPreferences prefs(Context c) { return c.getSharedPreferences(PREFS, Context.MODE_PRIVATE); }
 
+    /** version of the wiki inside the app (assets/wiki/manifest.json), or "" */
+    static String bundledVersion(Context c) {
+        try (InputStream in = c.getAssets().open("wiki/manifest.json")) {
+            return new JSONObject(new String(readAll(in), "UTF-8")).optString("version", "");
+        } catch (Exception e) { return ""; }
+    }
+
     /** index.html of the downloaded wiki, or null to use the one inside the app */
     static File current(Context c) {
-        String dir = prefs(c).getString(KEY_DIR, null);
+        SharedPreferences p = prefs(c);
+        String dir = p.getString(KEY_DIR, null);
         if (dir == null) return null;
+        // downloaded under an older app: the app's own wiki is at least as new
+        if (!bundledVersion(c).equals(p.getString(KEY_BASE, ""))) return null;
         File f = new File(new File(c.getFilesDir(), dir), "index.html");
         return f.isFile() ? f : null;
+    }
+
+    /** version of the wiki being shown */
+    private String shownVersion() {
+        return current(ctx) != null ? prefs(ctx).getString(KEY_VERSION, "") : bundledVersion(ctx);
     }
 
     @Override
@@ -63,34 +84,40 @@ final class WikiUpdater extends Thread {
 
             String version = m.getString("version");
             SharedPreferences p = prefs(ctx);
-            if (version.equals(p.getString(KEY_VERSION, null)) && current(ctx) != null) return;
+            if (version.equals(shownVersion())) return;
+            listener.downloading();
 
-            String oldName = p.getString(KEY_DIR, null);
+            String oldName = current(ctx) != null ? p.getString(KEY_DIR, null) : null;
             File old = oldName == null ? null : new File(ctx.getFilesDir(), oldName);
             String newName = "wiki-" + version;
-            File dir = new File(ctx.getFilesDir(), newName);
-            deleteTree(dir);
+            File dir = new File(ctx.getFilesDir(), newName);   // kept from an unfinished try, if any
+            AssetManager assets = ctx.getAssets();
             JSONArray files = m.getJSONArray("files");
             for (int i = 0; i < files.length(); i++) {
                 JSONObject f = files.getJSONObject(i);
                 String path = f.getString("path");
                 if (path.contains("..") || path.startsWith("/")) throw new IOException("bad path " + path);
                 String sha = f.getString("sha256");
+                File out = new File(dir, path);
+                if (out.isFile() && sha.equals(sha256(read(out)))) continue;   // arrived on an earlier try
                 byte[] data = null;
                 if (old != null) {   // unchanged since the last download: copy it over
                     File prev = new File(old, path);
                     if (prev.isFile()) { byte[] b = read(prev); if (sha.equals(sha256(b))) data = b; }
                 }
+                if (data == null) {   // unchanged since this app was built
+                    try (InputStream in = assets.open("wiki/" + path)) { byte[] b = readAll(in); if (sha.equals(sha256(b))) data = b; }
+                    catch (IOException notInApp) { }
+                }
                 if (data == null) {
                     data = get(BASE + path + "?v=" + sha.substring(0, 12));
                     if (!sha.equals(sha256(data))) throw new IOException("checksum mismatch " + path);
                 }
-                File out = new File(dir, path);
                 File parent = out.getParentFile();
                 if (parent != null && !parent.isDirectory() && !parent.mkdirs()) throw new IOException("mkdir " + parent);
                 try (FileOutputStream o = new FileOutputStream(out)) { o.write(data); }
             }
-            p.edit().putString(KEY_DIR, newName).putString(KEY_VERSION, version).commit();
+            p.edit().putString(KEY_DIR, newName).putString(KEY_VERSION, version).putString(KEY_BASE, bundledVersion(ctx)).commit();
             listener.wikiUpdated();
         } catch (Exception ignored) {
             // offline or GitHub unreachable: keep showing what we have
@@ -102,7 +129,12 @@ final class WikiUpdater extends Thread {
         String keep = prefs(ctx).getString(KEY_DIR, null);
         File[] all = ctx.getFilesDir().listFiles();
         if (all == null) return;
-        for (File f : all) if (f.getName().startsWith("wiki-") && !f.getName().equals(keep)) deleteTree(f);
+        // old copies go; an unfinished try at a newer version stays so the next launch can carry on
+        for (File f : all) {
+            String n = f.getName();
+            if (!n.startsWith("wiki-") || n.equals(keep)) continue;
+            if (f.lastModified() < System.currentTimeMillis() - 3L * 24 * 3600 * 1000) deleteTree(f);
+        }
     }
 
     private static byte[] get(String url) throws IOException {

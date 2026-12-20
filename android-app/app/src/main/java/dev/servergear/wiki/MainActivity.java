@@ -79,6 +79,9 @@ public class MainActivity extends Activity {
         if ((running != null && running.isAlive()) || now - lastCheck < 120_000) return;
         lastCheck = now;
         running = new WikiUpdater(this, versionCode(), new WikiUpdater.Listener() {
+            @Override public void downloading() {
+                runOnUiThread(() -> { if (!isFinishing()) Toast.makeText(MainActivity.this, "Downloading a wiki update…", Toast.LENGTH_SHORT).show(); });
+            }
             @Override public void wikiUpdated() {
                 runOnUiThread(() -> {
                     if (isFinishing()) return;
