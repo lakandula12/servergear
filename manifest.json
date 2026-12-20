@@ -1,10 +1,10 @@
 {
- "version": "c04e5759113487ce",
+ "version": "66ae0aae16eef0e0",
  "files": [
   {
    "path": "index.html",
-   "sha256": "70175fda85713ebcba546c07c91045023f90a1848ccebcfb36d27ec84ca565e5",
-   "size": 402043
+   "sha256": "76433822830ff83085ba28a60b920b293e5611b0bd4c748768e056b3df73d348",
+   "size": 410593
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -55,6 +55,76 @@
    "path": "img/ag_hero.png",
    "sha256": "25bf08a10344cfaf27b016467d75d993940ee49e6eb9424a994031dcd44d1ca4",
    "size": 3778
+  },
+  {
+   "path": "img/ba_axeblade.png",
+   "sha256": "f2a01a36a686548319e86aa33b02b0b1721f54c282943ead8758b6ac7226601e",
+   "size": 6662
+  },
+  {
+   "path": "img/ba_double_axe.png",
+   "sha256": "5331a1e6821c334254f93aa25c42e690a000285c08d68d389e74d6405c9bb26b",
+   "size": 8390
+  },
+  {
+   "path": "img/ba_gilded_piglin_shield.png",
+   "sha256": "9b1bb2f393d7e405e8bd34f71ce9d04c710c439cf991f5ddbeaef33deab889a9",
+   "size": 11384
+  },
+  {
+   "path": "img/ba_highland_axe.png",
+   "sha256": "761f3e920410616258170b1f30c0372b6d4a2e7d903b6853c0b1041f900c1065",
+   "size": 4830
+  },
+  {
+   "path": "img/ba_morning_star.png",
+   "sha256": "5c33d2138e77cc8cfb1c2da043613568faf53ce98ed3fbabb1cd40d7e7fe3c2f",
+   "size": 7327
+  },
+  {
+   "path": "img/ba_piglin_look_gold.png",
+   "sha256": "4c8dde9901a8193b6f4217d0be437e78cccb4c0fe1f15caafec22d27d6ea1a80",
+   "size": 4957
+  },
+  {
+   "path": "img/ba_piglin_look_netherite.png",
+   "sha256": "a1fae79c9a4de643fdf2f17953243d5b25ad92191425e5d8cd0a02a528ec1cd2",
+   "size": 4889
+  },
+  {
+   "path": "img/ba_piglin_shield_copper.png",
+   "sha256": "d2ffb2140bd3e69ba03ebf1810cd51a12d58fa316f16d44b0b09bf9a87f98215",
+   "size": 16918
+  },
+  {
+   "path": "img/ba_piglin_shield_diamond.png",
+   "sha256": "abf0e347ce8a1dfd4724637af208dc132f746c2b47111779d6c2f62092720250",
+   "size": 17236
+  },
+  {
+   "path": "img/ba_piglin_shield_gold.png",
+   "sha256": "eec6e787dabcdb3bc078ec2ef15ff34fc01b6fef8699e6b408f8d443a5dd3359",
+   "size": 16690
+  },
+  {
+   "path": "img/ba_piglin_shield_iron.png",
+   "sha256": "fd9e4d05dca583c6f23e20c9b6dbe736b73f4961e2609360b86a2f15f2b9c855",
+   "size": 16282
+  },
+  {
+   "path": "img/ba_piglin_shield_wood.png",
+   "sha256": "6f77fd0fe65ac97b1a984e35650c6dfd1396778f21d848147f4c93b82de59e0b",
+   "size": 14800
+  },
+  {
+   "path": "img/ba_piglin_trim.png",
+   "sha256": "6fe813c2bc01d7b251c059f989f6ae6c3c4d330d3675818a193af7351cbd2d49",
+   "size": 738
+  },
+  {
+   "path": "img/ba_pride_of_the_piglins.png",
+   "sha256": "d4977d83033d2a7b60ad258f8abe60af5e20cff882c3b13d0a6404b773ee82ae",
+   "size": 15737
   },
   {
    "path": "img/dl_app.png",
