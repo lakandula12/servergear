@@ -1,10 +1,10 @@
 {
- "version": "594ea2083f8d7855",
+ "version": "597721047fb30af1",
  "files": [
   {
    "path": "index.html",
-   "sha256": "99ebab32ab6e8e8e392fc19a066005f90909e9d3a2f15275dfcc0d0d25ad5faa",
-   "size": 416605
+   "sha256": "224cbdd047ef1d80fc373b89e4948cd46be221d2c1a46d4a4e5e19a84abb0fad",
+   "size": 421170
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -82,9 +82,19 @@
    "size": 11384
   },
   {
+   "path": "img/ba_golden_goliath_ballista.png",
+   "sha256": "3945ef76d103c0321bca56c54463935f5fce13366b35463c55e505c15e0fbc5e",
+   "size": 13890
+  },
+  {
+   "path": "img/ba_golden_goliath_hammer.png",
+   "sha256": "479afa432c2a9d498f03d68f093861b502e463ac5b5821cc90d8e9d5d5b86fa7",
+   "size": 7453
+  },
+  {
    "path": "img/ba_golden_goliath_template.png",
-   "sha256": "a66d50b21ab019ad412f9f8a1d4d042795c75e11f7a0e29263bc4ff420a07c12",
-   "size": 747
+   "sha256": "d5ded7b89807b1f1beac0ecddd8c015efdf9bb51209356b427135f760f568169",
+   "size": 759
   },
   {
    "path": "img/ba_goliath_axe.png",
@@ -115,6 +125,16 @@
    "path": "img/ba_goliath_sword.png",
    "sha256": "d5bc3ee3634727b2bb89d6007ffaeeffc42ca12e1c63ccee3ea64a191b4764c8",
    "size": 883
+  },
+  {
+   "path": "img/ba_great_hogs_glory.png",
+   "sha256": "77d4da4f15b43111288fa5c7039c562736f7c62a7ab6d612ff6926e3da646097",
+   "size": 18994
+  },
+  {
+   "path": "img/ba_great_hogs_tusk.png",
+   "sha256": "24d745d144693cf508badcde53a7be618d1c4ecdb296aebed2404b1910aa3e7f",
+   "size": 712
   },
   {
    "path": "img/ba_highland_axe.png",
@@ -173,8 +193,8 @@
   },
   {
    "path": "img/ba_piglin_trim.png",
-   "sha256": "6fe813c2bc01d7b251c059f989f6ae6c3c4d330d3675818a193af7351cbd2d49",
-   "size": 738
+   "sha256": "a32402c6d85dd755a0dee9e622a5f2c34b84cea43bb095c7c3cc97f3f35b52bd",
+   "size": 815
   },
   {
    "path": "img/ba_pride_of_the_piglins.png",
