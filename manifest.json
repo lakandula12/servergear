@@ -1,10 +1,10 @@
 {
- "version": "597721047fb30af1",
+ "version": "7cd788d3774f59b9",
  "files": [
   {
    "path": "index.html",
-   "sha256": "224cbdd047ef1d80fc373b89e4948cd46be221d2c1a46d4a4e5e19a84abb0fad",
-   "size": 421170
+   "sha256": "92617a0724f08619d8eee3f960b77c42479ac213ce001c77dcff809db6d99284",
+   "size": 425633
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -65,6 +65,56 @@
    "path": "img/ba_axeblade_gilded.png",
    "sha256": "7524e3d0473f4e15a9498f301b4ce0443835ecb28fa9b0611e531c220bd8153e",
    "size": 6204
+  },
+  {
+   "path": "img/ba_brute_beast.png",
+   "sha256": "0ff3729d71f9428a4beb459fc5028dbd312637ed7c5879322e5ceddeb064a4d3",
+   "size": 33423
+  },
+  {
+   "path": "img/ba_brute_bruiser.png",
+   "sha256": "4fbfb917c9b6ad179beb99e97797b08d83f35f71463bf2584f2a6f6535bcdda6",
+   "size": 28187
+  },
+  {
+   "path": "img/ba_brute_charger.png",
+   "sha256": "56d7e133e8ef5fa2e60bbd409637cbb631df139645e6fce0a7531d726b010457",
+   "size": 31684
+  },
+  {
+   "path": "img/ba_brute_crimson_devourer.png",
+   "sha256": "12f950cab45462fbaf93883a095c75498e3fb923ae9d0d0848ec369166d87cc2",
+   "size": 29533
+  },
+  {
+   "path": "img/ba_brute_guard.png",
+   "sha256": "e5171f541bec949a68ef7b4cabb89dd88f5b7fafcc5cb6ecd0928f2f4d32a975",
+   "size": 28424
+  },
+  {
+   "path": "img/ba_brute_moap.png",
+   "sha256": "5e7614b015663d3158c844fc653dba908040d8150ab007a1729c9acd7cf28b8f",
+   "size": 38111
+  },
+  {
+   "path": "img/ba_brute_portal_guard.png",
+   "sha256": "fdc524d88bccd9d325bb2a7be030ab05aa5cbeba0ce896ad26bc46827ba64b17",
+   "size": 30388
+  },
+  {
+   "path": "img/ba_brute_seer.png",
+   "sha256": "e80093a31d932dc5c058191d355b8ac85340f95d4a2c86d34516e79ec2006059",
+   "size": 27960
+  },
+  {
+   "path": "img/ba_brute_unbreakable.png",
+   "sha256": "a9f0d31c69dfbf101ffe116a1392eb311c5e396ac3719989e7e939cabed4e49e",
+   "size": 29826
+  },
+  {
+   "path": "img/ba_brute_warped_devourer.png",
+   "sha256": "ccd163e75cd2747818edab45c2652a399f52f31a3f730dbe1d283c0b91f63add",
+   "size": 29125
   },
   {
    "path": "img/ba_double_axe.png",
