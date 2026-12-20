@@ -1,10 +1,10 @@
 {
- "version": "1b7a8263f6c20ec5",
+ "version": "b4daaf7296ecfeb9",
  "files": [
   {
    "path": "index.html",
-   "sha256": "1e1aabe64bc8c2c5e51ce6db1713bbc5348682b6bdc86df8c39c89873b6ad185",
-   "size": 302275
+   "sha256": "57eea73bfd9339cd39df98c7f56e94a203c00cb8abafa9c45ac65cb5470e278e",
+   "size": 310970
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -270,6 +270,11 @@
    "path": "img/gx_exchange_book.png",
    "sha256": "b3688b3056ce6dfd73d8dc7b6b6f8f51e819e480719eca841fefdb17fc25c671",
    "size": 3918
+  },
+  {
+   "path": "img/gx_tab_sell.png",
+   "sha256": "6ca2c1b488803643fe36f3de033c458950a92d50852f5a8e34e4f63bb640a960",
+   "size": 2819
   },
   {
    "path": "img/gz_caramelized_apple.png",
