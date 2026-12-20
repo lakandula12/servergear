@@ -1,10 +1,10 @@
 {
- "version": "1a03f375b4352b1f",
+ "version": "87e4af639c0f4419",
  "files": [
   {
    "path": "index.html",
-   "sha256": "92617a0724f08619d8eee3f960b77c42479ac213ce001c77dcff809db6d99284",
-   "size": 425633
+   "sha256": "213bd5e1d83bae1981eebd64136905dae8a6654f71bd995c5cd04701a9805de7",
+   "size": 427211
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -148,33 +148,53 @@
   },
   {
    "path": "img/ba_goliath_axe.png",
-   "sha256": "8039c5457b93e366230e9e53d0cb7e223e661f447d4ea3fef33bdaa08089c5dd",
-   "size": 865
+   "sha256": "0a5d95b4fd9176dcf150cdf130c588317c50bb2ac78aeeea39a14b57284c0538",
+   "size": 878
+  },
+  {
+   "path": "img/ba_goliath_boots.png",
+   "sha256": "0842d67462554ffdae8881454be762d2259bfe7e736f64d787115f05ec77b185",
+   "size": 9918
+  },
+  {
+   "path": "img/ba_goliath_chestplate.png",
+   "sha256": "7e4c90550267314951d6f0affdf1619d7130315bb7b0cdfdbf32da0e447f05e9",
+   "size": 17013
+  },
+  {
+   "path": "img/ba_goliath_helmet.png",
+   "sha256": "dbadeaaef8e2782282e5b6a92108347c853d78d26a7f98e949abcbf15496e420",
+   "size": 10604
   },
   {
    "path": "img/ba_goliath_hoe.png",
-   "sha256": "42bc4daad1ee3b63b166e7aea7a3cc1531343d5a4f44bd48ffc546b494980a77",
-   "size": 792
+   "sha256": "b3325bb5752c3c5136e326f4f5c0391a1d64e697d0dcfc6d445f77c55e8bb3a4",
+   "size": 827
+  },
+  {
+   "path": "img/ba_goliath_leggings.png",
+   "sha256": "340ac890a9aad819e1967bbe2f054d465b077ec6c9c922cb935d29e71d92fcd1",
+   "size": 13950
   },
   {
    "path": "img/ba_goliath_look.png",
-   "sha256": "9b308be72f5a93ee6a989b281129789755a6fb909080fd92a0bd748dd08983e7",
-   "size": 4966
+   "sha256": "99b9a7b2b1c81ca1d4b5f21c266571560ed6cf7ac1b27c55d5e7dd750198accd",
+   "size": 5019
   },
   {
    "path": "img/ba_goliath_pickaxe.png",
-   "sha256": "bb9559f79f0458292537d21675432fd587870cd50d56f5ac5271133857c4ed9d",
-   "size": 831
+   "sha256": "06ac2dd771400773b2e25928830b4f7f6ea3044d3b39ae55719fd5812fe4adce",
+   "size": 842
   },
   {
    "path": "img/ba_goliath_shovel.png",
-   "sha256": "6c0a43a9d8a0f315d7c49458e5a7b18de72b68e6449c3d9b79aeec9f7ffd6b04",
-   "size": 802
+   "sha256": "ae86165c787c3379576ff2e8dbc56eed6ec86b3361fb2fde43ade85e44a274ee",
+   "size": 838
   },
   {
    "path": "img/ba_goliath_sword.png",
-   "sha256": "d5bc3ee3634727b2bb89d6007ffaeeffc42ca12e1c63ccee3ea64a191b4764c8",
-   "size": 883
+   "sha256": "63f3fad3b0af67237676742f500bdbc9fdb8c9c71604f6e99c0927d8581eff3e",
+   "size": 887
   },
   {
    "path": "img/ba_great_hogs_glory.png",
