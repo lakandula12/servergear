@@ -1,5 +1,5 @@
 {
- "version": "7cd788d3774f59b9",
+ "version": "1a03f375b4352b1f",
  "files": [
   {
    "path": "index.html",
@@ -93,8 +93,8 @@
   },
   {
    "path": "img/ba_brute_moap.png",
-   "sha256": "5e7614b015663d3158c844fc653dba908040d8150ab007a1729c9acd7cf28b8f",
-   "size": 38111
+   "sha256": "3cbd2ee27a22f27f07bf7664541342a8e28e46a70f30c190107f9c22fef2c904",
+   "size": 40057
   },
   {
    "path": "img/ba_brute_portal_guard.png",
