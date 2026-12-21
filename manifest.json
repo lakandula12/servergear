@@ -1,10 +1,10 @@
 {
- "version": "4d9bb2e4bd221a4f",
+ "version": "89a003e6b75aba73",
  "files": [
   {
    "path": "index.html",
-   "sha256": "ddcb06eae9fcf818f4f0ee0214a82efa1e9af525c871c6836766177757b7b0fa",
-   "size": 571386
+   "sha256": "ac2702167272c8a0fd56bb38c25231337d0bd2a683ec95bf1d095603d17499be",
+   "size": 576224
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -3620,6 +3620,16 @@
    "path": "img/vs_worn.png",
    "sha256": "699215a137c1b9a31e2b99a7a5e5a16d056e45424802500d95459d7f88f747b2",
    "size": 5558
+  },
+  {
+   "path": "img/lg_lineup.png",
+   "sha256": "216e1a8c10d15fb88eb7529873f0725dbdf4c1bd7a4036496485de2b5a5308a6",
+   "size": 55684
+  },
+  {
+   "path": "img/lg_creatures.png",
+   "sha256": "5289c4bba7fde1fdd36bda65f7566d757abeb177aafb00160c680bac583db586",
+   "size": 136305
   }
  ],
  "app": {
