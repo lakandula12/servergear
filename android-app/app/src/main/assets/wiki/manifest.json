@@ -1,10 +1,10 @@
 {
- "version": "6bedc676cf72bef9",
+ "version": "6325acd880a6a8a7",
  "files": [
   {
    "path": "index.html",
-   "sha256": "d3185e36b7d3890f1bf11317aef2d2e7386d9cb531b765ab4f8d19d3efc59498",
-   "size": 654663
+   "sha256": "545ef1e537d290d6740073c06513cd32604e854505fb45bf2d2b8222edef4365",
+   "size": 701530
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -1533,8 +1533,8 @@
   },
   {
    "path": "img/lg_items.png",
-   "sha256": "4496340ef5deda9e0e348864c1f6a195e1d8c67ec18afb9e1e72b4c39200df5d",
-   "size": 186098
+   "sha256": "df2a946a8477b4743f39c53430911f1e6539fa32d1d61e1966639c06556df13a",
+   "size": 687634
   },
   {
    "path": "img/lg_lineup.png",
@@ -3643,7 +3643,7 @@
   }
  ],
  "app": {
-  "versionCode": 33,
+  "versionCode": 34,
   "url": "https://github.com/lakandula12/servergear/releases/latest"
  }
 }
