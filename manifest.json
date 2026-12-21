@@ -1,10 +1,10 @@
 {
- "version": "1bd2bc516a85e9b9",
+ "version": "6bedc676cf72bef9",
  "files": [
   {
    "path": "index.html",
-   "sha256": "dc2c8a9b4c5b18543a5c2c311b813880b854681291f52bd525aa61a4bd350ead",
-   "size": 577671
+   "sha256": "d3185e36b7d3890f1bf11317aef2d2e7386d9cb531b765ab4f8d19d3efc59498",
+   "size": 654663
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -1525,6 +1525,26 @@
    "path": "img/gz_sweet_berry_jam_sandwich.png",
    "sha256": "c0467f740ba089e0ad51b47588d2e3adf82c66395a1d3d3e794de1799543a80a",
    "size": 664
+  },
+  {
+   "path": "img/lg_creatures.png",
+   "sha256": "5289c4bba7fde1fdd36bda65f7566d757abeb177aafb00160c680bac583db586",
+   "size": 136305
+  },
+  {
+   "path": "img/lg_items.png",
+   "sha256": "4496340ef5deda9e0e348864c1f6a195e1d8c67ec18afb9e1e72b4c39200df5d",
+   "size": 186098
+  },
+  {
+   "path": "img/lg_lineup.png",
+   "sha256": "216e1a8c10d15fb88eb7529873f0725dbdf4c1bd7a4036496485de2b5a5308a6",
+   "size": 55684
+  },
+  {
+   "path": "img/lg_monsters.png",
+   "sha256": "5fd4fcc0648162124dca0725d890e65d8d905861caf86c62921ad42305a98621",
+   "size": 170406
   },
   {
    "path": "img/rc_aghanim_aghanim_scepter.png",
@@ -3620,21 +3640,6 @@
    "path": "img/vs_worn.png",
    "sha256": "699215a137c1b9a31e2b99a7a5e5a16d056e45424802500d95459d7f88f747b2",
    "size": 5558
-  },
-  {
-   "path": "img/lg_lineup.png",
-   "sha256": "216e1a8c10d15fb88eb7529873f0725dbdf4c1bd7a4036496485de2b5a5308a6",
-   "size": 55684
-  },
-  {
-   "path": "img/lg_creatures.png",
-   "sha256": "5289c4bba7fde1fdd36bda65f7566d757abeb177aafb00160c680bac583db586",
-   "size": 136305
-  },
-  {
-   "path": "img/lg_items.png",
-   "sha256": "7146d986ee2c3936047cbc7fedef9b5cf8df5a6381e1f6f067f700a55221ca08",
-   "size": 15296
   }
  ],
  "app": {
