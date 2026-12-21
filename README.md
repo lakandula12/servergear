@@ -4,6 +4,18 @@ ServerGear Paper plugin and resource pack downloads
 - [Wiki](https://lakandula12.github.io/servergear/)
 - [Downloads](https://github.com/lakandula12/servergear/releases/latest)
 
+## The gear sets
+
+| [Voidshell](https://lakandula12.github.io/servergear/#voidshell) | [Tidebound](https://lakandula12.github.io/servergear/#tidebound) | [Dragon Forge](https://lakandula12.github.io/servergear/#ender) | [Sculk Gear](https://lakandula12.github.io/servergear/#sculk) | [Warden Gear](https://lakandula12.github.io/servergear/#warden) | [Reinforced](https://lakandula12.github.io/servergear/#reinforced) | [Gilded Gear](https://lakandula12.github.io/servergear/#gilded) |
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| <img src="https://lakandula12.github.io/servergear/img/vs_worn.png" alt="Voidshell armor" height="170"> | <img src="https://lakandula12.github.io/servergear/img/tb_worn.png" alt="Tidebound armor" height="170"> | <img src="https://lakandula12.github.io/servergear/img/ed_worn.png" alt="Dragon Forge armor" height="170"> | <img src="https://lakandula12.github.io/servergear/img/sc_worn.png" alt="Sculk Gear armor" height="170"> | <img src="https://lakandula12.github.io/servergear/img/sg_warden_worn.png" alt="Warden Gear armor" height="170"> | <img src="https://lakandula12.github.io/servergear/img/sg_reinforced_worn.png" alt="Reinforced armor" height="170"> | <img src="https://lakandula12.github.io/servergear/img/gn_worn.png" alt="Gilded Gear armor" height="170"> |
+
+## Legendary Edition
+
+[![Legendary Creatures side by side](https://lakandula12.github.io/servergear/img/lg_lineup.png)](https://lakandula12.github.io/servergear/#legendary)
+
+Creatures from **Legendary Creatures** by **Sfiomn** and **Krampus** (Legendary Workshop), All Rights Reserved. They are not in these downloads.
+
 ## Credits
 
 ServerGear builds on other people's work. All rights stay with the original authors, who have not endorsed this project.
