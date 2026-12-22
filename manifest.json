@@ -1,10 +1,10 @@
 {
- "version": "6325acd880a6a8a7",
+ "version": "8dd05e0ad19f5184",
  "files": [
   {
    "path": "index.html",
-   "sha256": "545ef1e537d290d6740073c06513cd32604e854505fb45bf2d2b8222edef4365",
-   "size": 701530
+   "sha256": "72dd42ea8039f8702fc1d0c2edcb11ea2a64970ddbae0b0c9dcaf02ce213b727",
+   "size": 697231
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -1210,11 +1210,6 @@
    "path": "img/dl_app.png",
    "sha256": "58cb88c1ddd70177780b0556402e76a7b6f79411213d5cd9c1fa1d0ca47732dd",
    "size": 16221
-  },
-  {
-   "path": "img/dl_pack.png",
-   "sha256": "14fa85104b3d5f926c16c7ba73f5c45ae7c4d2927b217c7212eb88a764baa459",
-   "size": 2684
   },
   {
    "path": "img/dl_plugin.png",
