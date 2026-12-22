@@ -85,9 +85,7 @@ public class MainActivity extends Activity {
             @Override public void wikiUpdated() {
                 runOnUiThread(() -> {
                     if (isFinishing()) return;
-                    String url = web.getUrl();
-                    String hash = url != null && url.contains("#") ? url.substring(url.indexOf('#')) : "";
-                    web.loadUrl(home() + hash);
+                    web.loadUrl(samePage(web.getUrl()));
                     Toast.makeText(MainActivity.this, "Wiki updated", Toast.LENGTH_SHORT).show();
                 });
             }
@@ -99,6 +97,23 @@ public class MainActivity extends Activity {
     }
 
     /** the downloaded wiki if there is one, else the copy inside the app */
+    /** the page being read (and its #place) in the wiki now shown: the wiki has several pages since build 37 */
+    private String samePage(String url) {
+        String page = "index.html", hash = "";
+        if (url != null) {
+            int h = url.indexOf('#');
+            if (h >= 0) { hash = url.substring(h); url = url.substring(0, h); }
+            String last = url.substring(url.lastIndexOf('/') + 1);
+            if (last.endsWith(".html")) page = last;
+        }
+        File f = WikiUpdater.current(this);
+        if (f != null) {
+            File p = new File(f.getParentFile(), page);
+            return p.isFile() ? Uri.fromFile(p) + hash : Uri.fromFile(f).toString();
+        }
+        return "file:///android_asset/wiki/" + page + hash;
+    }
+
     private String home() {
         File f = WikiUpdater.current(this);
         return f != null ? Uri.fromFile(f).toString() : BUNDLED;

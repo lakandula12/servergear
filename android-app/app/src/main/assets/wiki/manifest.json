@@ -1,10 +1,75 @@
 {
- "version": "8dd05e0ad19f5184",
+ "version": "3d72691f0d3d1a03",
  "files": [
   {
    "path": "index.html",
-   "sha256": "72dd42ea8039f8702fc1d0c2edcb11ea2a64970ddbae0b0c9dcaf02ce213b727",
-   "size": 697231
+   "sha256": "afa754d37624ee294a18f69cc1fce1316322406f44c0426e20beaf876563190c",
+   "size": 11848
+  },
+  {
+   "path": "aghanim.html",
+   "sha256": "b9961702ff836e3701ff10592bb0257437b5047969b77f742628ae101b86f18e",
+   "size": 18869
+  },
+  {
+   "path": "commands.html",
+   "sha256": "a3f8da1dc13aeee4174784976dd1824a07f59eec97a66fe0caa0d2c7413c577e",
+   "size": 46216
+  },
+  {
+   "path": "deepdark.html",
+   "sha256": "922be21b820a2ed62f9d4f5ce42951a5ff510639654dcb07cb86a2a8575f3a77",
+   "size": 97522
+  },
+  {
+   "path": "ender.html",
+   "sha256": "56aa63e5938d41198498b38ecb0e7268a4490926b5f026accb7ae2f5a66448ca",
+   "size": 14449
+  },
+  {
+   "path": "exchange.html",
+   "sha256": "5829770ae97785d34de749ffadf78c67a06ed3329cc93fba3646502577a0f851",
+   "size": 47264
+  },
+  {
+   "path": "gilded.html",
+   "sha256": "dea4be53c6adbf05a78f5a9fe58784ee865798b2f90fb57cc3d98b876a631d18",
+   "size": 49109
+  },
+  {
+   "path": "glazed.html",
+   "sha256": "568ae4fb4ba697fa5d31db657752f88cfb3019ce6c9b9545fd1ce2c5c0a429c4",
+   "size": 24651
+  },
+  {
+   "path": "legendary.html",
+   "sha256": "fa1dadf8a720bd2ec337c3f8ad06f304ee7f92e80022cac90359a460cbc42a48",
+   "size": 133369
+  },
+  {
+   "path": "stellarity.html",
+   "sha256": "b2dc318fa0983b4b0e2ac81b16f006deb6b160a6ac8a02d039ce59faa50baa19",
+   "size": 208987
+  },
+  {
+   "path": "tidebound.html",
+   "sha256": "92923592c32905db26704b15d401f249ccead16d1da95864091f76b0c8741a2d",
+   "size": 24328
+  },
+  {
+   "path": "totems.html",
+   "sha256": "38edbd2f678db18110bdc57de682ad37a6c426c3c4f263cf573d61940c1bc9bc",
+   "size": 50471
+  },
+  {
+   "path": "voidshell.html",
+   "sha256": "17697322b22bddff9ade4d9b13fb95e9683061bc988530c9d4978b89fe2faa62",
+   "size": 10269
+  },
+  {
+   "path": "style.css",
+   "sha256": "0d4f48b81aa383e364435e4b4cb3b98a1d483dbf55421e6298b9d65266bf08b8",
+   "size": 28356
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -1212,6 +1277,11 @@
    "size": 16221
   },
   {
+   "path": "img/dl_pack.png",
+   "sha256": "14fa85104b3d5f926c16c7ba73f5c45ae7c4d2927b217c7212eb88a764baa459",
+   "size": 2684
+  },
+  {
    "path": "img/dl_plugin.png",
    "sha256": "adc82a2b368acbfdbc33604cf4052955d3e8bd3fe609c310cbecabe0796af122",
    "size": 2519
@@ -1540,6 +1610,11 @@
    "path": "img/lg_monsters.png",
    "sha256": "5fd4fcc0648162124dca0725d890e65d8d905861caf86c62921ad42305a98621",
    "size": 170406
+  },
+  {
+   "path": "img/lg_towns.png",
+   "sha256": "3866dd23ef40aad9c46155e832c4e3f9e0ed8bdb5e6515916e56dd229b4be56a",
+   "size": 153364
   },
   {
    "path": "img/rc_aghanim_aghanim_scepter.png",
@@ -3638,7 +3713,7 @@
   }
  ],
  "app": {
-  "versionCode": 35,
+  "versionCode": 36,
   "url": "https://github.com/lakandula12/servergear/releases/latest"
  }
 }
