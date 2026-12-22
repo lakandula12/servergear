@@ -1,10 +1,10 @@
 {
- "version": "3d72691f0d3d1a03",
+ "version": "447b847a83172586",
  "files": [
   {
    "path": "index.html",
-   "sha256": "afa754d37624ee294a18f69cc1fce1316322406f44c0426e20beaf876563190c",
-   "size": 11848
+   "sha256": "fea3d5c2d45bf0fd50f2c4713757d7a7d680ae2ed274851c53b2bd4eba5d8641",
+   "size": 13750
   },
   {
    "path": "aghanim.html",
@@ -43,8 +43,8 @@
   },
   {
    "path": "legendary.html",
-   "sha256": "fa1dadf8a720bd2ec337c3f8ad06f304ee7f92e80022cac90359a460cbc42a48",
-   "size": 133369
+   "sha256": "2731bfe2fc425391156adbd84914be30b355cbbd3733a94d49ffb2bff5b66236",
+   "size": 134678
   },
   {
    "path": "stellarity.html",
@@ -68,8 +68,8 @@
   },
   {
    "path": "style.css",
-   "sha256": "0d4f48b81aa383e364435e4b4cb3b98a1d483dbf55421e6298b9d65266bf08b8",
-   "size": 28356
+   "sha256": "5b6920d0e30038a665ee40c9442a058b79e0e5ff8e14d58c94d44f7b7613bbf5",
+   "size": 29003
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -1377,6 +1377,11 @@
    "size": 6586
   },
   {
+   "path": "img/extra_sheet.png",
+   "sha256": "f256f54fd19a8456fafac9553ce055b63739097a48af6df8b0e271e919ae0f6e",
+   "size": 167999
+  },
+  {
    "path": "img/gd_brute_crest.png",
    "sha256": "3f579286d2d5de2badcd3bc802daf9d52146b5b4d446911d567da59feb81a612",
    "size": 2267
@@ -1610,11 +1615,6 @@
    "path": "img/lg_monsters.png",
    "sha256": "5fd4fcc0648162124dca0725d890e65d8d905861caf86c62921ad42305a98621",
    "size": 170406
-  },
-  {
-   "path": "img/lg_towns.png",
-   "sha256": "3866dd23ef40aad9c46155e832c4e3f9e0ed8bdb5e6515916e56dd229b4be56a",
-   "size": 153364
   },
   {
    "path": "img/rc_aghanim_aghanim_scepter.png",
