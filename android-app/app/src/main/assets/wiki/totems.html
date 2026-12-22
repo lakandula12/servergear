@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Totems · Server gear wiki</title>
+<meta name="claude:search" content="A player wiki for a Minecraft server's three custom gear plugins: Voidshell shulker armor, Tidebound prismarine ocean gear and the Dragon Forge. Each section shows the items with pixel-art icons, how to obtain the materials, crafting and smithing recipes, stats and abilities, in the colours of its resource pack. A game guide or item compendium.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Nunito+Sans:wght@400;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<nav aria-label="Sections"><div>
+ <a href="index.html">Start</a>
+ <a href="voidshell.html"><img src="img/vs_voidshell_helmet.png" alt="">Voidshell</a>
+ <a href="tidebound.html"><img src="img/tb_prismarine_helmet.png" alt="">Tidebound</a>
+ <a href="ender.html"><img src="img/ed_ender_dragon_helmet.png" alt="">Dragon Forge</a>
+ <a href="deepdark.html"><img src="img/gp_sculk_crown.png" alt="">Deep Dark</a>
+ <a href="gilded.html"><img src="img/gn_gilded_helmet.png" alt="">Gilded</a>
+ <a href="totems.html" aria-current="page"><img src="img/tt_evokers_totem.png" alt="">Totems</a>
+ <a href="glazed.html"><img src="img/gz_honey_cake.png" alt="">Glazed</a>
+ <a href="aghanim.html"><img src="img/ag_aghanim_scepter.png" alt="">Defense of the Ancients</a>
+ <a href="stellarity.html"><img src="img/st_enderite_shard.png" alt="" style="image-rendering:pixelated">Stellarity</a>
+ <a href="legendary.html"><span aria-hidden="true" style="flex:none;display:inline-block;width:26px;height:26px;background:url(img/lg_items.png) 100.000% 17.391% / 1200% 2400% no-repeat"></span>Legendary Edition</a>
+ <a href="exchange.html"><img src="img/gx_exchange_book.png" alt="">Gear Exchange</a>
+ <a href="commands.html">Op commands</a>
+ <a href="index.html#downloads">Downloads</a>
+</div></nav>
+<section id="totems" class="world tt">
+ <div class="hero band">
+  <div class="htext">
+   <p class="tag">Totems of Undying with a twist · Crafting table · Art by Barely Default</p>
+   <h2>Totems</h2>
+   <p class="lede">Every custom totem is a <b>Totem of Undying</b> plus a few materials. It saves you like a normal totem, then adds a <b>twist</b> that fits its name and look: an evoker's fang ring, a decoy doll, a giant golden statue, a rewind. Each one is for a different side of a fight: escaping, tanking, crowd control, support, payback.</p>
+   <div class="figs"><div><b>46</b><span>totems</span></div><div><b>4</b><span>tiers</span></div><div><b>16</b><span>per stack</span></div></div>
+  </div>
+  <img class="worn ttstatue" src="img/tt_statue_of_undying.png" alt="The Statue of Undying: a winged golden statue with emerald eyes on a carved plinth" width="170" height="170">
+ </div>
+ <div class="band">
+  <h3>How custom totems work</h3>
+  <div class="gxinfo">
+   <div class="ab"><b>Hold it in either hand</b><span>When a hit would kill you, it is used up and you get the normal save (Regeneration II, Absorption II, Fire Resistance), then its twist. The Fairy and the Token change the heal, as their cards say.</span></div>
+   <div class="ab"><b>Stacks to 16</b><span>Each custom totem stacks to 16 with its own kind only. One is used per save.</span></div>
+   <div class="ab"><b>Undying fatigue</b><span>If a second custom totem saves you within 30 seconds of the last twist, you still survive, but without the twist. The action bar tells you how long is left.</span></div>
+   <div class="ab"><b>Crafting</b><span>Shapeless, in a crafting table: one plain Totem of Undying and the listed materials. Server materials (Gilded Ember, Soul Dust, Hallowed Ingot and others) must be the real items.</span></div>
+   <div class="ab"><b>The vanilla totem is unchanged</b><span>A plain Totem of Undying still stacks to 1, looks like vanilla and works exactly as in vanilla.</span></div>
+   <div class="ab"><b>No OptiFine needed</b><span>Every totem has its own model in the server pack. The glowing parts of the Evoker's Totem, the Totem of Soul Protection and the Dead Ringer glow without OptiFine too.</span></div>
+  </div>
+ </div>
+ <div class="band"><h3 class="tth" style="--tc:#9fd27a">Tier I · Common <small>9 totems · Overworld materials</small></h3>
+<div class="cards ttcards"><article class="card ttc" id="totem-lucky_charm"><img class="ic" src="img/tt_lucky_charm.png" alt="Lucky Charm" width="64" height="64" loading="lazy"><div><h4>Lucky Charm</h4>
+<p class="kind">Tier I · Evasion</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Rabbit’s Foot</span><span class="plus">+</span><span class="chip">4 Iron Ingots</span><span class="plus">+</span><span class="chip">Emerald</span></div>
+<div class="ab"><b>When it saves you</b><span>For 10 s, <strong>30% of hits miss you</strong> entirely, and there’s a 25% chance the charm is <strong>not used up</strong> ("It held!").</span></div>
+<div class="ab"><b>Looks</b><span>Green four-leaf sparkles swirl around you; emerald glints.</span></div>
+<div class="ab"><b>Sounds</b><span>Amethyst chime, then an XP pickup ding.</span></div></div></article><article class="card ttc" id="totem-bunny_of_undying"><img class="ic" src="img/tt_bunny_of_undying.png" alt="Bunny of Undying" width="64" height="64" loading="lazy"><div><h4>Bunny of Undying</h4>
+<p class="kind">Tier I · Escape</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Rabbit’s Foot</span><span class="plus">+</span><span class="chip">2 Rabbit Hide</span><span class="plus">+</span><span class="chip">Golden Carrot</span></div>
+<div class="ab"><b>When it saves you</b><span>Speed III and Jump Boost III for 10 s, and you <strong>leap 6 blocks away</strong> from whatever hit you.</span></div>
+<div class="ab"><b>Looks</b><span>Pink puffs and a cloud trail along the leap.</span></div>
+<div class="ab"><b>Sounds</b><span>Rabbit hop, high-pitched squeak.</span></div></div></article><article class="card ttc" id="totem-gummy_of_undying"><img class="ic" src="img/tt_gummy_of_undying.png" alt="Gummy of Undying" width="64" height="64" loading="lazy"><div><h4>Gummy of Undying</h4>
+<p class="kind">Tier I · Knockback &amp; fall guard</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">4 Slimeballs</span><span class="plus">+</span><span class="chip">2 Sugar</span><span class="plus">+</span><span class="chip">Honey Bottle</span></div>
+<div class="ab"><b>When it saves you</b><span>For 15 s you <strong>can’t be knocked back</strong> and take <strong>no fall damage</strong>; landing bounces you up like a slime block. Your hunger is filled too.</span></div>
+<div class="ab"><b>Looks</b><span>Slime blobs and green droplets burst out.</span></div>
+<div class="ab"><b>Sounds</b><span>Big slime squish, honey gulp.</span></div></div></article><article class="card ttc" id="totem-doll_of_undying"><img class="ic" src="img/tt_doll_of_undying.png" alt="Doll of Undying" width="64" height="64" loading="lazy"><div><h4>Doll of Undying</h4>
+<p class="kind">Tier I · Decoy</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">4 Pink Wool</span><span class="plus">+</span><span class="chip">String</span><span class="plus">+</span><span class="chip">Wheat</span></div>
+<div class="ab"><b>When it saves you</b><span>Leaves a <strong>decoy doll</strong> where you stood: every mob within 16 blocks attacks the doll for 6 s while you are <strong>invisible</strong>.</span></div>
+<div class="ab"><b>Looks</b><span>A straw-hatted doll pops up in a puff of cloud and falling pink petals; you fade out.</span></div>
+<div class="ab"><b>Sounds</b><span>Soft wool thump, a little pop.</span></div></div></article><article class="card ttc" id="totem-poisonous_potato_plant"><img class="ic" src="img/tt_poisonous_potato_plant.png" alt="Poisonous Potato Plant" width="64" height="64" loading="lazy"><div><h4>Poisonous Potato Plant</h4>
+<p class="kind">Tier I · Area denial</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">4 Poisonous Potatoes</span><span class="plus">+</span><span class="chip">Spider Eye</span><span class="plus">+</span><span class="chip">Fermented Spider Eye</span></div>
+<div class="ab"><b>When it saves you</b><span>Leaves a <strong>poison cloud</strong> (4 blocks, 8 s, Poison II) around you. You are immune to it.</span></div>
+<div class="ab"><b>Looks</b><span>A lingering green cloud with drifting spores.</span></div>
+<div class="ab"><b>Sounds</b><span>Splash-potion shatter, bubbling brew.</span></div></div></article><article class="card ttc" id="totem-fairy"><img class="ic" src="img/tt_fairy.png" alt="Fairy" width="64" height="64" loading="lazy"><div><h4>Fairy</h4>
+<p class="kind">Tier I · Full recovery</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Glass Bottle</span><span class="plus">+</span><span class="chip">4 Glow Berries</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/st_pixie_in_a_jar.png" alt="Pixie in a Jar" width="64" height="64" loading="lazy"><span>Pixie in a Jar</span></span><span class="plus">+</span><span class="chip">Phantom Membrane</span></div>
+<div class="ab"><b>When it saves you</b><span>You come back at <strong>full health</strong> (instead of one heart), with Slow Falling for 10 s, but no Absorption.</span></div>
+<div class="ab"><b>Looks</b><span>A pink-and-white spiral of sparkles rises around you.</span></div>
+<div class="ab"><b>Sounds</b><span>Amethyst cluster ring, Allay &quot;thank you&quot; chirp.</span></div></div></article><article class="card ttc" id="totem-lemon_of_undying"><img class="ic" src="img/tt_lemon_of_undying.png" alt="Lemon of Undying" width="64" height="64" loading="lazy"><div><h4>Lemon of Undying</h4>
+<p class="kind">Tier I · Disorient</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">2 Yellow Dye</span><span class="plus">+</span><span class="chip">Sugar</span><span class="plus">+</span><span class="chip">Spider Eye</span></div>
+<div class="ab"><b>When it saves you</b><span>A sour <strong>scream</strong>: every enemy within 8 blocks gets Nausea, Slowness II and Weakness I for 8 s.</span></div>
+<div class="ab"><b>Looks</b><span>A burst of yellow sour droplets and shaking air.</span></div>
+<div class="ab"><b>Sounds</b><span>A shrill villager &quot;no!&quot; and a screaming goat horn.</span></div><p class="ttcr">Earl of Lemongrab from Adventure Time, created by Pendleton Ward (Cartoon Network)</p></div></article><article class="card ttc" id="totem-birthday_totem"><img class="ic" src="img/tt_birthday_totem.png" alt="05-17 Birthday Totem" width="64" height="64" loading="lazy"><div><h4>05-17 Birthday Totem</h4>
+<p class="kind">Tier I · Blind</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Cake</span><span class="plus">+</span><span class="chip">Firework Rocket</span><span class="plus">+</span><span class="chip">Candle</span></div>
+<div class="ab"><b>When it saves you</b><span>A <strong>party popper</strong>: confetti fireworks go off in your enemies’ faces, blinding everything within 6 blocks for 4 s.</span></div>
+<div class="ab"><b>Looks</b><span>Confetti fireworks and cake crumbs.</span></div>
+<div class="ab"><b>Sounds</b><span>Firework twinkle, villagers cheering.</span></div><p class="ttcr">Minecraft’s birthday (17 May 2009), Mojang</p></div></article><article class="card ttc" id="totem-keyboard_of_undying"><img class="ic" src="img/tt_keyboard_of_undying.png" alt="Keyboard of Undying" width="64" height="64" loading="lazy"><div><h4>Keyboard of Undying</h4>
+<p class="kind">Tier I · Cooldown reset</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">4 Stone Buttons</span><span class="plus">+</span><span class="chip">Redstone</span><span class="plus">+</span><span class="chip">Iron Ingot</span></div>
+<div class="ab"><b>When it saves you</b><span><strong>Resets all your cooldowns</strong> (Ender Pearls, Wind Charges, shields, goat horns, gear abilities), with a full-strength next swing and Haste II for 10 s.</span></div>
+<div class="ab"><b>Looks</b><span>White key-caps pop off around you.</span></div>
+<div class="ab"><b>Sounds</b><span>A burst of rapid key clicks.</span></div></div></article></div></div><div class="band alt"><h3 class="tth" style="--tc:#5ec8ff">Tier II · Uncommon <small>20 totems · Nether and ocean materials, iron and gold blocks</small></h3>
+<div class="cards ttcards"><article class="card ttc" id="totem-ankh"><img class="ic" src="img/tt_ankh.png" alt="Ankh" width="64" height="64" loading="lazy"><div><h4>Ankh</h4>
+<p class="kind">Tier II · Damage buffer</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">4 Gold Ingots</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/gd_gilded_ember.png" alt="Gilded Ember" width="64" height="64" loading="lazy"><span>Gilded Ember</span></span><span class="plus">+</span><span class="chip">Glistering Melon Slice</span><span class="plus">+</span><span class="chip">Chiseled Sandstone</span></div>
+<div class="ab"><b>When it saves you</b><span><strong>Absorption IV</strong> (8 golden hearts) for 2 minutes and Regeneration III for 10 s.</span></div>
+<div class="ab"><b>Looks</b><span>A golden column of light rises from your feet.</span></div>
+<div class="ab"><b>Sounds</b><span>Beacon power-up, a temple bell.</span></div></div></article><article class="card ttc" id="totem-ushabti"><img class="ic" src="img/tt_ushabti.png" alt="Ushabti" width="64" height="64" loading="lazy"><div><h4>Ushabti</h4>
+<p class="kind">Tier II · Cleanse &amp; gear upkeep</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Lapis Block</span><span class="plus">+</span><span class="chip">4 Clay Balls</span><span class="plus">+</span><span class="chip">Milk Bucket</span></div>
+<div class="ab"><b>When it saves you</b><span><strong>Removes every harmful effect</strong> (Wither, Poison, Slowness, Weakness and others), and repairs everything you wear and hold by 25%.</span></div>
+<div class="ab"><b>Looks</b><span>Blue enchanting glyphs fly onto your armor.</span></div>
+<div class="ab"><b>Sounds</b><span>Soft anvil clink, enchanting-table hum.</span></div></div></article><article class="card ttc" id="totem-golem_of_undying"><img class="ic" src="img/tt_golem_of_undying.png" alt="Golem of Undying" width="64" height="64" loading="lazy"><div><h4>Golem of Undying</h4>
+<p class="kind">Tier II · Bodyguard summon</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">2 Iron Blocks</span><span class="plus">+</span><span class="chip">Carved Pumpkin</span><span class="plus">+</span><span class="chip">Poppy</span></div>
+<div class="ab"><b>When it saves you</b><span>Summons an <strong>allied Iron Golem</strong> for 30 s that goes after your attacker.</span></div>
+<div class="ab"><b>Looks</b><span>An iron burst where the golem appears.</span></div>
+<div class="ab"><b>Sounds</b><span>Iron golem repair clank, heavy step.</span></div></div></article><article class="card ttc" id="totem-shishi"><img class="ic" src="img/tt_shishi.png" alt="Shishi" width="64" height="64" loading="lazy"><div><h4>Shishi</h4>
+<p class="kind">Tier II · Crowd control</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Goat Horn</span><span class="plus">+</span><span class="chip">4 Mossy Stone Bricks</span><span class="plus">+</span><span class="chip">Emerald</span></div>
+<div class="ab"><b>When it saves you</b><span>The guardian lion <strong>roars</strong>: mobs within 6 blocks are thrown back and get Weakness II for 10 s.</span></div>
+<div class="ab"><b>Looks</b><span>A shockwave ring of sweeps and green blossoms.</span></div>
+<div class="ab"><b>Sounds</b><span>Ravager roar (high-pitched), goat horn blast.</span></div></div></article><article class="card ttc" id="totem-doll_of_voodoo"><img class="ic" src="img/tt_doll_of_voodoo.png" alt="Doll of Voodoo" width="64" height="64" loading="lazy"><div><h4>Doll of Voodoo</h4>
+<p class="kind">Tier II · Retaliation</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">3 Brown Wool</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/sg_soul_dust.png" alt="Soul Dust" width="64" height="64" loading="lazy"><span>Soul Dust</span></span><span class="plus">+</span><span class="chip">Wither Rose</span><span class="plus">+</span><span class="chip">String</span></div>
+<div class="ab"><b>When it saves you</b><span>Your killer <strong>takes the lethal hit back</strong> (up to 20 damage) and gets Wither II for 6 s.</span></div>
+<div class="ab"><b>Looks</b><span>Dark spell motes stream from the attacker into the doll.</span></div>
+<div class="ab"><b>Sounds</b><span>Evoker spell, witch cackle.</span></div></div></article><article class="card ttc" id="totem-totem_of_nutcracking"><img class="ic" src="img/tt_totem_of_nutcracking.png" alt="Totem of Nutcracking" width="64" height="64" loading="lazy"><div><h4>Totem of Nutcracking</h4>
+<p class="kind">Tier II · Thorns tank</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">2 Red Wool</span><span class="plus">+</span><span class="chip">Black Wool</span><span class="plus">+</span><span class="chip">2 Iron Ingots</span><span class="plus">+</span><span class="chip">Spruce Log</span></div>
+<div class="ab"><b>When it saves you</b><span>Resistance II for 20 s, and anything that hits you in that time <strong>takes 2 damage back</strong>.</span></div>
+<div class="ab"><b>Looks</b><span>Red-and-gold sparks march around you.</span></div>
+<div class="ab"><b>Sounds</b><span>Snare-drum roll, then a sharp crack.</span></div></div></article><article class="card ttc" id="totem-grass_little_beak"><img class="ic" src="img/tt_grass_little_beak.png" alt="Little Beak" width="64" height="64" loading="lazy"><div><h4>Little Beak</h4>
+<p class="kind">Tier II · Ranged &amp; void defense</p><div class="ttbeaks"><span><img class="ic" src="img/tt_snow_little_beak.png" alt="Snow Little Beak" width="64" height="64" loading="lazy"><b>Snow</b><i>White Dye</i></span><span><img class="ic" src="img/tt_sky_little_beak.png" alt="Sky Little Beak" width="64" height="64" loading="lazy"><b>Sky</b><i>Light Blue Dye</i></span><span><img class="ic" src="img/tt_bush_little_beak.png" alt="Bush Little Beak" width="64" height="64" loading="lazy"><b>Bush</b><i>Cyan Dye</i></span><span><img class="ic" src="img/tt_grass_little_beak.png" alt="Grass Little Beak" width="64" height="64" loading="lazy"><b>Grass</b><i>Lime Dye</i></span></div>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">4 Feathers</span><span class="plus">+</span><span class="chip">Wheat Seeds</span><span class="plus">+</span><span class="chip">a Dye</span></div>
+<div class="ab"><b>When it saves you</b><span>For 8 s <strong>arrows and other projectiles can’t hit you</strong>. You get Slow Falling for 30 s and a lift of 3 blocks, and <strong>in the void it carries you back</strong> to the last ground you stood on.</span></div>
+<div class="ab"><b>Looks</b><span>Feathers fly in the bird’s color.</span></div>
+<div class="ab"><b>Sounds</b><span>Parrot wing-flutter and a chirp.</span></div></div></article><article class="card ttc" id="totem-evokers_totem"><img class="ic" src="img/tt_evokers_totem.png" alt="Evoker’s Totem" width="64" height="64" loading="lazy"><div><h4>Evoker’s Totem</h4>
+<p class="kind">Tier II · Fang ring burst</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Emerald Block</span><span class="plus">+</span><span class="chip">Ominous Bottle</span><span class="plus">+</span><span class="chip">2 Gold Ingots</span></div>
+<div class="ab"><b>When it saves you</b><span>A <strong>ring of Evoker Fangs</strong> bursts out of the ground around you, two rings deep: every enemy within 4 blocks is bitten for 6 damage.</span></div>
+<div class="ab"><b>Looks</b><span>The carved eyes flare green; spell motes swirl, then the fangs snap up in rings.</span></div>
+<div class="ab"><b>Sounds</b><span>Evoker spell cast, then the crunch of the fangs.</span></div></div></article><article class="card ttc" id="totem-jake_the_totem"><img class="ic" src="img/tt_jake_the_totem.png" alt="Jake The Totem" width="64" height="64" loading="lazy"><div><h4>Jake The Totem</h4>
+<p class="kind">Tier II · Stretch reach</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Slime Block</span><span class="plus">+</span><span class="chip">Bone</span><span class="plus">+</span><span class="chip">Yellow Dye</span><span class="plus">+</span><span class="chip">Leather</span></div>
+<div class="ab"><b>When it saves you</b><span>Jake’s arm <strong>stretches and yanks your attacker</strong> to you, and you get +3 blocks of attack reach for 15 s.</span></div>
+<div class="ab"><b>Looks</b><span>A yellow streak stretches out and snaps back.</span></div>
+<div class="ab"><b>Sounds</b><span>Rubbery slime stretch, a dog bark.</span></div><p class="ttcr">Jake the Dog from Adventure Time, created by Pendleton Ward (Cartoon Network)</p></div></article><article class="card ttc" id="totem-miku_of_undying"><img class="ic" src="img/tt_miku_of_undying.png" alt="Miku of Undying" width="64" height="64" loading="lazy"><div><h4>Miku of Undying</h4>
+<p class="kind">Tier II · Team tempo</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Note Block</span><span class="plus">+</span><span class="chip">2 Cyan Dye</span><span class="plus">+</span><span class="chip">Amethyst Shard</span></div>
+<div class="ab"><b>When it saves you</b><span>A <strong>song</strong>: you and every player within 10 blocks get Speed I, Haste I and Regeneration I for 20 s.</span></div>
+<div class="ab"><b>Looks</b><span>Cyan music notes ring out around you.</span></div>
+<div class="ab"><b>Sounds</b><span>A rising note-block melody.</span></div><p class="ttcr">Hatsune Miku, Crypton Future Media</p></div></article><article class="card ttc" id="totem-teto_of_undying"><img class="ic" src="img/tt_teto_of_undying.png" alt="Teto of Undying" width="64" height="64" loading="lazy"><div><h4>Teto of Undying</h4>
+<p class="kind">Tier II · Gap closer</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Bread</span><span class="plus">+</span><span class="chip">2 Red Dye</span><span class="plus">+</span><span class="chip">2 Iron Ingots</span></div>
+<div class="ab"><b>When it saves you</b><span>A <strong>drill charge</strong>: you dash 6 blocks forward, dealing 8 damage to everything in your path.</span></div>
+<div class="ab"><b>Looks</b><span>Red spiralling crits along the dash.</span></div>
+<div class="ab"><b>Sounds</b><span>A grinding drill whirr and a bass note.</span></div><p class="ttcr">Kasane Teto, TWINDRILL</p></div></article><article class="card ttc" id="totem-pear_of_undying"><img class="ic" src="img/tt_pear_of_undying.png" alt="Pear of Undying (Pearto)" width="64" height="64" loading="lazy"><div><h4>Pear of Undying (Pearto)</h4>
+<p class="kind">Tier II · Parry</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">2 Apples</span><span class="plus">+</span><span class="chip">Bread</span><span class="plus">+</span><span class="chip">Green Dye</span><span class="plus">+</span><span class="chip">Red Dye</span></div>
+<div class="ab"><b>When it saves you</b><span>A <strong>pear-ry</strong> (parry): for 10 s the next 3 melee hits on you are parried, cancelled outright, and each attacker is stunned for 1 s.</span></div>
+<div class="ab"><b>Looks</b><span>Green-and-red sparks flash on each parry.</span></div>
+<div class="ab"><b>Sounds</b><span>A shield block and an anvil ting.</span></div><p class="ttcr">Pearto, a fan-made pear version of Kasane Teto (TWINDRILL)</p></div></article><article class="card ttc" id="totem-stud_of_undying"><img class="ic" src="img/tt_stud_of_undying.png" alt="Stud of Undying" width="64" height="64" loading="lazy"><div><h4>Stud of Undying</h4>
+<p class="kind">Tier II · Fortify</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">4 Bricks</span><span class="plus">+</span><span class="chip">Red Dye</span><span class="plus">+</span><span class="chip">Slimeball</span></div>
+<div class="ab"><b>When it saves you</b><span>An <strong>instant fort</strong>: a ring of brick walls, 2 high, snaps up around you for 8 s, blocking attacks and arrows. It leaves no blocks behind.</span></div>
+<div class="ab"><b>Looks</b><span>Brick dust as the walls click into place.</span></div>
+<div class="ab"><b>Sounds</b><span>A rapid run of brick-clicking.</span></div><p class="ttcr">The LEGO brick, The LEGO Group</p></div></article><article class="card ttc" id="totem-minecoin"><img class="ic" src="img/tt_minecoin.png" alt="Minecoin" width="64" height="64" loading="lazy"><div><h4>Minecoin</h4>
+<p class="kind">Tier II · XP shield</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Gold Block</span><span class="plus">+</span><span class="chip">4 Bottles o’ Enchanting</span></div>
+<div class="ab"><b>When it saves you</b><span>Pays for your armor: turns up to 10 of your <strong>XP levels into Absorption hearts</strong> (one heart per level) for 2 minutes.</span></div>
+<div class="ab"><b>Looks</b><span>Gold XP sparkles pour into you.</span></div>
+<div class="ab"><b>Sounds</b><span>A cascade of XP pickups.</span></div><p class="ttcr">Minecoin, the Minecraft Marketplace currency (Mojang, Microsoft)</p></div></article><article class="card ttc" id="totem-troll_of_undying"><img class="ic" src="img/tt_troll_of_undying.png" alt="Troll of Undying" width="64" height="64" loading="lazy"><div><h4>Troll of Undying</h4>
+<p class="kind">Tier II · Airborne crowd control</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">2 Pink Wool</span><span class="plus">+</span><span class="chip">Firework Rocket</span><span class="plus">+</span><span class="chip">Glowstone Dust</span><span class="plus">+</span><span class="chip">Blue Dye</span></div>
+<div class="ab"><b>When it saves you</b><span>A <strong>party juggle</strong>: enemies within 8 blocks are thrown into the air for 2 s and dropped, while you get Regeneration I.</span></div>
+<div class="ab"><b>Looks</b><span>Rainbow glitter showers down.</span></div>
+<div class="ab"><b>Sounds</b><span>Firework twinkles and party bells.</span></div><p class="ttcr">Trolls, DreamWorks Animation (from the Good Luck Trolls by Thomas Dam)</p></div></article><article class="card ttc" id="totem-jeb_totem"><img class="ic" src="img/tt_jeb_totem.png" alt="jeb_ Totem" width="64" height="64" loading="lazy"><div><h4>jeb_ Totem</h4>
+<p class="kind">Tier II · Random buffs</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Red</span><span class="plus">+</span><span class="chip">Orange</span><span class="plus">+</span><span class="chip">Yellow</span><span class="plus">+</span><span class="chip">Lime</span><span class="plus">+</span><span class="chip">Light Blue and Purple Dye</span><span class="plus">+</span><span class="chip">White Wool</span></div>
+<div class="ab"><b>When it saves you</b><span><strong>Rainbow</strong>: for 20 s you get a new random boost every 4 s: Speed, Strength, Haste, Jump Boost, Resistance or Regeneration.</span></div>
+<div class="ab"><b>Looks</b><span>Rainbow dust that cycles color, like a jeb_ sheep.</span></div>
+<div class="ab"><b>Sounds</b><span>A sheep baa and a rising chime.</span></div><p class="ttcr">The jeb_ easter egg, after Jens &quot;jeb_&quot; Bergensten (Mojang)</p></div></article><article class="card ttc" id="totem-dinnerbone_totem"><img class="ic" src="img/tt_dinnerbone_totem.png" alt="Dinnerbone Totem" width="64" height="64" loading="lazy"><div><h4>Dinnerbone Totem</h4>
+<p class="kind">Tier II · Swap &amp; disorient</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Name Tag</span><span class="plus">+</span><span class="chip">Ender Pearl</span><span class="plus">+</span><span class="chip">Paper</span></div>
+<div class="ab"><b>When it saves you</b><span>Turns things <strong>upside down</strong>: you swap places with whatever hit you (within 16 blocks), and it is flipped upside down with Blindness and Nausea for 5 s.</span></div>
+<div class="ab"><b>Looks</b><span>Reverse portal particles at both ends.</span></div>
+<div class="ab"><b>Sounds</b><span>A low, slowed-down Enderman warp.</span></div><p class="ttcr">The Dinnerbone easter egg, after Nathan &quot;Dinnerbone&quot; Adams (Mojang)</p></div></article></div></div><div class="band"><h3 class="tth" style="--tc:#e7a6ff">Tier III · Rare <small>13 totems · Diamonds, emerald blocks, the Heart of the Sea</small></h3>
+<div class="cards ttcards"><article class="card ttc" id="totem-statue_of_undying"><img class="ic" src="img/tt_statue_of_undying.png" alt="Statue of Undying" width="64" height="64" loading="lazy"><div><h4>Statue of Undying</h4>
+<p class="kind">Tier III · Last stand</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">4 Gold Blocks</span><span class="plus">+</span><span class="chip">2 Emeralds</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/sg_sculk_ingot.png" alt="Sculk Ingot" width="64" height="64" loading="lazy"><span>Sculk Ingot</span></span></div>
+<div class="ab"><b>When it saves you</b><span>You <strong>become the statue</strong>: a giant copy of the Statue of Undying, the same winged golden figure with emerald eyes, about one and a half times your height, stands where you were. You are hidden inside it and take no damage at all for 4 s, but can’t move. Then it bursts apart, and a golden shockwave deals 4 to mobs within 4 blocks.</span></div>
+<div class="ab"><b>Looks</b><span>Gold sparkles swirl in as the giant golden statue rises around you, its emerald eyes glinting; when it ends it bursts in a ring of gold dust.</span></div>
+<div class="ab"><b>Sounds</b><span>A deep bell as it forms, a heavy golden clang when it bursts.</span></div></div></article><article class="card ttc" id="totem-bust_of_undying"><img class="ic" src="img/tt_bust_of_undying.png" alt="Bust of Undying" width="64" height="64" loading="lazy"><div><h4>Bust of Undying</h4>
+<p class="kind">Tier III · Team support</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">4 Quartz Blocks</span><span class="plus">+</span><span class="chip">Gold Block</span><span class="plus">+</span><span class="chip">Bell</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/gd_gilded_ember.png" alt="Gilded Ember" width="64" height="64" loading="lazy"><span>Gilded Ember</span></span></div>
+<div class="ab"><b>When it saves you</b><span>A hero’s totem: you <strong>and every player within 8 blocks</strong> get Regeneration II for 10 s and Absorption I for 30 s.</span></div>
+<div class="ab"><b>Looks</b><span>Totem sparkles jump from you to each ally.</span></div>
+<div class="ab"><b>Sounds</b><span>Bell toll, villagers cheering.</span></div></div></article><article class="card ttc" id="totem-idol_of_undying"><img class="ic" src="img/tt_idol_of_undying.png" alt="Idol of Undying" width="64" height="64" loading="lazy"><div><h4>Idol of Undying</h4>
+<p class="kind">Tier III · Target marking</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">2 Gold Blocks</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/gd_brute_crest.png" alt="2 Brute Crests" width="64" height="64" loading="lazy"><span>2 Brute Crests</span></span><span class="plus">+</span><span class="chip">Diamond</span></div>
+<div class="ab"><b>When it saves you</b><span>Every enemy within 12 blocks is <strong>marked</strong> for 15 s: it glows, and <strong>takes 25% more damage from you</strong>.</span></div>
+<div class="ab"><b>Looks</b><span>A shower of gold falls on every mob it catches.</span></div>
+<div class="ab"><b>Sounds</b><span>A low curse drone, golden chime.</span></div></div></article><article class="card ttc" id="totem-token_of_undying"><img class="ic" src="img/tt_token_of_undying.png" alt="Token of Undying" width="64" height="64" loading="lazy"><div><h4>Token of Undying</h4>
+<p class="kind">Tier III · Gamble burst</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Emerald Block</span><span class="plus">+</span><span class="chip">4 Gold Ingots</span><span class="plus">+</span><span class="chip">Diamond</span></div>
+<div class="ab"><b>When it saves you</b><span>A <strong>coin flip</strong>. Heads (50%): back at full health with Strength II for 20 s. Tails: an ordinary save.</span></div>
+<div class="ab"><b>Looks</b><span>A spinning coin above your head; emerald sparks on heads.</span></div>
+<div class="ab"><b>Sounds</b><span>Coin clinks; a level-up jingle on heads.</span></div></div></article><article class="card ttc" id="totem-hallowed_heart_statue"><img class="ic" src="img/tt_hallowed_heart_statue.png" alt="Hallowed Heart Statue" width="64" height="64" loading="lazy"><div><h4>Hallowed Heart Statue</h4>
+<p class="kind">Tier III · Endurance</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Heart of the Sea</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/st_hallowed_ingot.png" alt="Hallowed Ingot" width="64" height="64" loading="lazy"><span>Hallowed Ingot</span></span><span class="plus">+</span><span class="chip">4 Deepslate Bricks</span><span class="plus">+</span><span class="chip">Golden Apple</span></div>
+<div class="ab"><b>When it saves you</b><span><strong>+4 max hearts</strong> (Health Boost II) for 5 minutes, and you are healed to full.</span></div>
+<div class="ab"><b>Looks</b><span>Hearts and sea-blue light pulse out.</span></div>
+<div class="ab"><b>Sounds</b><span>A heartbeat, then a conduit wake-up.</span></div></div></article><article class="card ttc" id="totem-emerald_trader"><img class="ic" src="img/tt_emerald_trader.png" alt="LIMITED EDITION Solid Emerald Wandering Trader" width="64" height="64" loading="lazy"><div><h4>LIMITED EDITION Solid Emerald Wandering Trader</h4>
+<p class="kind">Tier III · Pacify (raids and bastions)</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">8 Emerald Blocks</span></div>
+<div class="ab"><b>When it saves you</b><span><strong>Illagers and piglins within 16 blocks stop attacking you</strong> for 20 s, and you get Hero of the Village V for 10 minutes.</span></div>
+<div class="ab"><b>Looks</b><span>A fountain of emerald sparkles.</span></div>
+<div class="ab"><b>Sounds</b><span>Villager &quot;deal!&quot;, wandering trader slurp.</span></div></div></article><article class="card ttc" id="totem-bmo_of_undying"><img class="ic" src="img/tt_bmo_of_undying.png" alt="BMO of Undying" width="64" height="64" loading="lazy"><div><h4>BMO of Undying</h4>
+<p class="kind">Tier III · Rewind</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Redstone Block</span><span class="plus">+</span><span class="chip">Comparator</span><span class="plus">+</span><span class="chip">2 Glass Panes</span><span class="plus">+</span><span class="chip">Cyan Dye</span></div>
+<div class="ab"><b>When it saves you</b><span><strong>Continue?</strong> You rewind 5 seconds: back to where you were, with the health you had then.</span></div>
+<div class="ab"><b>Looks</b><span>Green pixel squares and a &quot;screen&quot; flash.</span></div>
+<div class="ab"><b>Sounds</b><span>Chiptune bleeps, then a rising &quot;continue&quot; jingle.</span></div><p class="ttcr">BMO from Adventure Time, created by Pendleton Ward (Cartoon Network)</p></div></article><article class="card ttc" id="totem-spamton_plush"><img class="ic" src="img/tt_spamton_plush.png" alt="Spamton Plush" width="64" height="64" loading="lazy"><div><h4>Spamton Plush</h4>
+<p class="kind">Tier III · Ranged burst</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Emerald Block</span><span class="plus">+</span><span class="chip">Firework Rocket</span><span class="plus">+</span><span class="chip">Black Wool</span><span class="plus">+</span><span class="chip">Pink Dye</span><span class="plus">+</span><span class="chip">Yellow Dye</span></div>
+<div class="ab"><b>When it saves you</b><span><strong>[[BIG SHOT]]</strong>: your next 3 arrows, bolts or tridents deal double damage and burst on impact.</span></div>
+<div class="ab"><b>Looks</b><span>Glitchy yellow-and-pink sparks.</span></div>
+<div class="ab"><b>Sounds</b><span>A warped &quot;deal!&quot; and a firework blast.</span></div><p class="ttcr">Spamton from Deltarune, by Toby Fox</p></div></article><article class="card ttc" id="totem-uno_reverse_card"><img class="ic" src="img/tt_uno_reverse_card.png" alt="Uno Reverse Card" width="64" height="64" loading="lazy"><div><h4>Uno Reverse Card</h4>
+<p class="kind">Tier III · Full reversal</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">4 Paper</span><span class="plus">+</span><span class="chip">Red</span><span class="plus">+</span><span class="chip">Blue</span><span class="plus">+</span><span class="chip">Yellow and Lime Dye</span></div>
+<div class="ab"><b>When it saves you</b><span><strong>Reverse</strong>: for 4 s, every hit aimed at you lands on the attacker instead, and you take nothing.</span></div>
+<div class="ab"><b>Looks</b><span>A four-color swirl spins around you.</span></div>
+<div class="ab"><b>Sounds</b><span>A card flip and a reversed whoosh.</span></div><p class="ttcr">UNO, Mattel</p></div></article><article class="card ttc" id="totem-one_up_mushroom"><img class="ic" src="img/tt_one_up_mushroom.png" alt="1-Up Mushroom" width="64" height="64" loading="lazy"><div><h4>1-Up Mushroom</h4>
+<p class="kind">Tier III · Extra life</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Red Mushroom</span><span class="plus">+</span><span class="chip">Brown Mushroom</span><span class="plus">+</span><span class="chip">Golden Apple</span><span class="plus">+</span><span class="chip">Lime Dye</span></div>
+<div class="ab"><b>When it saves you</b><span><strong>Banks a 1-Up</strong> for 5 minutes: the next hit that would kill you is survived even with no totem in hand.</span></div>
+<div class="ab"><b>Looks</b><span>Green sparkles and a &quot;1UP&quot; above you.</span></div>
+<div class="ab"><b>Sounds</b><span>A three-note rising chime.</span></div><p class="ttcr">The 1-Up Mushroom from Super Mario Bros., Nintendo</p></div></article><article class="card ttc" id="totem-dead_ringer"><img class="ic" src="img/tt_dead_ringer.png" alt="Dead Ringer" width="64" height="64" loading="lazy"><div><h4>Dead Ringer</h4>
+<p class="kind">Tier III · Feign death</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Clock</span><span class="plus">+</span><span class="chip">2 Gold Ingots</span><span class="plus">+</span><span class="chip">Ender Pearl</span><span class="plus">+</span><span class="chip">Phantom Membrane</span></div>
+<div class="ab"><b>When it saves you</b><span><strong>Fakes your death</strong>: a death message goes out in chat, and you turn invisible for 7 s with Speed II and Resistance III. Mobs forget you.</span></div>
+<div class="ab"><b>Looks</b><span>A puff of smoke; the watch glows.</span></div>
+<div class="ab"><b>Sounds</b><span>A death grunt, then a soft bell when you reappear.</span></div><p class="ttcr">The Dead Ringer from Team Fortress 2, Valve</p></div></article><article class="card ttc" id="totem-special_flag"><img class="ic" src="img/tt_special_flag.png" alt="Special Flag" width="64" height="64" loading="lazy"><div><h4>Special Flag</h4>
+<p class="kind">Tier III · Rally zone</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Yellow Banner</span><span class="plus">+</span><span class="chip">Stick</span><span class="plus">+</span><span class="chip">Gold Block</span><span class="plus">+</span><span class="chip">Emerald</span></div>
+<div class="ab"><b>When it saves you</b><span><strong>Plants a rally flag</strong> for 20 s: you and your allies within 4 blocks of it get Regeneration III and Resistance I.</span></div>
+<div class="ab"><b>Looks</b><span>A yellow flag stands in a ring of gold.</span></div>
+<div class="ab"><b>Sounds</b><span>A bell, a flag snapping in the wind, a level-up chime.</span></div><p class="ttcr">The Special Flag from Rally-X, Bandai Namco</p></div></article><article class="card ttc" id="totem-mapmaker_plaque"><img class="ic" src="img/tt_mapmaker_plaque.png" alt="Mapmaker Plaque" width="64" height="64" loading="lazy"><div><h4>Mapmaker Plaque</h4>
+<p class="kind">Tier III · Checkpoint teleport</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Map</span><span class="plus">+</span><span class="chip">Lodestone</span><span class="plus">+</span><span class="chip">Ender Pearl</span></div>
+<div class="ab"><b>When it saves you</b><span><strong>Checkpoint</strong>: right-click to engrave the spot you stand on (this doesn’t use it up). When it saves you, you are taken back to that spot.</span></div>
+<div class="ab"><b>Looks</b><span>Map sparkles where you vanish and arrive.</span></div>
+<div class="ab"><b>Sounds</b><span>A cartography-table scratch, then an Enderman warp.</span></div></div></article></div></div><div class="band alt"><h3 class="tth" style="--tc:#ffc65a">Tier IV · Legendary <small>4 totems · Boss and end-game materials</small></h3>
+<div class="cards ttcards"><article class="card ttc" id="totem-totem_of_the_berserker"><img class="ic" src="img/tt_totem_of_the_berserker.png" alt="Totem of the Berserker" width="64" height="64" loading="lazy"><div><h4>Totem of the Berserker</h4>
+<p class="kind">Tier IV · Lifesteal offense</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/ba_great_hogs_tusk.png" alt="2 Great Hog’s Tusks" width="64" height="64" loading="lazy"><span>2 Great Hog’s Tusks</span></span><span class="plus">+</span><span class="chip">2 Netherite Scrap</span><span class="plus">+</span><span class="chip">Crying Obsidian</span></div>
+<div class="ab"><b>When it saves you</b><span>Strength III and Haste II for 15 s, and your hits in that time <strong>heal you for 25%</strong> of the damage dealt.</span></div>
+<div class="ab"><b>Looks</b><span>Red rage clouds, crits and embers.</span></div>
+<div class="ab"><b>Sounds</b><span>Ravager roar, angry hoglin grunt.</span></div></div></article><article class="card ttc" id="totem-totem_of_soul_protection"><img class="ic" src="img/tt_totem_of_soul_protection.png" alt="Totem of Soul Protection" width="64" height="64" loading="lazy"><div><h4>Totem of Soul Protection</h4>
+<p class="kind">Tier IV · Death insurance</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/sg_reinforced_echo_shard.png" alt="Reinforced Echo Shard" width="64" height="64" loading="lazy"><span>Reinforced Echo Shard</span></span><span class="plus">+</span><span class="tok"><img class="ic" src="img/sg_soul_dust.png" alt="2 Soul Dust" width="64" height="64" loading="lazy"><span>2 Soul Dust</span></span><span class="plus">+</span><span class="chip">4 Soul Lanterns</span><span class="plus">+</span><span class="chip">Ghast Tear</span></div>
+<div class="ab"><b>When it saves you</b><span>Puts a <strong>soul ward</strong> on you for 10 minutes: if you die in that time with no totem left, you <strong>keep your items and XP</strong>.</span></div>
+<div class="ab"><b>Looks</b><span>Blue soul flames spiral around you; the totem glows.</span></div>
+<div class="ab"><b>Sounds</b><span>A soul escaping, respawn-anchor charge.</span></div></div></article><article class="card ttc" id="totem-mapmaker_trophy"><img class="ic" src="img/tt_mapmaker_trophy.png" alt="Mapmaker Trophy" width="64" height="64" loading="lazy"><div><h4>Mapmaker Trophy</h4>
+<p class="kind">Tier IV · Evacuation</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Nether Star</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/st_enderite_shard.png" alt="Enderite Shard" width="64" height="64" loading="lazy"><span>Enderite Shard</span></span><span class="plus">+</span><span class="chip">Recovery Compass</span><span class="plus">+</span><span class="chip">Map</span></div>
+<div class="ab"><b>When it saves you</b><span>An escape: after it saves you, you are <strong>taken home</strong> to your bed or respawn point.</span></div>
+<div class="ab"><b>Looks</b><span>Portal swirl where you vanish; a starburst where you arrive.</span></div>
+<div class="ab"><b>Sounds</b><span>Enderman warp, a short portal hum.</span></div></div></article><article class="card ttc" id="totem-romeo_of_undying"><img class="ic" src="img/tt_romeo_of_undying.png" alt="Romeo of Undying" width="64" height="64" loading="lazy"><div><h4>Romeo of Undying</h4>
+<p class="kind">Tier IV · Smite</p>
+<div class="ttcraft"><span class="chip">Totem of Undying</span><span class="plus">+</span><span class="chip">Lightning Rod</span><span class="plus">+</span><span class="tok"><img class="ic" src="img/ed_heart_of_the_end.png" alt="Heart of the End" width="64" height="64" loading="lazy"><span>Heart of the End</span></span><span class="plus">+</span><span class="chip">2 Redstone Blocks</span></div>
+<div class="ab"><b>When it saves you</b><span><strong>Admin smite</strong>: lightning strikes every enemy within 10 blocks for 8 damage. It doesn’t set blocks on fire.</span></div>
+<div class="ab"><b>Looks</b><span>Lightning bolts and red sparks.</span></div>
+<div class="ab"><b>Sounds</b><span>Thunder, then a deep power-down hum.</span></div><p class="ttcr">Romeo from Minecraft: Story Mode, Telltale Games and Mojang</p></div></article></div></div>
+ <div class="band">
+  <h3>Credits</h3>
+  <p>All totem models and textures are by <b>Barely Default</b> (Mickey Joe). Some totems show characters and things that belong to their owners: BMO, Jake and Lemongrab from Adventure Time (Pendleton Ward, Cartoon Network); Hatsune Miku (Crypton Future Media); Kasane Teto (TWINDRILL) and Pearto, a fan-made pear version of Teto; Spamton from Deltarune (Toby Fox); UNO (Mattel); the 1-Up Mushroom (Nintendo); the Dead Ringer from Team Fortress 2 (Valve); the LEGO brick (The LEGO Group); Minecoins, jeb_, Dinnerbone and the 05-17 birthday (Mojang); Trolls (Thomas Dam, DreamWorks); Romeo from Minecraft: Story Mode (Telltale Games and Mojang); the Special Flag from Rally-X (Bandai Namco).</p>
+ </div>
+</section>
+<div class="pager band"><a class="pgprev" href="gilded.html"><span>Previous</span>Gilded</a><a class="pgnext" href="glazed.html"><span>Next</span>Glazed</a></div>
+<footer class="band"><p>Item and armor textures adapted from <b>Barely Default</b> by Mickey Joe, including every Bastion Armory piece and every custom totem. Some materials are vanilla textures recoloured to match.</p><p>Sculk and Gilded gear models and textures from <b>GearPlus</b> (Sculk and Gilded Netherite modules) (<a href="https://modrinth.com/datapack/gp-sculk" target="_blank" rel="noopener">Modrinth</a>), licensed <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank" rel="noopener">CC BY-NC-ND 4.0</a>.</p><p>Deep Dark blocks, items, creatures and their art from <b>Deeper and Darker</b> by Kyanite Mods (<a href="https://modrinth.com/mod/deeperdarker" target="_blank" rel="noopener">Modrinth</a>), licensed <a href="https://www.gnu.org/licenses/gpl-3.0.html" target="_blank" rel="noopener">GPL-3.0</a>.</p><p><b>Stellarity</b> (mechanics, textures, models and sounds) is by <b>kohara</b> (<a href="https://modrinth.com/datapack/stellarity" target="_blank" rel="noopener">Modrinth</a>); ServerGear runs it without its world generation (see the Stellarity section for every change).</p><p><b>Legendary Creatures</b> and <b>Legendary Additions</b> are by <b>Sfiomn</b> and <b>Krampus</b> of <b>Legendary Workshop</b>, <b>Legendary Farming</b> is by <b>Krampus</b>, and <b>Legendary Monsters</b> is by <b>Miauczel</b>. All four are All Rights Reserved. The creature, item and block pictures show their work and belong to them. Their files are not in the downloads.</p><p>Aghanim's Shard, Aghanim's Scepter, Aghanim's Blessing and Dagon art is the server's own, a fan tribute to the items of the same name in Dota 2. The Gear Exchange Book art is the server's own too.</p><p>Numbers are the server's current settings and may change.</p></footer>
+
+</body></html>
