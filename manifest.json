@@ -1,5 +1,5 @@
 {
- "version": "447b847a83172586",
+ "version": "1257b47f1ca60821",
  "files": [
   {
    "path": "index.html",
@@ -43,8 +43,8 @@
   },
   {
    "path": "legendary.html",
-   "sha256": "2731bfe2fc425391156adbd84914be30b355cbbd3733a94d49ffb2bff5b66236",
-   "size": 134678
+   "sha256": "3183b1296188b961b9d881650d3e5a9cac88602508913958d572299cb578cc0b",
+   "size": 135696
   },
   {
    "path": "stellarity.html",
@@ -3458,8 +3458,8 @@
   },
   {
    "path": "img/tt_birthday_totem.png",
-   "sha256": "6da4ca44605d5d30c2a73412d2c916cb93f3527567c0b529f320fbe398d7d390",
-   "size": 8238
+   "sha256": "6d452f02c05bcfdf1cb02b2e2d9c75c94a902e7a19f1ff7e6703ae671ef462f1",
+   "size": 3543
   },
   {
    "path": "img/tt_bmo_of_undying.png",
@@ -3488,8 +3488,8 @@
   },
   {
    "path": "img/tt_dinnerbone_totem.png",
-   "sha256": "a70627212c528f0f259b54523bba3675eb851bf1c963fafe9c5adc29e8ee0cb4",
-   "size": 12494
+   "sha256": "1665ecde078bac3f031b7afb66dee42bb55890f4f85729f4058f8d0dae6f07e1",
+   "size": 3463
   },
   {
    "path": "img/tt_doll_of_undying.png",
