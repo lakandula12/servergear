@@ -1,10 +1,10 @@
 {
- "version": "379e18bc5d99e844",
+ "version": "6faea7c319fa7c47",
  "files": [
   {
    "path": "index.html",
-   "sha256": "08c7cde23ad21eecfb0e251055ccb55d4c5d45a137548a9c6eade05b64675421",
-   "size": 708347
+   "sha256": "656ac9b2b1701281f12c5b6b9f65a75c74431beacd5b4ae7d7bec6875e46f802",
+   "size": 712564
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -1545,6 +1545,11 @@
    "path": "img/lg_monsters.png",
    "sha256": "5fd4fcc0648162124dca0725d890e65d8d905861caf86c62921ad42305a98621",
    "size": 170406
+  },
+  {
+   "path": "img/lg_towns.png",
+   "sha256": "3866dd23ef40aad9c46155e832c4e3f9e0ed8bdb5e6515916e56dd229b4be56a",
+   "size": 153364
   },
   {
    "path": "img/rc_aghanim_aghanim_scepter.png",
