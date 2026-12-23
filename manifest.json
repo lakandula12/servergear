@@ -1,80 +1,85 @@
 {
- "version": "a87f6e7795985cd3",
+ "version": "a8e549ed50fcc97c",
  "files": [
   {
    "path": "index.html",
-   "sha256": "d535c2691aded4caeee2e00d470855c6c9c4f27b44da3f4ce56a7376a6f4c92c",
-   "size": 14292
+   "sha256": "479b3a74e26c485b2402cf0ec1d7438859e6ebc86b5db5eafbdf8b4f3d72f523",
+   "size": 14763
   },
   {
    "path": "aghanim.html",
-   "sha256": "67e874d7b4d9515422d5c2574133953fa0aa4125773d72a163028d042b94944f",
-   "size": 19489
+   "sha256": "0788dce9f25ca19cb1a213dee6f6abd7edb650c00399cbc2de71f15bc0e1573d",
+   "size": 19902
   },
   {
    "path": "commands.html",
-   "sha256": "b8dfd2aad9c483c08901e4a0effd951603994daabfad45d2096d62cec9fd5a0c",
-   "size": 53753
+   "sha256": "1d4bd363cccfca452ee931b35f1a223f1b796f04944b337c6a8d39b0e9cd3e0e",
+   "size": 60539
   },
   {
    "path": "deepdark.html",
-   "sha256": "29baf6731ac5425db0482bf5641bc6df94a98c65b95189cceef7631489e94d1c",
-   "size": 97928
+   "sha256": "27711d3bbce6beab5437a873afe1104d81de2673478a22490394458ee419eb2e",
+   "size": 98357
   },
   {
    "path": "delight.html",
-   "sha256": "484c7dd0b3a50ec43dd2993d4efb7a348824c4ed7093ed16c2802f74fbfd9130",
-   "size": 128228
+   "sha256": "a8163327429138614fc8a044d7a5198ec94339dd759ec3727d874380ffd06a81",
+   "size": 128639
   },
   {
    "path": "ender.html",
-   "sha256": "e20aef2f93dd046c8da81a78a7a9ac581198b5af837bb4a677dc35f306cc6e0a",
-   "size": 14855
+   "sha256": "f3d1be2680ade6db286b2b0c0e19ef491c8dbe62acaf68981bcbd0083c123c9d",
+   "size": 15284
   },
   {
    "path": "exchange.html",
-   "sha256": "a1437dc5c994de52250931f70270dd0a2085853a3713b4c1c9dd61ab6b65bea7",
-   "size": 47670
+   "sha256": "6c940d4ef53cc16ed46c309335af07e9ad60b012100baf061619c70176173bc7",
+   "size": 48099
   },
   {
    "path": "gilded.html",
-   "sha256": "8398bc5e8948d76f373841ba5cef15d9d1101ba7ef9e6e5f1528ca4a0f1ae5a4",
-   "size": 49515
+   "sha256": "c3c2ed882c3b14b1d78fd65aad374de257df916fa90ec370db24ecfc774bb430",
+   "size": 49944
   },
   {
    "path": "glazed.html",
-   "sha256": "86a23d041b22aa393c6ec173430d00acadbcaaa0e602c10f3e37a80812ba9e7b",
-   "size": 25055
+   "sha256": "ce56e0bada54bcc390d1675387b8256c2422c4509223bbd4ab7ef466c6f189f8",
+   "size": 25484
   },
   {
    "path": "legendary.html",
-   "sha256": "fab650644b23724c3a6d257a78dd092914876c8bad83d1cafa6646b307bf0aa5",
-   "size": 133377
+   "sha256": "fabf32f0054a62142bf557260516ffc87699592a0451513f8941ff3937ab0a43",
+   "size": 133806
+  },
+  {
+   "path": "relics.html",
+   "sha256": "4928a345a2a23f33c61fc059ea71aca03c4dab47aa6901c98167dbec976ee89b",
+   "size": 48314
   },
   {
    "path": "stellarity.html",
-   "sha256": "bec56aad2f79382ac3a5a4530c7fd72be6b3ba468bd2c8aeb1eecac6391afaa8",
-   "size": 209393
+   "sha256": "fa2a0ee1ef6670b81d65792751ec10d2b0cf1518523ac36a571acfda261fcc3a",
+   "size": 209822
   },
   {
    "path": "tidebound.html",
-   "sha256": "4043d4a6b7325aec7d4a10347fe4dd3fea0499723f646f40f2fcc64f5d2146a6",
-   "size": 24734
+   "sha256": "20443e3295c9517858bc7410fedb84c2185306c0c7389a7a0d217a5ea12c92a0",
+   "size": 25163
   },
   {
    "path": "totems.html",
-   "sha256": "774844d9ef634ff4e3dc05a1582e68097dae0d08c1f6726888a2c46ef2696378",
-   "size": 50877
+   "sha256": "fe24bfaae697f7dc868dc61df800c4982cbf9a509b65c4dfc9b49e00487a1f15",
+   "size": 51306
   },
   {
    "path": "voidshell.html",
-   "sha256": "7bdf76b5519087f3367f26af096c542c0b7c1e282c9e39173ef02337b6287faa",
-   "size": 10675
+   "sha256": "b893101fd18262f467b53109c0d1f882060351ca2c12e54f2dfaada3dfc6a27d",
+   "size": 11104
   },
   {
    "path": "style.css",
-   "sha256": "9a8d94d118a6d925ca5d07a0b8f518cd40d28cbb2606e45f50d59de57147fe11",
-   "size": 95806
+   "sha256": "91115bcb7ae6f6946bfe07239d1782ab810c8e0b39fea9134be355992723c79b",
+   "size": 143656
   },
   {
    "path": "img/ag_aghanim_blessing.png",
