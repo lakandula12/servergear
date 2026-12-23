@@ -113,7 +113,7 @@ nav img{width:24px;height:24px;image-rendering:pixelated}
 .dl .dlbtn{display:inline-block;font:inherit;font-weight:800;padding:8px 16px;border-radius:8px;border:0;background:#cc66ff;color:#14051c;cursor:pointer;margin-top:4px;text-decoration:none}.dl .dlbtn:hover{filter:brightness(1.1)}
 .dl button:disabled{opacity:.5;cursor:default}
 .dl a{color:#9fe9f0;font-size:13px}
-.dlmsg{min-height:1.4em;font-weight:700}
+.dlmsg{min-height:1.4em;font-weight:700}.dl .dlsha{font-size:12px;opacity:.75;word-break:break-all}.dl .dlsha code{font-family:ui-monospace,Consolas,monospace;user-select:all}
 @media(min-width:641px){.sc.wds .hero,.sc.rfs .hero{grid-template-columns:minmax(0,1.4fr) minmax(0,.6fr)}}
 .wds .hero{background:#123a46;color:#e8fbfc}.wds .hero .figs b{color:#29dfeb}
 .rfs{--panel:#1e2630;--acc:#ffb35c;background:#0f1419;color:#eef2f5}.rfs .alt{background:#0a0d11}
