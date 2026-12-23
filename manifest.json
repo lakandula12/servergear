@@ -1,5 +1,5 @@
 {
- "version": "af0ebeebb8a36449",
+ "version": "d583005d09bf046e",
  "files": [
   {
    "path": "index.html",
@@ -13,8 +13,8 @@
   },
   {
    "path": "commands.html",
-   "sha256": "a3f8da1dc13aeee4174784976dd1824a07f59eec97a66fe0caa0d2c7413c577e",
-   "size": 46216
+   "sha256": "0b8f1a5ba372bf30a1ce488e8409d4909925ff8372a8f41d1da9a25580f0d95d",
+   "size": 46247
   },
   {
    "path": "deepdark.html",
@@ -43,8 +43,8 @@
   },
   {
    "path": "legendary.html",
-   "sha256": "cddda6ec353d2ea0b86d2be21862991e918ed53bfbaef3fbd9dd62247f5a562d",
-   "size": 132060
+   "sha256": "f3d881024c7e174535a54f106deaebe96fd9a4f613fb5e0403aa1f0e2d0637d9",
+   "size": 132711
   },
   {
    "path": "stellarity.html",
@@ -1603,8 +1603,8 @@
   },
   {
    "path": "img/lg_items.png",
-   "sha256": "df2a946a8477b4743f39c53430911f1e6539fa32d1d61e1966639c06556df13a",
-   "size": 687634
+   "sha256": "a6e9a960a10f125016a06e06c46d60ed2d8d11319fad64fade18802da8da3d2f",
+   "size": 689763
   },
   {
    "path": "img/lg_lineup.png",
