@@ -1,85 +1,90 @@
 {
- "version": "a8e549ed50fcc97c",
+ "version": "1614de3b996412f4",
  "files": [
   {
    "path": "index.html",
-   "sha256": "479b3a74e26c485b2402cf0ec1d7438859e6ebc86b5db5eafbdf8b4f3d72f523",
-   "size": 14763
+   "sha256": "37b4d2b731db57997fbc3973a7d45de7d2ce9924f6f2286c0f54e26baf3c0657",
+   "size": 15118
   },
   {
    "path": "aghanim.html",
-   "sha256": "0788dce9f25ca19cb1a213dee6f6abd7edb650c00399cbc2de71f15bc0e1573d",
-   "size": 19902
+   "sha256": "0d28e857d152661bf92b51676fca0ed2137acfc95eb5487dda0820a6f6fe8fc1",
+   "size": 20200
   },
   {
    "path": "commands.html",
-   "sha256": "1d4bd363cccfca452ee931b35f1a223f1b796f04944b337c6a8d39b0e9cd3e0e",
-   "size": 60539
+   "sha256": "0946a44c488481573aaebef69a387fb1ebab1d7ae5275efe052aa1ccba435807",
+   "size": 65917
   },
   {
    "path": "deepdark.html",
-   "sha256": "27711d3bbce6beab5437a873afe1104d81de2673478a22490394458ee419eb2e",
-   "size": 98357
+   "sha256": "49fffc2d1f8e302984b5fdc532f270b9a84aa7e2fe2f16d2332c37137530164b",
+   "size": 98655
   },
   {
    "path": "delight.html",
-   "sha256": "a8163327429138614fc8a044d7a5198ec94339dd759ec3727d874380ffd06a81",
-   "size": 128639
+   "sha256": "efbd63bd1ae6f19746b42b32a08c42fc50883364fc5ecdd749e2cdb12ea69a2e",
+   "size": 128966
+  },
+  {
+   "path": "delightplus.html",
+   "sha256": "3357d6908108ae8ff7ba9c33a256330aa52f348b33cb1f8df634bfe852a560e2",
+   "size": 60205
   },
   {
    "path": "ender.html",
-   "sha256": "f3d1be2680ade6db286b2b0c0e19ef491c8dbe62acaf68981bcbd0083c123c9d",
-   "size": 15284
+   "sha256": "7323fd07a41b843afd1213d7c67f004b1733f4b8657a816dca3c1c39d95f56a5",
+   "size": 15582
   },
   {
    "path": "exchange.html",
-   "sha256": "6c940d4ef53cc16ed46c309335af07e9ad60b012100baf061619c70176173bc7",
-   "size": 48099
+   "sha256": "0dc15afeb1aa6a99deaf0c15f537319e70be8d43a64214ffdc15a7036277e9fa",
+   "size": 48397
   },
   {
    "path": "gilded.html",
-   "sha256": "c3c2ed882c3b14b1d78fd65aad374de257df916fa90ec370db24ecfc774bb430",
-   "size": 49944
+   "sha256": "04d36e429b3f24167abae5419d8cea9906f64a1ee91e8253ef74a2300b3c0411",
+   "size": 50242
   },
   {
    "path": "glazed.html",
-   "sha256": "ce56e0bada54bcc390d1675387b8256c2422c4509223bbd4ab7ef466c6f189f8",
-   "size": 25484
+   "sha256": "548953dd4e0b333e59dbd163fef8b0b91bbb4d98c1fa02aec81ffa02e5ac810e",
+   "size": 25782
   },
   {
    "path": "legendary.html",
-   "sha256": "fabf32f0054a62142bf557260516ffc87699592a0451513f8941ff3937ab0a43",
-   "size": 133806
+   "sha256": "38c1f86c556e06ba4fb0f21ac7d4a341d87d73530d8d8440baff394160350cfe",
+   "size": 134104
   },
   {
    "path": "relics.html",
-   "sha256": "4928a345a2a23f33c61fc059ea71aca03c4dab47aa6901c98167dbec976ee89b",
-   "size": 48314
+   "sha256": "74b8762214001a03fb3861fa03b4b8c508a3c6b0f3f0da791cea3e071c1d1d38",
+   "size": 48625
   },
   {
    "path": "stellarity.html",
-   "sha256": "fa2a0ee1ef6670b81d65792751ec10d2b0cf1518523ac36a571acfda261fcc3a",
-   "size": 209822
+   "sha256": "15bdbebc96d7f9a0c56508dcae7817c4ed7fc819b6499f80be7b258eed8df530",
+   "size": 210120
   },
   {
    "path": "tidebound.html",
-   "sha256": "20443e3295c9517858bc7410fedb84c2185306c0c7389a7a0d217a5ea12c92a0",
-   "size": 25163
+   "sha256": "a9450c0c3a6f12f29525f2131a89b84da680cdfa22139d8f06c8a85bd984f1ae",
+   "size": 25461
   },
   {
    "path": "totems.html",
-   "sha256": "fe24bfaae697f7dc868dc61df800c4982cbf9a509b65c4dfc9b49e00487a1f15",
-   "size": 51306
+   "sha256": "b0dba8d237b1916e5f4b9d80782d5b614272e41a037bfdf0982338afd751dac1",
+   "size": 51604
   },
   {
    "path": "voidshell.html",
-   "sha256": "b893101fd18262f467b53109c0d1f882060351ca2c12e54f2dfaada3dfc6a27d",
-   "size": 11104
+   "sha256": "1d5f9882676b06fe73b4e415eb10fd0ac9c771e40c383034ea10f5e2bb78a89d",
+   "size": 11402
   },
   {
    "path": "style.css",
-   "sha256": "91115bcb7ae6f6946bfe07239d1782ab810c8e0b39fea9134be355992723c79b",
-   "size": 143656
+   "sha256": "60276385f682ce844a449161f4577769cff35c68de5c32bde7329d414cd06828",
+   "size": 182740
   },
   {
    "path": "img/ag_aghanim_blessing.png",
