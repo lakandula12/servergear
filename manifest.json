@@ -1,5 +1,5 @@
 {
- "version": "b1bac9727f6c979c",
+ "version": "71f44af21f03059c",
  "files": [
   {
    "path": "index.html",
@@ -43,8 +43,8 @@
   },
   {
    "path": "legendary.html",
-   "sha256": "f3d881024c7e174535a54f106deaebe96fd9a4f613fb5e0403aa1f0e2d0637d9",
-   "size": 132711
+   "sha256": "d975f64013d0d92a0fd3f56f2e923ad902ae4e065b291ca603669992e33f5e22",
+   "size": 132971
   },
   {
    "path": "stellarity.html",
