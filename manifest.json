@@ -1,5 +1,5 @@
 {
- "version": "70dfc53df02f3b4c",
+ "version": "af0ebeebb8a36449",
  "files": [
   {
    "path": "index.html",
@@ -3588,8 +3588,8 @@
   },
   {
    "path": "img/tt_one_up_mushroom.png",
-   "sha256": "f6e199ca2d7858314aedefe6d8683b8c103e47d7658c07cf39cf2bd107f38fd6",
-   "size": 18506
+   "sha256": "d3283f7eb1c82553d8f12b1a62e3f39cb2818e45cb1dfdd18b695cd82888c164",
+   "size": 2397
   },
   {
    "path": "img/tt_pear_of_undying.png",
@@ -3633,13 +3633,13 @@
   },
   {
    "path": "img/tt_statue_of_undying.png",
-   "sha256": "90e13e6b8ebfa266e00621a70735981e3a309bdc92007510f245838c2f284994",
-   "size": 27998
+   "sha256": "ae3498f83ba68ba67a956d00af4be2fd0533638c7cbfb4af02f5c10b4cda7afa",
+   "size": 5908
   },
   {
    "path": "img/tt_stud_of_undying.png",
-   "sha256": "a70725f46739f98b98d62a44e37f646affd7fe5d214c98f89f4d77985b23e20e",
-   "size": 743
+   "sha256": "7a9f1ff29fc774529c573da97004afbdc43f7d3ab8120b9df10cbb42f4903889",
+   "size": 1278
   },
   {
    "path": "img/tt_teto_of_undying.png",
