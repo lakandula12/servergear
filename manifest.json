@@ -1,9 +1,9 @@
 {
- "version": "2e930c626f649442",
+ "version": "f2e4df65c10980f0",
  "files": [
   {
    "path": "index.html",
-   "sha256": "ab32ff32eff518da8b0006e883375501afd4fff973ece733d2aa5c68ad2f3734",
+   "sha256": "f3a4b8f3500b829c2766703e44fa1d4b8230c4afc3d1dc3563021ffeec004388",
    "size": 15238
   },
   {
@@ -13,8 +13,8 @@
   },
   {
    "path": "commands.html",
-   "sha256": "e65e2d7b2dc07f5acf3ff508566f4abbc567bbc7fbfb0b51a161705b8fda8e17",
-   "size": 71035
+   "sha256": "33a4044b03ca828feb3a4c60b5377b5b08952e73c3efd774d73ee67779e43241",
+   "size": 71123
   },
   {
    "path": "deepdark.html",
@@ -58,8 +58,8 @@
   },
   {
    "path": "souls.html",
-   "sha256": "c0fd28a043277c4e51c6bd62fff7157a8927ba1e08899839d5f55a552dfe1827",
-   "size": 133395
+   "sha256": "525fa80c0819c959cea5c59a94f184510ecf241115897027a415c114c295ac34",
+   "size": 148996
   },
   {
    "path": "stellarity.html",
@@ -83,8 +83,8 @@
   },
   {
    "path": "style.css",
-   "sha256": "1fea2c45b3c1ef709dcbb6a673026f9fc6c22ecccf9f2a2fbcc045b05b7c1160",
-   "size": 223660
+   "sha256": "394752eed6ced9695475e0f11a6c08452e3686312b9834ae5ba8f8d001caf36c",
+   "size": 333252
   },
   {
    "path": "img/ag_aghanim_blessing.png",
