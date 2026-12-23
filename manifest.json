@@ -1,5 +1,5 @@
 {
- "version": "cbdd82e1ce8e2782",
+ "version": "c2d728340991144f",
  "files": [
   {
    "path": "index.html",
@@ -23,8 +23,8 @@
   },
   {
    "path": "delight.html",
-   "sha256": "5ccb26eb6b32a098117dc1a8401dc5b9109e45ed897bc72f7a9d382f4c8fd8c7",
-   "size": 127785
+   "sha256": "484c7dd0b3a50ec43dd2993d4efb7a348824c4ed7093ed16c2802f74fbfd9130",
+   "size": 128228
   },
   {
    "path": "ender.html",
