@@ -1,5 +1,5 @@
 {
- "version": "0e0a74e9f499ce4f",
+ "version": "264dde3889b5e817",
  "files": [
   {
    "path": "index.html",
@@ -1408,8 +1408,8 @@
   },
   {
    "path": "img/extra_sheet.png",
-   "sha256": "880f943ce1504a2f6953cdff8a67b4672f0efe9e6280d6a66141960bfebef6d8",
-   "size": 217107
+   "sha256": "1f51cd136d6e362274599fe6dc2226980f90dd010fb06a65dafbc78642e88362",
+   "size": 546748
   },
   {
    "path": "img/gd_brute_crest.png",
