@@ -1,5 +1,5 @@
 {
- "version": "c0f785f431714a71",
+ "version": "bc6533b0d7ca7de0",
  "files": [
   {
    "path": "index.html",
@@ -323,13 +323,13 @@
   },
   {
    "path": "img/ba_piglin_look_gold.png",
-   "sha256": "b529ab5c9321ca1beaed510b0eee03ca01609fddce5a8fd587cb16041180452f",
-   "size": 4581
+   "sha256": "73328cbc7365a30b551be1fb0d07ae434e6a3dd7c1f1b86b256357304f9f589d",
+   "size": 4586
   },
   {
    "path": "img/ba_piglin_look_netherite.png",
-   "sha256": "a331b761c3c0424db7a0e6c0878f54887a096824d93b209a7b52d69aa637dbae",
-   "size": 4590
+   "sha256": "75bcacae14ce116ba652e2a343c2ebeb905d76b1e48e0bdf80f211e19b2790c3",
+   "size": 4594
   },
   {
    "path": "img/ba_piglin_shield_copper.png",
@@ -1403,13 +1403,13 @@
   },
   {
    "path": "img/ed_worn.png",
-   "sha256": "0665052b9e6c60b34e5646761d43a7d0542cbb4cc0cc3acda49bf4503dd16746",
-   "size": 6586
+   "sha256": "8ac7df3c9f2e52520bb7360d29c08331613b939cd807e0849cca2a40a65e1e04",
+   "size": 6618
   },
   {
    "path": "img/extra_sheet.png",
-   "sha256": "ad93b55cb793178f9544d8ec6f64e8cd6d6c7d0408df3c16eae556c2b82ebe79",
-   "size": 214238
+   "sha256": "880f943ce1504a2f6953cdff8a67b4672f0efe9e6280d6a66141960bfebef6d8",
+   "size": 217107
   },
   {
    "path": "img/gd_brute_crest.png",
@@ -1473,8 +1473,8 @@
   },
   {
    "path": "img/gn_worn.png",
-   "sha256": "0f6dc9672383cfa2b41130796bb0d6ed0c7a4e5599d19c75f4df0c773734d193",
-   "size": 7775
+   "sha256": "ab64b52dc0e6eb998e8753a040666b46dc77838d7a2d4a0fe5c1b8320086a469",
+   "size": 7804
   },
   {
    "path": "img/gp_sculk_arm.png",
@@ -2388,8 +2388,8 @@
   },
   {
    "path": "img/sg_reinforced_worn.png",
-   "sha256": "327eec7f92ab0fb19009357e87ba70e525cf354e5c87cbd34153bae2d7e0da93",
-   "size": 47369
+   "sha256": "f71dcf51ece62c2d35d48c6e851df442ccc922202270230e325c78ee07398107",
+   "size": 44464
   },
   {
    "path": "img/sg_sculk_bone.png",
@@ -2523,8 +2523,8 @@
   },
   {
    "path": "img/sg_warden_worn.png",
-   "sha256": "b4358cb71b61d44455d45609633643941cc74204787c196b7a1b32322a554f21",
-   "size": 7782
+   "sha256": "0225963c56602f7f6f55c5bd8803e2dee1a92d68ec70f7e03473274d868e73cd",
+   "size": 7802
   },
   {
    "path": "img/st_altar_of_the_accursed.png",
@@ -2628,23 +2628,23 @@
   },
   {
    "path": "img/stg_armor_champion.png",
-   "sha256": "1c5cb6c9bd11837fad5afabafd747a9a01c07068801cd4fde4caf2b02c62b98b",
-   "size": 40367
+   "sha256": "77ba8f14b4d5683557f3a3744f1b7e7bbff401fab2031a45027e8596f8baee03",
+   "size": 47082
   },
   {
    "path": "img/stg_armor_floral.png",
-   "sha256": "842dc08953badeca0a575d4f9017ddf09cba68c0ae3a4db0ca45aae490e5743a",
-   "size": 45777
+   "sha256": "2076ec6f5b7cfd66bd5a013fcbad72f7de7040d732a27380b97ef57ffab18377",
+   "size": 53824
   },
   {
    "path": "img/stg_armor_hallowed.png",
-   "sha256": "4920815e7820ab82066a8298cc3942eff035c688397a52d143177748d4fbdfe1",
-   "size": 10967
+   "sha256": "518a0acaf3eec15f3695bd9cded17e6b02e7c37dcae6e84488321cbc360dd9db",
+   "size": 11484
   },
   {
    "path": "img/stg_armor_shulker.png",
-   "sha256": "9cdd78e55670d01f94785265cadafb31efc5ad22466ab5bc077e808387984be6",
-   "size": 40528
+   "sha256": "09b9e71d196ccf9bd6f78d0c53cc77311d436a4e6409748231021333c44dc516",
+   "size": 48213
   },
   {
    "path": "img/stg_empress.png",
@@ -3478,8 +3478,8 @@
   },
   {
    "path": "img/tb_worn.png",
-   "sha256": "905e79694863893ec37d9b9e02271db3077b26c9ef7c05c4562035671b0995f5",
-   "size": 6560
+   "sha256": "dc4b9d3628e70077b297d8f69672f175482c9f032c1b7d1ef8d731427d3f02d8",
+   "size": 6594
   },
   {
    "path": "img/tt_ankh.png",
@@ -3738,8 +3738,8 @@
   },
   {
    "path": "img/vs_worn.png",
-   "sha256": "699215a137c1b9a31e2b99a7a5e5a16d056e45424802500d95459d7f88f747b2",
-   "size": 5558
+   "sha256": "070bc0905125819a811b4d0544c5e8d34df57bd0c498cea99db96abfc210700f",
+   "size": 5584
   }
  ],
  "app": {
