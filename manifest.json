@@ -1,5 +1,5 @@
 {
- "version": "05a339dd90eb61a3",
+ "version": "dc4b0253c53bb16e",
  "files": [
   {
    "path": "index.html",
@@ -58,8 +58,8 @@
   },
   {
    "path": "mythos.html",
-   "sha256": "ba13f9adc33c1c9af26070e5c87091a72880b47bfa469a4c5ec568baef5dd0f8",
-   "size": 91938
+   "sha256": "666a11064f919d2c234d3701c38dee3a7ee239b44b1ef9e49385698c80ba01d7",
+   "size": 92582
   },
   {
    "path": "relics.html",
