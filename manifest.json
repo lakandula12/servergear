@@ -1,9 +1,9 @@
 {
- "version": "5ccaa433ce75f881",
+ "version": "763064da97acca72",
  "files": [
   {
    "path": "index.html",
-   "sha256": "55ff6d2b5c336f3bfe4325a3fba5cfd12a94c4122fae8f738513085948071f1b",
+   "sha256": "53a3f9aa5bf0b20c08634e89d2e8874d00fe3af8f468da1c0a7b48f54b47d85b",
    "size": 20929
   },
   {
@@ -1408,8 +1408,8 @@
   },
   {
    "path": "img/extra_sheet.png",
-   "sha256": "9c10d613f9f39afa91ee3086b4456b3644680d2e3ecfddab2dd5b68d44f905dc",
-   "size": 212418
+   "sha256": "a0325b88ada5dfe55d9b3cd4a0269d3bcc015b286e968f8ff2d299e4d2956655",
+   "size": 213792
   },
   {
    "path": "img/gd_brute_crest.png",
