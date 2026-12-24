@@ -1,10 +1,10 @@
 {
- "version": "61c53a83d680f77c",
+ "version": "4905a30728243b75",
  "files": [
   {
    "path": "index.html",
-   "sha256": "481e238c5cbfbeeabc3285d8cd3e0b3abf7f25e998f2bab5129273e6dadac3e7",
-   "size": 17935
+   "sha256": "525ddf334e0fe8590210d340f8234a19a9f56184bd2ee0739e9beade7acaa388",
+   "size": 20929
   },
   {
    "path": "aghanim.html",
@@ -98,8 +98,8 @@
   },
   {
    "path": "style.css",
-   "sha256": "859778476d6bc67491fe1afad36340964224f21614416c3b3e34faf6582ba403",
-   "size": 515516
+   "sha256": "e8a105d5895fff69b5d45690bf86e43e4da7761bd4b59f12dbb354618f038b2d",
+   "size": 516008
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -1408,8 +1408,8 @@
   },
   {
    "path": "img/extra_sheet.png",
-   "sha256": "2d1b7572ca46b87d7cbfc3b2a5c6f8e539248331199e77e9512709b7af20b1e9",
-   "size": 178843
+   "sha256": "4cc3a586251edb1c7fce0ab0a73140e0e3a6eb0ad1cb7c1820860249d18ee11c",
+   "size": 213857
   },
   {
    "path": "img/gd_brute_crest.png",
