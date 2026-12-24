@@ -1,5 +1,5 @@
 {
- "version": "4fdb225002c8c42f",
+ "version": "24101bb7eb87e45a",
  "files": [
   {
    "path": "index.html",
@@ -58,8 +58,8 @@
   },
   {
    "path": "mythos.html",
-   "sha256": "91f13f376184c0ec14c86c867c56f5a2c39c5f53678219f3f5ad5012c507684f",
-   "size": 182754
+   "sha256": "75ccc2c5a5f0579ec6852513f5a7b25c21d1c16f408e4a3bcc9b980d6f4b2a7b",
+   "size": 183831
   },
   {
    "path": "progression.html",
@@ -103,8 +103,8 @@
   },
   {
    "path": "style.css",
-   "sha256": "68762092e2320dbb766b95f6b524e58033087fd489c41bfe492aeea7f326e0c9",
-   "size": 931377
+   "sha256": "8f527d2015903b3267f03891d0b24dff7433ac4f908eece41668d76068212e6a",
+   "size": 931485
   },
   {
    "path": "img/ag_aghanim_blessing.png",
