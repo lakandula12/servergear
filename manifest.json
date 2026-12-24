@@ -1,9 +1,9 @@
 {
- "version": "cad2a7562b4b3644",
+ "version": "9f553e766b984d87",
  "files": [
   {
    "path": "index.html",
-   "sha256": "60cf84b9db0eaab62cd6868771ca90e19983bcb4deacf25b2bf0ba13b1164dc3",
+   "sha256": "82ec8dfca5d8f78e67812e2507e1907b59c90a43b1bfb5c17d9667faabf2b08c",
    "size": 16486
   },
   {
@@ -18,8 +18,8 @@
   },
   {
    "path": "deepdark.html",
-   "sha256": "0338fae672368577d785980fe61bc524b846b75d9cd6130e1ba5e33e45371355",
-   "size": 99888
+   "sha256": "73b0047c6ad6be8e6a526ef89c47db737d36b06b9df51661d602a6f25182d853",
+   "size": 101506
   },
   {
    "path": "delight.html",
