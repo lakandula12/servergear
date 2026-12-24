@@ -1,5 +1,5 @@
 {
- "version": "18d43ac43b9a3204",
+ "version": "81dc7559b92d7902",
  "files": [
   {
    "path": "index.html",
@@ -98,8 +98,8 @@
   },
   {
    "path": "style.css",
-   "sha256": "86170698e4d97ccb7ef2c0d65a1489410e462312fb6530b48de6cae9dde4feb5",
-   "size": 1010046
+   "sha256": "35c364956ce22427bb2b821f862f9786913150d09c7d24628d14ff6a145cba49",
+   "size": 928349
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -1408,8 +1408,8 @@
   },
   {
    "path": "img/extra_sheet.png",
-   "sha256": "cbc7f2c0e5d9484660d2c8f00259687eab035820dd5c74b229ea306b47ef4eec",
-   "size": 769844
+   "sha256": "cb7f94126a0a3cf762df60b0bb8d18cab7cca84fd1beecd595bbca1c609ea047",
+   "size": 760615
   },
   {
    "path": "img/gd_brute_crest.png",
