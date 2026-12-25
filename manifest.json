@@ -1,5 +1,5 @@
 {
- "version": "fece98f7c1a08c1d",
+ "version": "7af1c23b8d9e614d",
  "files": [
   {
    "path": "index.html",
@@ -58,8 +58,8 @@
   },
   {
    "path": "mythos.html",
-   "sha256": "0af9a71b4fdc1189bee75443c49209c7510848f22ca3d48e9d5d435a33c15008",
-   "size": 264261
+   "sha256": "558c6728c443cb464e15efd429004a425b13ab2f2495600a3627a50a5eee5b2c",
+   "size": 265069
   },
   {
    "path": "progression.html",
