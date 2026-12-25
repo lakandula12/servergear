@@ -1,10 +1,10 @@
 {
- "version": "3d1962cf984fa81f",
+ "version": "c79ac3115d459ab9",
  "files": [
   {
    "path": "index.html",
-   "sha256": "7cae9e9d48b417da24a50ed6b703a2801df99a86d61b014a855184c847e51e0c",
-   "size": 22047
+   "sha256": "2378975066924423f628ef2266ac9e32ffbcf23e300114344097c15133ce8670",
+   "size": 22110
   },
   {
    "path": "aghanim.html",
@@ -13,8 +13,8 @@
   },
   {
    "path": "commands.html",
-   "sha256": "ed1f7fc39f58be2a17a6ed65619c9c438bda8141c875e498b0cb90a1f12ba96c",
-   "size": 84427
+   "sha256": "60fdd4c3132cb8acb874d010914a0963c192231d5f0fbeab9e4fa9aa9723e394",
+   "size": 84589
   },
   {
    "path": "deepdark.html",
@@ -48,8 +48,8 @@
   },
   {
    "path": "legendary.html",
-   "sha256": "ef561c959bc6bdc76803ab27b4dc85a0459846115fd8b540b9fcd7c9b162ed3e",
-   "size": 138038
+   "sha256": "64d8a57ac0cc6283424056b4793c3013942ac2a2c555cb3819889effb8930acd",
+   "size": 198122
   },
   {
    "path": "mutants.html",
@@ -58,13 +58,13 @@
   },
   {
    "path": "mythos.html",
-   "sha256": "53efe5bcd715711389a1ad69743b0c960f6e4a94325f3eb14549a89a65a0ca9c",
-   "size": 180274
+   "sha256": "b124a6c5a920b0fdd1037e025bf57c9a99da55456a00598f330be0ff470a5132",
+   "size": 236447
   },
   {
    "path": "progression.html",
-   "sha256": "f4ee6cc9fdc04e4ea8d045e5653b43c85f5243c41c9b1bbffe360d38931b1f18",
-   "size": 20885
+   "sha256": "25293e6b4032abd8fa5236c32a30ad6cd1211b7bcf3c15fb087c557abf9131de",
+   "size": 20988
   },
   {
    "path": "relics.html",
@@ -103,7 +103,7 @@
   },
   {
    "path": "style.css",
-   "sha256": "23035d60e2d5a8bf80c45cfe931420a4b813697f41b1673d33460d922fecf0f3",
+   "sha256": "a84d7c5910e1a869f3fc95f00cc9cd9cc7a56616c556f8137f535dba49278af1",
    "size": 1126707
   },
   {
