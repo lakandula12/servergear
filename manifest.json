@@ -1,5 +1,5 @@
 {
- "version": "b5fdf2a6a4acc5b3",
+ "version": "122455c1b5d22355",
  "files": [
   {
    "path": "index.html",
@@ -48,8 +48,8 @@
   },
   {
    "path": "legendary.html",
-   "sha256": "cdb557b4c31536417f132db7dc36cbae1ce2a7994651b7337261e8b075163912",
-   "size": 199118
+   "sha256": "6b85eeefdd36cb6825f3d6e03d86a1315a204abe4aa58c096552b19d952541cd",
+   "size": 199336
   },
   {
    "path": "mutants.html",
