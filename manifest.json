@@ -1,10 +1,10 @@
 {
- "version": "94de076acbdbe206",
+ "version": "b5fdf2a6a4acc5b3",
  "files": [
   {
    "path": "index.html",
-   "sha256": "ccf56ff9887c09e771961a7fb30f2096f62a8ecafd6cd17ecbeeec5310523c72",
-   "size": 22881
+   "sha256": "ee5997460c2854c3861b844f27d6bf29cdc03a227d75a524223f9e7940b09cf8",
+   "size": 23147
   },
   {
    "path": "aghanim.html",
@@ -33,8 +33,8 @@
   },
   {
    "path": "exchange.html",
-   "sha256": "2a720676ac24cfa00f8b8b56623cf6cc75cac749cc3b292937b9a3a1949707ed",
-   "size": 53253
+   "sha256": "0fdfd10377c30e1d4e0bd1bd9f5699c0d52e9843efed389e6bfbae665bb28e48",
+   "size": 53314
   },
   {
    "path": "gilded.html",
@@ -48,8 +48,8 @@
   },
   {
    "path": "legendary.html",
-   "sha256": "1fc4ec1409f34ab84b98d8c114cd9144481bb847a00e3d8b28a6188db6a16823",
-   "size": 197461
+   "sha256": "cdb557b4c31536417f132db7dc36cbae1ce2a7994651b7337261e8b075163912",
+   "size": 199118
   },
   {
    "path": "mutants.html",
@@ -63,8 +63,8 @@
   },
   {
    "path": "progression.html",
-   "sha256": "020b164fd0f5cc95b56df37f8ea7f2bfeca8639779930f44c83aeb1562b4538a",
-   "size": 21990
+   "sha256": "9ba57b7d28cb4dc80f73ae3962fae200ed74f2ab7fa427ca89c4160c8ee89e25",
+   "size": 22027
   },
   {
    "path": "relics.html",
