@@ -1,10 +1,10 @@
 {
- "version": "7af1c23b8d9e614d",
+ "version": "94de076acbdbe206",
  "files": [
   {
    "path": "index.html",
-   "sha256": "02e7c44b37be5db965994a5a040f319683183429ca1995e1c1a3a8c5b2a9095b",
-   "size": 23147
+   "sha256": "ccf56ff9887c09e771961a7fb30f2096f62a8ecafd6cd17ecbeeec5310523c72",
+   "size": 22881
   },
   {
    "path": "aghanim.html",
@@ -13,8 +13,8 @@
   },
   {
    "path": "commands.html",
-   "sha256": "a952745b300c3c135c8d336772d008fb7746ad6828cbef33806f64d925dbd802",
-   "size": 86992
+   "sha256": "ad6af105e595b5b834201fdfbaf4a9e9bc7794b07eb06d956ab54d5b9c411d5b",
+   "size": 87190
   },
   {
    "path": "deepdark.html",
@@ -33,8 +33,8 @@
   },
   {
    "path": "exchange.html",
-   "sha256": "0fdfd10377c30e1d4e0bd1bd9f5699c0d52e9843efed389e6bfbae665bb28e48",
-   "size": 53314
+   "sha256": "2a720676ac24cfa00f8b8b56623cf6cc75cac749cc3b292937b9a3a1949707ed",
+   "size": 53253
   },
   {
    "path": "gilded.html",
@@ -48,8 +48,8 @@
   },
   {
    "path": "legendary.html",
-   "sha256": "cdb557b4c31536417f132db7dc36cbae1ce2a7994651b7337261e8b075163912",
-   "size": 199118
+   "sha256": "1fc4ec1409f34ab84b98d8c114cd9144481bb847a00e3d8b28a6188db6a16823",
+   "size": 197461
   },
   {
    "path": "mutants.html",
@@ -58,13 +58,13 @@
   },
   {
    "path": "mythos.html",
-   "sha256": "558c6728c443cb464e15efd429004a425b13ab2f2495600a3627a50a5eee5b2c",
-   "size": 265069
+   "sha256": "5fa1b798e162fc94f4af872701a514c120acec5df323abe7e462392abf9d53e7",
+   "size": 267475
   },
   {
    "path": "progression.html",
-   "sha256": "9abe2fb1b866bf6fd5073089a51045c85a64c8c2b8b62d289fb243fad6edb217",
-   "size": 21950
+   "sha256": "020b164fd0f5cc95b56df37f8ea7f2bfeca8639779930f44c83aeb1562b4538a",
+   "size": 21990
   },
   {
    "path": "relics.html",
@@ -73,8 +73,8 @@
   },
   {
    "path": "souls.html",
-   "sha256": "eecc9e06f3f9cb832925a01751048a6b35f3eac0ed722d006403e5cf31ce9593",
-   "size": 153631
+   "sha256": "2bda2b31505fb141dd9bc037c0500c1b54927d773d044c792fe083bd5051bf42",
+   "size": 143392
   },
   {
    "path": "stellarity.html",
@@ -103,7 +103,7 @@
   },
   {
    "path": "style.css",
-   "sha256": "3f6fb9a0268880126923fde5a73c1ecd757b6bf8be5bcb6768042802c7191a92",
+   "sha256": "0982bb83d41d5f84a4e235f8aa7eb27a25c4ced127718c08bdf4a1367cb16d93",
    "size": 1198751
   },
   {
