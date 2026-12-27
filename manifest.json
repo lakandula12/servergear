@@ -1,10 +1,10 @@
 {
- "version": "50038891585192b3",
+ "version": "c793f3106469b5f2",
  "files": [
   {
    "path": "index.html",
-   "sha256": "738826a8bea247a5a65879e547c714848c4d736a88cc8e50dd9017fb07180dbf",
-   "size": 23213
+   "sha256": "12d739a11a6f5cbadbeedc448a402a13f36ef805780ce85088b836b6985df16b",
+   "size": 23237
   },
   {
    "path": "aghanim.html",
@@ -68,8 +68,8 @@
   },
   {
    "path": "relics.html",
-   "sha256": "b0883d81aa41f3860824bfc9a75ff5a114a923679cd62bb7c4d7811605c6e984",
-   "size": 57919
+   "sha256": "7c4dd11d6b53bf0141163de817f4557f6a8e1b66d3fe3e646fe5397e357a5910",
+   "size": 71526
   },
   {
    "path": "souls.html",
@@ -103,8 +103,8 @@
   },
   {
    "path": "style.css",
-   "sha256": "d35c50232ee5f5d9d064ac770652bd585ee2051949bb090e1d0939a9502c460f",
-   "size": 1228067
+   "sha256": "611df34cd1020a63d27bd6243abe40d172b578ab005a17b87849ebaeed41bd47",
+   "size": 1243109
   },
   {
    "path": "img/ag_aghanim_blessing.png",
