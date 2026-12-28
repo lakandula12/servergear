@@ -1,5 +1,5 @@
 {
- "version": "c26726391f0303f1",
+ "version": "cdccc249494b09ec",
  "files": [
   {
    "path": "index.html",
@@ -13,8 +13,8 @@
   },
   {
    "path": "commands.html",
-   "sha256": "19ce4f1b1c04f7e91a72ce8ca92d4ddd5ce6415cdfa09b919146373379b07917",
-   "size": 93404
+   "sha256": "7b9c6256c353f84562ea40924696dd9aedad00c1ea15726ec4cde93054fda118",
+   "size": 93568
   },
   {
    "path": "deepdark.html",
@@ -33,8 +33,8 @@
   },
   {
    "path": "enderscape.html",
-   "sha256": "223ec6565bfaddc23da5a8e26359efeaf1f2323a3d91868852dbc50a07ae4bc8",
-   "size": 83750
+   "sha256": "94d7a40108914b72fbfd34bde7dcf4d715a4057c3b74975decb09bed785f66d5",
+   "size": 84358
   },
   {
    "path": "exchange.html",
