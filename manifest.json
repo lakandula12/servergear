@@ -1,5 +1,5 @@
 {
- "version": "e12b38dee487d940",
+ "version": "e9ae0a2b810f947b",
  "files": [
   {
    "path": "index.html",
@@ -13,8 +13,8 @@
   },
   {
    "path": "commands.html",
-   "sha256": "e93643f7f6463793bc8f09a3c644cf4d1dd62ed487b8db174ac23251cfe154ae",
-   "size": 88333
+   "sha256": "ea0d3ed48faedcacb2ffc6df1cfffbc561b7f0ff484175041977178b7f81cc69",
+   "size": 89993
   },
   {
    "path": "deepdark.html",
