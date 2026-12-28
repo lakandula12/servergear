@@ -1,5 +1,5 @@
 {
- "version": "30b82da43a3a5f9c",
+ "version": "2a54941111f2e299",
  "files": [
   {
    "path": "index.html",
@@ -38,8 +38,8 @@
   },
   {
    "path": "exchange.html",
-   "sha256": "3898d268d99164947800087c5078d4306819146251bec5945e86405be3c8dddc",
-   "size": 119413
+   "sha256": "b8e29dfe47f56fc7cd79f71e1695dc475ae3af1c3f87e4542bdce7aa50e67134",
+   "size": 122362
   },
   {
    "path": "gilded.html",
@@ -63,8 +63,8 @@
   },
   {
    "path": "mythos.html",
-   "sha256": "fee0947d964814a00dcf0def75a13d0493750aa7749a36ce7aa49c63c36d0ab3",
-   "size": 303344
+   "sha256": "deafec0ce70a5e6d1aef92a61fa199bb6f303c23b91a324fa2047cceba5d3207",
+   "size": 303919
   },
   {
    "path": "progression.html",
@@ -108,8 +108,8 @@
   },
   {
    "path": "style.css",
-   "sha256": "bd30a8e7451e9e714cf9ea6dad4663300f3dfb3b70a5b748194f3a790aeaead6",
-   "size": 1330533
+   "sha256": "c36905b6425f3cbdbf7b6064f6cf74332f5579b982b822bf4d9cf02f22e822b5",
+   "size": 1331621
   },
   {
    "path": "img/ag_aghanim_blessing.png",
