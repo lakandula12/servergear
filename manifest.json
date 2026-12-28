@@ -1,10 +1,10 @@
 {
- "version": "41ccc9b6ab126eae",
+ "version": "1d5e12f66377f045",
  "files": [
   {
    "path": "index.html",
-   "sha256": "6d82106b94579af1f6b0c0844686e1e6d797d5eee443cfe88b54f171c6443a3b",
-   "size": 27975
+   "sha256": "ef9e0ba0b66b120a801839f45d9c0660596191171c5ce8bdf31c87a2bbe0950f",
+   "size": 27973
   },
   {
    "path": "aghanim.html",
@@ -13,8 +13,8 @@
   },
   {
    "path": "commands.html",
-   "sha256": "93ad61f23cb5adc4f1683b739759ae50930c50f2aa426022ac18cb060add4a5a",
-   "size": 91974
+   "sha256": "5bc4cfa9cf58d53a4cdc8ed0e7d7be2ae6b74c28052d559751ad250dae6c3c67",
+   "size": 91705
   },
   {
    "path": "deepdark.html",
@@ -38,8 +38,8 @@
   },
   {
    "path": "gilded.html",
-   "sha256": "8f4e7542c9a042e0df4de0359ed60c4978cbad960e257cfb0bdd54bb47c76ebf",
-   "size": 127249
+   "sha256": "4597d22cabdaa504febbd7a84ed2540e2c6c762f0fcbff946b22a283f9333074",
+   "size": 124271
   },
   {
    "path": "glazed.html",
@@ -400,11 +400,6 @@
    "path": "img/ba_royal_trim.png",
    "sha256": "bccb7a62076ac22a7a6ba612232bb4730abb07316a75f17978da309f19d1896e",
    "size": 759
-  },
-  {
-   "path": "img/ba_warlord.png",
-   "sha256": "7767d9da37e1216edb12d4c62af5c6f395929f7803001f37da0683ead40b01bc",
-   "size": 33846
   },
   {
    "path": "img/dd_ancient_compass.png",
