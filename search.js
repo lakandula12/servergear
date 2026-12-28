@@ -123,6 +123,7 @@
     var el = document.querySelectorAll(SEL)[+m[1]];
     if (!el) return;
     var card = el.closest('article, .card, li, tr') || el;
+    if (window.wikiRevealPart) window.wikiRevealPart(card);   // a section split into tabs: open the right tab
     if (window.wikiReveal) window.wikiReveal(card);   // the one-page wiki: show the page it is on first
     var details = card.closest('details');
     if (details) details.open = true;
