@@ -1,7 +1,8 @@
 /* Wiki search, for GitHub Pages and the Android app (which reads the pages from files, so no fetch: the index is a
    script, search-index.js, loaded the first time the search opens). split_pages.py writes the index: one entry per
    heading (h1-h4) and table row, [page, n, title, place, text], n counting those elements in page order, so a result
-   opens page.html#s=n and this script scrolls to that element and lights it up. Typing "/" opens it; Esc closes it. */
+   opens page.html#s=n and this script scrolls to that element and lights it up. Typing "/" opens it; Esc closes it.
+   In the one-page artifact (art_pages.py) the index comes inline, WIKI_ONEPAGE is set and results stay on the page. */
 (function () {
   var IDX = null, box, input, list, status, opened = false, timer = 0;
   var SEL = 'h1,h2,h3,h4,tr';
@@ -69,7 +70,7 @@
     var html = '';
     hits.slice(0, 60).forEach(function (h) {
       var e = IDX[h[1]];
-      html += '<li><a href="' + e.page + '.html#s=' + e.n + '"><b>' + mark(e.title, words) + '</b>'
+      html += '<li><a href="' + (window.WIKI_ONEPAGE ? '' : e.page + '.html') + '#s=' + e.n + '"><b>' + mark(e.title, words) + '</b>'
             + '<span class="srwhere">' + esc(IDX.pages[e.page] || e.page) + (e.place && e.place !== e.title ? ' · ' + esc(e.place) : '') + '</span>'
             + (e.text ? '<span class="srtext">' + mark(snippet(e.text, words), words) + '</span>' : '') + '</a></li>';
     });
@@ -94,7 +95,7 @@
       var a = ev.target.closest('a'); if (!a) return;
       var here = location.pathname.split('/').pop() || 'index.html', to = a.getAttribute('href').split('#');
       close();
-      if (to[0] === here) { ev.preventDefault(); history.replaceState(null, '', '#' + to[1]); jump(); }
+      if (to[0] === here || to[0] === '') { ev.preventDefault(); history.replaceState(null, '', '#' + to[1]); jump(); }
     });
   }
 
@@ -122,6 +123,7 @@
     var el = document.querySelectorAll(SEL)[+m[1]];
     if (!el) return;
     var card = el.closest('article, .card, li, tr') || el;
+    if (window.wikiReveal) window.wikiReveal(card);   // the one-page wiki: show the page it is on first
     var details = card.closest('details');
     if (details) details.open = true;
     // instant: the page scrolls smoothly, which would crawl across a long page; again once pictures above it have loaded

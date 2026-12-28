@@ -1,5 +1,5 @@
 {
- "version": "5d0bb492627ed094",
+ "version": "243317541b6af3b2",
  "files": [
   {
    "path": "index.html",
@@ -118,8 +118,8 @@
   },
   {
    "path": "search.js",
-   "sha256": "27f1bed43a2a532eae9a78aaf1983b0a0bcbe29e56692c2ec6e83d6a7887c51d",
-   "size": 7530
+   "sha256": "db42a52d1cd099c8033319bd6d3f03da90ae406e1e96f691410cd8f7818ba58e",
+   "size": 7802
   },
   {
    "path": "img/ag_aghanim_blessing.png",
@@ -6398,7 +6398,7 @@
   }
  ],
  "app": {
-  "versionCode": 37,
+  "versionCode": 38,
   "url": "https://github.com/lakandula12/servergear/releases/latest"
  }
 }
