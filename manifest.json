@@ -1,5 +1,5 @@
 {
- "version": "ad5043c9f1821d55",
+ "version": "7d853b6180e69657",
  "files": [
   {
    "path": "index.html",
@@ -78,8 +78,8 @@
   },
   {
    "path": "stellarity.html",
-   "sha256": "d8a95f4d81d8730727241673d8c511c993925f2d963275603e49205dbac64f9b",
-   "size": 287722
+   "sha256": "f05434a175b866e3210c3ec1d5b33ceb3b8d9c4224282a5f835b24c06a89feff",
+   "size": 287890
   },
   {
    "path": "tidebound.html",
