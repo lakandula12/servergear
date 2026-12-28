@@ -1,5 +1,5 @@
 {
- "version": "60b12a141a03f6f0",
+ "version": "ad5043c9f1821d55",
  "files": [
   {
    "path": "index.html",
@@ -13,8 +13,8 @@
   },
   {
    "path": "commands.html",
-   "sha256": "fa4766020485edb5f474f0d2878867465326e715784cfaf488be2c7e0d70c5fd",
-   "size": 92341
+   "sha256": "e668d105b9912c7b3eb9a7516c36beae18213c6598b236e8030973d712637aff",
+   "size": 93175
   },
   {
    "path": "deepdark.html",
@@ -78,8 +78,8 @@
   },
   {
    "path": "stellarity.html",
-   "sha256": "5c04fc3ed922de8185b671496ec47ff0a04a206dd353bea990bca27865279b8b",
-   "size": 272825
+   "sha256": "d8a95f4d81d8730727241673d8c511c993925f2d963275603e49205dbac64f9b",
+   "size": 287722
   },
   {
    "path": "tidebound.html",
@@ -1497,6 +1497,11 @@
    "size": 494
   },
   {
+   "path": "img/es_celestial_hanging_sign.png",
+   "sha256": "8a87b8a6b558ea11023e9dfababbc5c06a306ccfe19fad511e85ff36c4b6421e",
+   "size": 552
+  },
+  {
    "path": "img/es_celestial_hyphae.png",
    "sha256": "47b7306e1c3b19d844adae0fac5a3f718b9a43589cd8b0031113b07371aff3c0",
    "size": 1776
@@ -1525,6 +1530,11 @@
    "path": "img/es_celestial_shelf.png",
    "sha256": "789ca8a203739f99ea013735d6cf5b365686f071f258c1fab5e88ef0e59fa4aa",
    "size": 1998
+  },
+  {
+   "path": "img/es_celestial_sign.png",
+   "sha256": "e3805ce622044edf5c4284c0b70db20e24378d548f615895426c5a7f8b7493e6",
+   "size": 471
   },
   {
    "path": "img/es_celestial_slab.png",
@@ -1695,6 +1705,11 @@
    "path": "img/es_dusk_purpur_wall.png",
    "sha256": "de4b60bde1bdfc0645bc5b05518e1b7ee44ced1264d6351bea313a090107ce3c",
    "size": 1835
+  },
+  {
+   "path": "img/es_enchanted_book.png",
+   "sha256": "821e2cd85837d9fe0d18eb3ba729c6b8b25c93fd4e8e8434ab98150991f271e6",
+   "size": 640
   },
   {
    "path": "img/es_end_lamp.png",
@@ -1927,6 +1942,11 @@
    "size": 1601
   },
   {
+   "path": "img/es_murublight_hanging_sign.png",
+   "sha256": "05f2699b0306b990e24896f27882f0b54d9835eef390f7ec7c40e7128abfb1b0",
+   "size": 531
+  },
+  {
    "path": "img/es_murublight_hyphae.png",
    "sha256": "7202f4ef86adf47dec54da94a4dfd7991bee8419234db807402e096a778a90e4",
    "size": 2025
@@ -1945,6 +1965,11 @@
    "path": "img/es_murublight_shelf.png",
    "sha256": "83268444264e03b66e1f22ef49522db3eaf82018b2cade47b9ae4da895c7cc73",
    "size": 2065
+  },
+  {
+   "path": "img/es_murublight_sign.png",
+   "sha256": "0700151168fa458a6135280426a511c4c7632dbabb445032e69aed116ed59fa3",
+   "size": 460
   },
   {
    "path": "img/es_murublight_slab.png",
@@ -2167,6 +2192,26 @@
    "size": 1956
   },
   {
+   "path": "img/es_potion_low_gravity.png",
+   "sha256": "00693b85a1ff395fcee6a733495ce01023d2e05b34eb8effae43566143c25677",
+   "size": 503
+  },
+  {
+   "path": "img/es_potion_void_corruption.png",
+   "sha256": "3d193df784402672a40080d16f25f82c5a0f8388d2d9f5273717035ec489ea17",
+   "size": 484
+  },
+  {
+   "path": "img/es_potion_void_purification.png",
+   "sha256": "3babb93955e13571010f33f6f0f448df99c638cc299d6af4619fd439318bd936",
+   "size": 500
+  },
+  {
+   "path": "img/es_potion_void_resistance.png",
+   "sha256": "f60283bb07e0df1854811f7c9c6cdc920b824c00868c71d6a8d2a120e162affc",
+   "size": 504
+  },
+  {
    "path": "img/es_purpur_tile_slab.png",
    "sha256": "81aba7e319d73a0ed5fabd76ce148ba2ae005d91e1cf206830511ffdf9371635",
    "size": 1933
@@ -2322,6 +2367,11 @@
    "size": 2249
   },
   {
+   "path": "img/es_splash_void_purification.png",
+   "sha256": "2abfbf549401ae87cbef6578c154a4bddcbfb4979d369c67f971e37f13f5007b",
+   "size": 507
+  },
+  {
    "path": "img/es_stasis_armor_trim_smithing_template.png",
    "sha256": "029f4dcccac21722ec2ecc14d6b864f038d818513e509c29b07a3097f47e20b2",
    "size": 608
@@ -2387,6 +2437,11 @@
    "size": 1576
   },
   {
+   "path": "img/es_veiled_hanging_sign.png",
+   "sha256": "caefca93fdc65ac8421f0c4c73701aa4b46cf774b9fa26a836897316a6aa2065",
+   "size": 512
+  },
+  {
    "path": "img/es_veiled_leaf_pile.png",
    "sha256": "04026852130ef3bf1f86fa2291491f22d6269f9533023ca9ad4a80a49b62391f",
    "size": 1374
@@ -2420,6 +2475,11 @@
    "path": "img/es_veiled_shelf.png",
    "sha256": "cbf934c9e34e8076c40a4f0b4c3ce1045a3729d6d91370c4094798ac842b4dfb",
    "size": 1972
+  },
+  {
+   "path": "img/es_veiled_sign.png",
+   "sha256": "62a610981f4fb6a5e8458ff06c8288c25ee0d97256cbea58674ca61651b11ac9",
+   "size": 450
   },
   {
    "path": "img/es_veiled_slab.png",
