@@ -17,8 +17,8 @@ import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.FrameLayout;
 import android.widget.LinearLayout;
+import android.widget.ProgressBar;
 import android.widget.TextView;
-import android.widget.Toast;
 
 import java.io.File;
 
@@ -33,6 +33,9 @@ public class MainActivity extends Activity {
     private WebView web;
     private LinearLayout root;
     private View banner;
+    private LinearLayout status;     // the wiki update's progress, across the top while it runs
+    private TextView statusText;
+    private ProgressBar statusBar;
     private WikiUpdater running;
     private long lastCheck;
 
@@ -79,14 +82,28 @@ public class MainActivity extends Activity {
         if ((running != null && running.isAlive()) || now - lastCheck < 120_000) return;
         lastCheck = now;
         running = new WikiUpdater(this, versionCode(), new WikiUpdater.Listener() {
-            @Override public void downloading() {
-                runOnUiThread(() -> { if (!isFinishing()) Toast.makeText(MainActivity.this, "Downloading a wiki update…", Toast.LENGTH_SHORT).show(); });
+            @Override public void downloading(int total) {
+                runOnUiThread(() -> { if (!isFinishing()) showStatus("Updating the wiki…", 0, total, "#2b6f73"); });
+            }
+            @Override public void progress(int done, int total) {
+                runOnUiThread(() -> {
+                    if (isFinishing()) return;
+                    showStatus("Updating the wiki… " + (done * 100 / Math.max(1, total)) + "%  ·  " + done + " of " + total + " files", done, total, "#2b6f73");
+                });
             }
             @Override public void wikiUpdated() {
                 runOnUiThread(() -> {
                     if (isFinishing()) return;
                     web.loadUrl(samePage(web.getUrl()));
-                    Toast.makeText(MainActivity.this, "Wiki updated", Toast.LENGTH_SHORT).show();
+                    showStatus("Wiki updated ✓", 1, 1, "#2f7a45");
+                    hideStatusLater(2500);
+                });
+            }
+            @Override public void failed() {
+                runOnUiThread(() -> {
+                    if (isFinishing()) return;
+                    showStatus("Wiki update paused: no connection. It carries on next time you open the app.", -1, 0, "#7a5a2f");
+                    hideStatusLater(6000);
                 });
             }
             @Override public void newApp(String url) {
@@ -125,6 +142,37 @@ public class MainActivity extends Activity {
             return Build.VERSION.SDK_INT >= 28 ? pi.getLongVersionCode() : pi.versionCode;
         } catch (Exception e) { return Long.MAX_VALUE; }
     }
+
+    /** the update bar: a line of text and a progress bar (done of total; -1 hides the bar) */
+    private void showStatus(String text, int done, int total, String colour) {
+        if (status == null) {
+            status = new LinearLayout(this);
+            status.setOrientation(LinearLayout.VERTICAL);
+            status.setPadding(dp(16), dp(8), dp(16), dp(8));
+            statusText = new TextView(this);
+            statusText.setTextColor(Color.WHITE);
+            statusText.setTextSize(TypedValue.COMPLEX_UNIT_SP, 14);
+            status.addView(statusText);
+            statusBar = new ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal);
+            statusBar.setProgressTintList(android.content.res.ColorStateList.valueOf(Color.WHITE));
+            statusBar.setProgressBackgroundTintList(android.content.res.ColorStateList.valueOf(Color.parseColor("#55ffffff")));
+            LinearLayout.LayoutParams bl = new LinearLayout.LayoutParams(LinearLayout.LayoutParams.MATCH_PARENT, dp(6));
+            bl.topMargin = dp(6);
+            status.addView(statusBar, bl);
+            root.addView(status, banner != null ? 1 : 0);
+        }
+        status.removeCallbacks(hide);
+        status.setVisibility(View.VISIBLE);
+        status.setBackgroundColor(Color.parseColor(colour));
+        statusText.setText(text);
+        status.setContentDescription(text);
+        if (done < 0) statusBar.setVisibility(View.GONE);
+        else { statusBar.setVisibility(View.VISIBLE); statusBar.setMax(Math.max(1, total)); statusBar.setProgress(done); }
+    }
+
+    private final Runnable hide = () -> { if (status != null) status.setVisibility(View.GONE); };
+
+    private void hideStatusLater(long ms) { if (status != null) { status.removeCallbacks(hide); status.postDelayed(hide, ms); } }
 
     private int dp(int v) { return (int) TypedValue.applyDimension(TypedValue.COMPLEX_UNIT_DIP, v, getResources().getDisplayMetrics()); }
 
@@ -170,7 +218,11 @@ public class MainActivity extends Activity {
     @Override
     @SuppressWarnings("deprecation")
     public void onBackPressed() {
-        if (web.canGoBack()) web.goBack();
-        else super.onBackPressed();
+        // the wiki's search panel closes first (search.js answers true when it was open)
+        web.evaluateJavascript("(window.wikiSearchClose ? window.wikiSearchClose() : false)", r -> {
+            if ("true".equals(r)) return;
+            if (web.canGoBack()) web.goBack();
+            else super.onBackPressed();
+        });
     }
 }

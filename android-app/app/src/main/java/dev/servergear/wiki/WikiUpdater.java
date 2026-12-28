@@ -32,8 +32,13 @@ final class WikiUpdater extends Thread {
     private static final String PREFS = "wiki", KEY_DIR = "dir", KEY_VERSION = "version", KEY_BASE = "base";
 
     interface Listener {
-        void downloading();
+        /** a newer wiki is out: the download starts (total files in it) */
+        void downloading(int total);
+        /** files ready so far (downloaded, or kept because they didn't change) */
+        void progress(int done, int total);
         void wikiUpdated();
+        /** the download stopped (offline, GitHub unreachable): what arrived is kept for the next try */
+        void failed();
         void newApp(String url);
     }
 
@@ -74,6 +79,8 @@ final class WikiUpdater extends Thread {
         return current(ctx) != null ? prefs(ctx).getString(KEY_VERSION, "") : bundledVersion(ctx);
     }
 
+    private boolean started;
+
     @Override
     public void run() {
         cleanup();
@@ -85,7 +92,7 @@ final class WikiUpdater extends Thread {
             String version = m.getString("version");
             SharedPreferences p = prefs(ctx);
             if (version.equals(shownVersion())) return;
-            listener.downloading();
+            started = true;
 
             String oldName = current(ctx) != null ? p.getString(KEY_DIR, null) : null;
             File old = oldName == null ? null : new File(ctx.getFilesDir(), oldName);
@@ -93,7 +100,12 @@ final class WikiUpdater extends Thread {
             File dir = new File(ctx.getFilesDir(), newName);   // kept from an unfinished try, if any
             AssetManager assets = ctx.getAssets();
             JSONArray files = m.getJSONArray("files");
-            for (int i = 0; i < files.length(); i++) {
+            int total = files.length();
+            listener.downloading(total);
+            long lastReport = 0;
+            for (int i = 0; i < total; i++) {
+                long now = System.currentTimeMillis();
+                if (now - lastReport > 150) { listener.progress(i, total); lastReport = now; }   // a few times a second at most
                 JSONObject f = files.getJSONObject(i);
                 String path = f.getString("path");
                 if (path.contains("..") || path.startsWith("/")) throw new IOException("bad path " + path);
@@ -117,10 +129,12 @@ final class WikiUpdater extends Thread {
                 if (parent != null && !parent.isDirectory() && !parent.mkdirs()) throw new IOException("mkdir " + parent);
                 try (FileOutputStream o = new FileOutputStream(out)) { o.write(data); }
             }
+            listener.progress(total, total);
             p.edit().putString(KEY_DIR, newName).putString(KEY_VERSION, version).putString(KEY_BASE, bundledVersion(ctx)).commit();
             listener.wikiUpdated();
-        } catch (Exception ignored) {
+        } catch (Exception e) {
             // offline or GitHub unreachable: keep showing what we have
+            if (started) listener.failed();
         }
     }
 
