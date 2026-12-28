@@ -1,5 +1,5 @@
 {
- "version": "1d5e12f66377f045",
+ "version": "f1ddc94f9cc45878",
  "files": [
   {
    "path": "index.html",
@@ -38,8 +38,8 @@
   },
   {
    "path": "gilded.html",
-   "sha256": "4597d22cabdaa504febbd7a84ed2540e2c6c762f0fcbff946b22a283f9333074",
-   "size": 124271
+   "sha256": "4aef9224db81c4ab4871ad3c35c7515342dcf38487ac3363cd31e01e404bc240",
+   "size": 125058
   },
   {
    "path": "glazed.html",
