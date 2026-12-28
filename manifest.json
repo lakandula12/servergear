@@ -1,5 +1,5 @@
 {
- "version": "d8e36393920ff28b",
+ "version": "b11e49ec398e3b2c",
  "files": [
   {
    "path": "index.html",
@@ -3763,13 +3763,13 @@
   },
   {
    "path": "img/sg_warden_boots.png",
-   "sha256": "383cf4017ceb2109af84002041d250d4d02ab8162aa6293ecfffad6712f529cf",
-   "size": 605
+   "sha256": "f253f40ef40f482356f776fa93fc1bef3df78d1e4e576823800e4ef730d803d7",
+   "size": 595
   },
   {
    "path": "img/sg_warden_chestplate.png",
-   "sha256": "c809b78d1b18df57c2e521fdf6014461b2af29c380655c86936124dd33449398",
-   "size": 781
+   "sha256": "5c598dd436148ebe31b10f6e9d40a682217cfdc996092f3174ad36f074cfac05",
+   "size": 846
   },
   {
    "path": "img/sg_warden_heart.png",
@@ -3778,8 +3778,8 @@
   },
   {
    "path": "img/sg_warden_helmet_horned.png",
-   "sha256": "6f5a7bc3d263e206a9979b07109116398e4fb3746a5f2ca493621163ee80f7a8",
-   "size": 847
+   "sha256": "aab0aa60969ee91e5906b9ad982f0f1e17408b0bc546b9b6980e9ad73e77dd99",
+   "size": 877
   },
   {
    "path": "img/sg_warden_hide.png",
@@ -3793,8 +3793,8 @@
   },
   {
    "path": "img/sg_warden_leggings.png",
-   "sha256": "b72756aa9e3618db2873e718ea22cc1d7d281a3ca34fd562b9b7436499a23295",
-   "size": 661
+   "sha256": "bbc256f7043f21c1fbce1fb1c70e054c4931554fe2f20b28bc2115f464496247",
+   "size": 660
   },
   {
    "path": "img/sg_warden_pickaxe.png",
@@ -3818,8 +3818,8 @@
   },
   {
    "path": "img/sg_warden_worn.png",
-   "sha256": "3fb272f73e0e01f08605dcd5c7b6e4be8b85b3630263446fbc6019e4e4714c25",
-   "size": 54062
+   "sha256": "94c7dffce8df3b704679be618722008262568405b6d9b6478b43221c78dd5bbc",
+   "size": 52215
   },
   {
    "path": "img/st_altar_of_the_accursed.png",
