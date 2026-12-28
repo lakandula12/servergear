@@ -298,3 +298,20 @@ nav a[aria-current=page]{background:#25222d;box-shadow:inset 0 -3px 0 #8fd3d6}
 .pager a{display:flex;flex-direction:column;gap:2px;text-decoration:none;font:800 17px "Nunito Sans",sans-serif;background:#25222d;border-radius:10px;padding:12px 18px;min-height:44px;color:#fff}
 .pager a span{font-weight:400;font-size:13px;opacity:.75}.pager a:hover,.pager a:focus-visible{background:#322e3c}
 .pager .pgnext{margin-left:auto;text-align:right}
+nav .srbtn{flex:none;position:sticky;left:0;z-index:1;display:flex;align-items:center;gap:7px;min-height:44px;padding:8px 14px;border:0;border-radius:8px;background:#2b6f73;color:#fff;font:800 15px "Nunito Sans",sans-serif;cursor:pointer;box-shadow:6px 0 10px #0c0b10}
+nav .srbtn:hover,nav .srbtn:focus-visible{background:#348a8f;outline:2px solid #fff;outline-offset:-2px}
+.srbox{position:fixed;inset:0;z-index:50;background:#14121af2;display:flex;flex-direction:column;align-items:center;padding:12px 12px 0;overflow:hidden}
+.srbox[hidden]{display:none}.sropen body{overflow:hidden}
+.srbar{display:flex;gap:8px;width:100%;max-width:760px}
+.srbar input{flex:1;min-width:0;font:600 18px "Nunito Sans",sans-serif;padding:12px 16px;border-radius:10px;border:2px solid #8fd3d6;background:#0c0b10;color:#fff}
+.srbar input:focus{outline:none;box-shadow:0 0 0 3px #8fd3d655}
+.srclose{flex:none;width:48px;border:0;border-radius:10px;background:#25222d;color:#fff;font-size:20px;cursor:pointer}
+.srclose:hover,.srclose:focus-visible{background:#322e3c;outline:2px solid #fff}
+.srstatus{width:100%;max-width:760px;margin:10px 0 6px;font-size:14px;opacity:.8}
+.srlist{list-style:none;margin:0;padding:0 0 24px;width:100%;max-width:760px;overflow-y:auto;flex:1}
+.srlist a{display:flex;flex-direction:column;gap:2px;padding:10px 14px;margin-bottom:6px;border-radius:10px;background:#25222d;color:#efeaf2;text-decoration:none}
+.srlist a:hover,.srlist a:focus-visible{background:#322e3c;outline:2px solid #8fd3d6}
+.srlist b{font-size:16.5px}.srwhere{font-size:13px;color:#8fd3d6}.srtext{font-size:14px;opacity:.8}
+.srlist mark{background:#8fd3d6;color:#0c0b10;border-radius:3px;padding:0 1px}
+@keyframes srhit{0%,40%{box-shadow:0 0 0 3px #8fd3d6,0 0 24px #8fd3d6aa}100%{box-shadow:0 0 0 0 transparent}}
+.srhit{animation:srhit 2.6s ease-out;scroll-margin-top:90px}
