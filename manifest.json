@@ -1,10 +1,10 @@
 {
- "version": "4a587d3245b405ed",
+ "version": "117f78b7730cd71e",
  "files": [
   {
    "path": "index.html",
-   "sha256": "e20e58ef18ebe3b8c5fa446f2ed4ef8af52e9acf63f0fdb99c7b6499b32c5338",
-   "size": 26303
+   "sha256": "3790f3f17ca7fb8ee2edeaf5c15474c44cb65de817687df09cdaa3d23b62de52",
+   "size": 27910
   },
   {
    "path": "aghanim.html",
