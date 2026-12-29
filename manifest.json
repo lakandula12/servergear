@@ -1,120 +1,125 @@
 {
- "version": "117f78b7730cd71e",
+ "version": "5e3fa4fdf64bf887",
  "files": [
   {
    "path": "index.html",
-   "sha256": "3790f3f17ca7fb8ee2edeaf5c15474c44cb65de817687df09cdaa3d23b62de52",
-   "size": 27910
+   "sha256": "6f9514f316811d0331bf91da5cf7ba00443dc276868c30eb0e023c2e1b032454",
+   "size": 28105
   },
   {
    "path": "aghanim.html",
-   "sha256": "44e79db431b31652b69337c0e98505b5be7c6e8c9ed812f8ca13a5ddc4223bd9",
-   "size": 26507
+   "sha256": "27e71d63370c9bc8d6e05f3e8930451bad2baf8fa8241fc3fc3e744b8a97e16a",
+   "size": 26690
   },
   {
    "path": "commands.html",
-   "sha256": "122e6504c73f5c5b678c6f8292108a7d34c4025af784bd2c74c18f4454e6fa90",
-   "size": 94960
+   "sha256": "918183829f5322eb93ce80d848c527d8363903ef1dce3aecf1713917b289ee60",
+   "size": 95143
   },
   {
    "path": "deepdark.html",
-   "sha256": "27953ae3c91e2646986c3617078335e13efa566c57e8a1c97b6e8055a256a59c",
-   "size": 106654
+   "sha256": "d565cb9cc6e3983942a9d6190333afa223eee3ba8319c59dfe9084db980a332e",
+   "size": 106837
   },
   {
    "path": "delight.html",
-   "sha256": "474d891b7b4ac9652bf2a0fe132c03646c66a4fdd9ed0fc5ee4403d858817760",
-   "size": 588352
+   "sha256": "eec2e40e208da4faf57fdaa538e19e142a03afec544273cdca9cb5fe60182004",
+   "size": 588545
   },
   {
    "path": "ender.html",
-   "sha256": "1ada4c916c497e1deaf818d625a9d0ba0383d41aa3d9ce80c7f4278e8720bb4b",
-   "size": 21889
+   "sha256": "92798d2b37619fcfd3aa062218f4ff208d7cfed4b61e807b201a4d5ba86734b0",
+   "size": 22072
   },
   {
    "path": "enderscape.html",
-   "sha256": "7d05e3bcb50b8aa74f82491215fcad95523e1e17bb35630b7902e0dd10c1b7ef",
-   "size": 85416
+   "sha256": "5d3e812163fd34fc6d0a04f33743315b3ffe884f869dca527e1094190fb59568",
+   "size": 85599
   },
   {
    "path": "exchange.html",
-   "sha256": "800559637d2732040b777d95ddb0f4d6591e28f6581f4407e514f00b8eeef84c",
-   "size": 123001
+   "sha256": "02093451af8f3ebe7e230821c64e505d40adec4261115b749aee8c29ce7c3916",
+   "size": 123184
   },
   {
    "path": "gilded.html",
-   "sha256": "6469a275f09e25c8c95395efce9b3d9754a2066eb5be797bea481764c00e8f3d",
-   "size": 126612
+   "sha256": "2164dfddc9658efa8ed2d75d9851761e4655ec1d6edc3a41466741b7fb79db4c",
+   "size": 126795
   },
   {
    "path": "glazed.html",
-   "sha256": "4c50019b021e8b12bb22af5f4bccf87b3312f2b663bc782b89e8bdf9f9eb1eac",
-   "size": 32089
+   "sha256": "4d3d8e3c8e230b1e26d3abc888580e8bc458d731f36053d45e85036245ba6ee9",
+   "size": 32272
   },
   {
    "path": "legendary.html",
-   "sha256": "f1961eeaef1f47aa00e9554a4f79b66df9175449660ca92d77d21a1e87b3dd7e",
-   "size": 129404
+   "sha256": "8f80af9965d55620c3a3d89b2fcd9ffee89df8c326140aa9642d221ac4dd09c1",
+   "size": 129587
   },
   {
    "path": "mutants.html",
-   "sha256": "f6740582cc28d3ea2ae6603fc3f0a2a4db90b2a0cd62eff111531c54bf2342f6",
-   "size": 35196
+   "sha256": "7d512f130dbd0baaaab04e280ec3855e3a109b0c2b87c0e7ab642c0661ecb6f4",
+   "size": 35379
   },
   {
    "path": "mythos.html",
-   "sha256": "214cfb1b7f96612b4633073ccd0b9fd99e67e2a23b48a092215632204cecb601",
-   "size": 353630
+   "sha256": "a9e676da98e784965b0a5960847143810723ec919415f6fcc08d20305d4480f6",
+   "size": 353813
   },
   {
    "path": "progression.html",
-   "sha256": "1ed5a91055bd3364547a82c9cedc31fe13eff2aeb544b6f0b8e8cfaf9fd5d074",
-   "size": 23411
+   "sha256": "3a8d10d3be577f2c4b4543213e3272c55c67de5427aafe8f076c193977a7d047",
+   "size": 23594
   },
   {
    "path": "relics.html",
-   "sha256": "b7314d8e1a368aa429a149972bb8f6f760cbd7c8bb2dab21658e2416d7770ba4",
-   "size": 73272
+   "sha256": "01f66c46e7ff8d77fc7d5236d8b17b0e3d75df8b6a0c6bfb328724d480f293ec",
+   "size": 73449
+  },
+  {
+   "path": "rum.html",
+   "sha256": "1e290b6be727773db57adf5e9d879f9166146f792f9d23fc63271ec6496dc76e",
+   "size": 30766
   },
   {
    "path": "souls.html",
-   "sha256": "6ad59c4980c8b71d135d454131dcaf5569b793d98ac23cfa3c78ab5cb9aa8297",
-   "size": 155805
+   "sha256": "19b2f7270ba95d3d506abf9449aa4d2db97580f0cc7d3f80c2d94dfc723514d8",
+   "size": 155988
   },
   {
    "path": "stellarity.html",
-   "sha256": "1176852cc8392bdf7130ec556ebb625a7d4a3f4af63ba90a159884547aeba0a5",
-   "size": 216542
+   "sha256": "24bf1325e3a5c1af5fae2f0cee8745fcca02785b2cd68e95803c36aab9e018fe",
+   "size": 216725
   },
   {
    "path": "tidebound.html",
-   "sha256": "b30c84033ce99bd0d85aae25ee3455e63a16fc4f5b785102622aef9aa39a34ea",
-   "size": 31768
+   "sha256": "59a9e43e648b3724333c1fbbcd5593ff94338dfa9a8d231e3a7e53fbcc625f2f",
+   "size": 31951
   },
   {
    "path": "titans.html",
-   "sha256": "9005b35cdf28182165fc3bb2c9ecfe8aa24188dbc493b3a246318a8787b96c44",
-   "size": 31821
+   "sha256": "905131cc94daca300b726c836a7bbbe87ccb5f3746e902372d374e15bdfdf4c4",
+   "size": 32004
   },
   {
    "path": "totems.html",
-   "sha256": "3c561499fadb3f59400c45b9177b667131673eaf4ddbdd2787ebb5d3de7cc4ab",
-   "size": 57911
+   "sha256": "183a0d75e5c9476660a98b8946a97813f177f49620772301fa9ac12290ff2d56",
+   "size": 58094
   },
   {
    "path": "voidshell.html",
-   "sha256": "a7e59b3449f78ac3c133bdd97e09e7365aacf7d65703157c74dcf6bd38dfb3d6",
-   "size": 17721
+   "sha256": "fcd834f73e4d722dd5014df65f622923bb44b4b5bacf3163ddea7fbb167e074c",
+   "size": 17904
   },
   {
    "path": "style.css",
-   "sha256": "fef1139a0904b28eb994f0c11e0e0c252de5dc7bb48cb0467d68a544430736d7",
-   "size": 2130493
+   "sha256": "1f96c4f7c007285e8f042eb17cc4e1e4b5f5f9eb2ab2fb3d423a10dd748a84ed",
+   "size": 2131551
   },
   {
    "path": "search-index.js",
-   "sha256": "ae7f96be61a5782669334309f0f1144c7eab6831a40fd52cea89c9d5fa4f8a51",
-   "size": 572888
+   "sha256": "f6fa12a4a8e6ffbcae58dc3bd820fb58f143668cce5fbb967b88aeeb8e9ce1ea",
+   "size": 582826
   },
   {
    "path": "search.js",
@@ -3600,6 +3605,11 @@
    "path": "img/rc_voidshell_forge_chestplate.png",
    "sha256": "9c977798a2bcbbd0ab43b74214bd1df60dee4741a09eacb97c0c5a42dd583039",
    "size": 8024
+  },
+  {
+   "path": "img/rum_sprite.png",
+   "sha256": "9260ea57a9f3ab3c0ae326609eccaaa138ca3896e482c249e4401680dcaab2b7",
+   "size": 313841
   },
   {
    "path": "img/sc_showcase.png",
