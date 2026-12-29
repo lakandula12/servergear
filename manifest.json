@@ -1,9 +1,9 @@
 {
- "version": "5aa33fa91799e44a",
+ "version": "4a587d3245b405ed",
  "files": [
   {
    "path": "index.html",
-   "sha256": "92635dd9b9aca1fcd38ec48e56371f8a0ad37f143dc44a3289d3c7774fc4fdc6",
+   "sha256": "e20e58ef18ebe3b8c5fa446f2ed4ef8af52e9acf63f0fdb99c7b6499b32c5338",
    "size": 26303
   },
   {
@@ -63,7 +63,7 @@
   },
   {
    "path": "mythos.html",
-   "sha256": "024ef4ce426b764cf1713730be9267bc800f1e554e513424edf2ca6ab4fc01a8",
+   "sha256": "214cfb1b7f96612b4633073ccd0b9fd99e67e2a23b48a092215632204cecb601",
    "size": 353630
   },
   {
