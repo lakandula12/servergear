@@ -1,10 +1,10 @@
 {
- "version": "bb83349f00a7c5df",
+ "version": "5b24899964ed5b38",
  "files": [
   {
    "path": "index.html",
-   "sha256": "08ab173bdf1009008cb9006b49d3c6fc76901b599e5251e037e31095c517ad63",
-   "size": 28295
+   "sha256": "806b864833f9a449e3d8b26040942a2893151d1819436b3b86eb5dc4ccf0023a",
+   "size": 432703
   },
   {
    "path": "aghanim.html",
@@ -118,7 +118,7 @@
   },
   {
    "path": "search-index.js",
-   "sha256": "f6fa12a4a8e6ffbcae58dc3bd820fb58f143668cce5fbb967b88aeeb8e9ce1ea",
+   "sha256": "df1d9e3fc27bb77c1bf18be65b99a1eb9404c19c863f16e4ce132f63f1aca4b2",
    "size": 582826
   },
   {
