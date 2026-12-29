@@ -299,7 +299,10 @@ nav a[aria-current=page]{background:#25222d;box-shadow:inset 0 -3px 0 #8fd3d6}
 .pager a{display:flex;flex-direction:column;gap:2px;text-decoration:none;font:800 17px "Nunito Sans",sans-serif;background:#25222d;border-radius:10px;padding:12px 18px;min-height:44px;color:#fff}
 .pager a span{font-weight:400;font-size:13px;opacity:.75}.pager a:hover,.pager a:focus-visible{background:#322e3c}
 .pager .pgnext{margin-left:auto;text-align:right}
-nav .srbtn{flex:none;position:sticky;left:0;z-index:1;display:flex;align-items:center;gap:7px;min-height:44px;padding:8px 14px;border:0;border-radius:8px;background:#2b6f73;color:#fff;font:800 15px "Nunito Sans",sans-serif;cursor:pointer;box-shadow:6px 0 10px #0c0b10}
+.srnav{display:flex;align-items:flex-start;gap:10px;padding-inline:max(5vw,16px,(100% - 1240px)/2)}
+.srnav>div{flex:1;min-width:0;max-width:none;margin:0;padding-inline:0}
+@media(max-width:640px){.srnav .srbtn span{display:none}}
+nav .srbtn{flex:none;margin-top:8px;display:flex;align-items:center;gap:7px;min-height:44px;padding:8px 14px;border:0;border-radius:8px;background:#2b6f73;color:#fff;font:800 15px "Nunito Sans",sans-serif;cursor:pointer}
 nav .srbtn:hover,nav .srbtn:focus-visible{background:#348a8f;outline:2px solid #fff;outline-offset:-2px}
 .srbox{position:fixed;inset:0;z-index:50;background:#14121af2;display:flex;flex-direction:column;align-items:center;padding:12px 12px 0;overflow:hidden}
 .srbox[hidden]{display:none}.sropen body{overflow:hidden}

@@ -1,5 +1,5 @@
 {
- "version": "c0bf2b7f434b8291",
+ "version": "4b411e7672678a89",
  "files": [
   {
    "path": "index.html",
@@ -113,8 +113,8 @@
   },
   {
    "path": "style.css",
-   "sha256": "1f96c4f7c007285e8f042eb17cc4e1e4b5f5f9eb2ab2fb3d423a10dd748a84ed",
-   "size": 2131551
+   "sha256": "2565b8b4b53955360b1965aee16e438fb46c9afe0ba634d7a4d4f2c28a915650",
+   "size": 2131733
   },
   {
    "path": "search-index.js",
@@ -123,8 +123,8 @@
   },
   {
    "path": "search.js",
-   "sha256": "5bd1ae6db09750d8502596bf8e45fce8071065f4aab1297b0cbe56b95820e640",
-   "size": 8066
+   "sha256": "c24bafdae6c58673a250449c6f63408cbec778b59a7312a5c8d34262463810f7",
+   "size": 8089
   },
   {
    "path": "img/ag_aghanim_blessing.png",
