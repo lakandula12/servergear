@@ -1,5 +1,5 @@
 {
- "version": "e7cda84c35b47b66",
+ "version": "bbc717b09cff0428",
  "files": [
   {
    "path": "index.html",
@@ -23,8 +23,8 @@
   },
   {
    "path": "delight.html",
-   "sha256": "603605ecb5ec04fd7d3c3f8e8ec5d322117af5cdef54b9de98bbf4f0623c4e0e",
-   "size": 587550
+   "sha256": "b96bad3b66f24711ebcabce3630f3511e0992a8a8deeac4eccc3f169190e6d9b",
+   "size": 588243
   },
   {
    "path": "ender.html",
@@ -63,8 +63,8 @@
   },
   {
    "path": "mythos.html",
-   "sha256": "155a5746779f6f5afb57dfa5bcd2001ce00649912c4a89a7a0303c182ffaf1f1",
-   "size": 353137
+   "sha256": "024ef4ce426b764cf1713730be9267bc800f1e554e513424edf2ca6ab4fc01a8",
+   "size": 353630
   },
   {
    "path": "progression.html",
@@ -113,8 +113,8 @@
   },
   {
    "path": "search-index.js",
-   "sha256": "c609015dc848f3e3d353aad13cebd240422ee17660855636b683521da2d6d921",
-   "size": 572792
+   "sha256": "ae7f96be61a5782669334309f0f1144c7eab6831a40fd52cea89c9d5fa4f8a51",
+   "size": 572888
   },
   {
    "path": "search.js",
