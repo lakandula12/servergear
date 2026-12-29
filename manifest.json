@@ -1,5 +1,5 @@
 {
- "version": "fec58ca834d51d8f",
+ "version": "d824988058c4caf6",
  "files": [
   {
    "path": "index.html",
@@ -113,8 +113,8 @@
   },
   {
    "path": "style.css",
-   "sha256": "d0c05024f8739ceb9484a5c958a2a2c3d551e12ccd91b7163eb281753234c122",
-   "size": 2132405
+   "sha256": "06fdb0a7509736093e1f5244700107230de1600f0d37cd2b0bc5852b6562c012",
+   "size": 2152833
   },
   {
    "path": "search-index.js",
