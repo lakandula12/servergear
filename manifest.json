@@ -1,5 +1,5 @@
 {
- "version": "ba0bb80bf621020e",
+ "version": "95a1332bfd7f5205",
  "files": [
   {
    "path": "index.html",
@@ -23,8 +23,8 @@
   },
   {
    "path": "delight.html",
-   "sha256": "eec2e40e208da4faf57fdaa538e19e142a03afec544273cdca9cb5fe60182004",
-   "size": 588545
+   "sha256": "bed96b23ae480b1d07ed6f068397ce9c6d4492b4c807b1d6e8c6b6e230be7f22",
+   "size": 588532
   },
   {
    "path": "ender.html",
@@ -53,8 +53,8 @@
   },
   {
    "path": "legendary.html",
-   "sha256": "ef6a0f36df05b4b49b79ecf2afd4904ddf2f5128e2d32174649b197e08ac613f",
-   "size": 131823
+   "sha256": "3dea4cdc69fe88651cf06a145e113c1caf71dbe5afe6f2fcf564556cd5e78f29",
+   "size": 131870
   },
   {
    "path": "mutants.html",
@@ -63,8 +63,8 @@
   },
   {
    "path": "mythos.html",
-   "sha256": "a9e676da98e784965b0a5960847143810723ec919415f6fcc08d20305d4480f6",
-   "size": 353813
+   "sha256": "cfe7fc020cb33cf495aeb135842db9e84ef17347e08d2c06803c4a3858d36fdb",
+   "size": 353874
   },
   {
    "path": "progression.html",
@@ -118,8 +118,8 @@
   },
   {
    "path": "search-index.js",
-   "sha256": "28e3155b9728bfc2dc6421d5df477c2581cbbdf35cf6f7245e2eef8a88631dc9",
-   "size": 583197
+   "sha256": "be6dc09127e43b01ed6fc4e02a74fee487c5714e4544a4bca6e4bd4e8b96120e",
+   "size": 583184
   },
   {
    "path": "search.js",
