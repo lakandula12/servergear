@@ -1,5 +1,5 @@
 {
- "version": "35a72faa7dd22464",
+ "version": "ba0bb80bf621020e",
  "files": [
   {
    "path": "index.html",
@@ -53,8 +53,8 @@
   },
   {
    "path": "legendary.html",
-   "sha256": "8f80af9965d55620c3a3d89b2fcd9ffee89df8c326140aa9642d221ac4dd09c1",
-   "size": 129587
+   "sha256": "ef6a0f36df05b4b49b79ecf2afd4904ddf2f5128e2d32174649b197e08ac613f",
+   "size": 131823
   },
   {
    "path": "mutants.html",
@@ -118,8 +118,8 @@
   },
   {
    "path": "search-index.js",
-   "sha256": "2f8eebf46776b4c457723976cec04857ea273161dcc145c150dca689dd01fe07",
-   "size": 583125
+   "sha256": "28e3155b9728bfc2dc6421d5df477c2581cbbdf35cf6f7245e2eef8a88631dc9",
+   "size": 583197
   },
   {
    "path": "search.js",
