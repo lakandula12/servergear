@@ -234,7 +234,11 @@ nav img{width:24px;height:24px;image-rendering:pixelated}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 .gxtable .ic{max-width:none}
 @media(max-width:640px){.gxtable,.gxtable tbody{display:block}.gxtable thead{display:none}.gxtable tr.gxtab{display:block}.gxtable tr.gxtab th{display:block;padding:18px 2px 8px}.gxtable tbody tr:not(.gxtab){display:grid;grid-template-columns:40px minmax(0,1fr) auto;column-gap:12px;row-gap:3px;align-items:center;padding:10px 2px;border-bottom:1px solid #1f4434}.gxtable tbody tr:not(.gxtab)>*{border:0;padding:0;width:auto}.gxtable tbody tr:not(.gxtab)>td:first-child{grid-row:1/span 2;align-self:start}.gxtable tbody tr:not(.gxtab)>th{grid-column:2;grid-row:1}.gxtable tbody tr:not(.gxtab)>.gxp{grid-column:3;grid-row:1;text-align:right}.gxtable tbody tr:not(.gxtab)>td:nth-child(4){grid-column:3;grid-row:2;text-align:right;font-size:13px;opacity:.85;white-space:nowrap}.gxtable tbody tr:not(.gxtab)>td:nth-child(4)::before{content:"Limit: "}.gxtable .gxnl span{display:none}.gxtable tbody tr:not(.gxtab)>td.gxnl::before{content:"No daily limit"}.gxtable tbody tr:not(.gxtab)>td:nth-child(5){grid-column:2/-1;grid-row:3;font-size:14px}}
-.tt{--panel:#262033;--acc:#ffd24a;background:#16121f;color:#f1ecf7}
+/*btot*/.btots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:10px;margin:8px 0 22px}
+.btot{display:flex;gap:12px;align-items:center;background:#262033;border-radius:10px;padding:10px 12px;color:inherit;text-decoration:none}
+.btot .ic{width:52px;height:52px;flex:none}.btot b{display:block;color:#fff}.btot i{font-style:normal;display:block;font-size:13.5px;color:#ffd24a;font-weight:700}
+.btot em{font-style:normal;display:block;font-size:13.5px;color:#cfc6da}.btots+h4,.btg{margin:14px 0 0}
+/*/btot*/.tt{--panel:#262033;--acc:#ffd24a;background:#16121f;color:#f1ecf7}
 .tt .hero{background:#5b3f8a;color:#fbf7ff}.tt .hero .figs b{color:#ffd24a}.tt .alt{background:#110e18}
 .tt .hero .ttstatue{width:clamp(150px,20vw,240px);height:auto;image-rendering:auto}
 .tt .ic{image-rendering:auto}
