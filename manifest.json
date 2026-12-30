@@ -1,5 +1,5 @@
 {
- "version": "82b45c943d3f9e55",
+ "version": "d4f63749f71ab63b",
  "files": [
   {
    "path": "index.html",
@@ -23,8 +23,8 @@
   },
   {
    "path": "delight.html",
-   "sha256": "ca1689342f2ebcaf1579f8ee94add53d6fda81e473e1110ca1579e18ef952c49",
-   "size": 585838
+   "sha256": "1061e53718b80ab68b4d0520a3ffc8bb54ff1249d63c8a575f896f02181da2f5",
+   "size": 585797
   },
   {
    "path": "ender.html",
@@ -118,8 +118,8 @@
   },
   {
    "path": "search-index.js",
-   "sha256": "74503c7082c50b8f7944c29e146c71b629a932d19de3d6d065041ec416c1a208",
-   "size": 582552
+   "sha256": "a145632df3d8e7937d033f0aad3691301ae167262c6036533006518a84b84cbc",
+   "size": 582398
   },
   {
    "path": "search.js",
