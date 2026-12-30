@@ -1,9 +1,9 @@
 {
- "version": "bf0288aa69f30f2c",
+ "version": "82b45c943d3f9e55",
  "files": [
   {
    "path": "index.html",
-   "sha256": "324f170cdd44cbec8e1f0c6d60a8cab6b325766dc5223cbffa5dd1833ec3335e",
+   "sha256": "4baf2d9c4f6c545ee7856398d17d3797dac0f4ccbc8fd699c5b0ea7fd8b9621e",
    "size": 432703
   },
   {
@@ -23,8 +23,8 @@
   },
   {
    "path": "delight.html",
-   "sha256": "bed96b23ae480b1d07ed6f068397ce9c6d4492b4c807b1d6e8c6b6e230be7f22",
-   "size": 588532
+   "sha256": "ca1689342f2ebcaf1579f8ee94add53d6fda81e473e1110ca1579e18ef952c49",
+   "size": 585838
   },
   {
    "path": "ender.html",
@@ -113,13 +113,13 @@
   },
   {
    "path": "style.css",
-   "sha256": "ee5e6f2c312b550cbdec45bed804592cee3326ee35304d74edac0053a49d86e7",
+   "sha256": "28c38fcea8693a531affabd198288d5900073bec54760fb1ce4b9e637e89f352",
    "size": 2172697
   },
   {
    "path": "search-index.js",
-   "sha256": "be6dc09127e43b01ed6fc4e02a74fee487c5714e4544a4bca6e4bd4e8b96120e",
-   "size": 583184
+   "sha256": "74503c7082c50b8f7944c29e146c71b629a932d19de3d6d065041ec416c1a208",
+   "size": 582552
   },
   {
    "path": "search.js",
