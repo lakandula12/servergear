@@ -1,10 +1,10 @@
 {
- "version": "421bf2cf54f97db1",
+ "version": "8727ce34e3db4515",
  "files": [
   {
    "path": "index.html",
-   "sha256": "64ba461184795cfcafd8c559697c3b32afe1a4d3bf728d77fa8449002e663b5e",
-   "size": 432978
+   "sha256": "35753e6df292c35f6cc49b6eee9ee91190608752dd9ffd36c7f4750b45d61ac0",
+   "size": 433030
   },
   {
    "path": "aghanim.html",
@@ -13,13 +13,13 @@
   },
   {
    "path": "commands.html",
-   "sha256": "e8224ba3d6c95791418a216142d93e458d60887cb47e428af7b5de4a28b2b262",
-   "size": 96381
+   "sha256": "0462249dac9175eeeb6022ca316ad014fe8dfd08aab3d3e84aa10808e777dacd",
+   "size": 96542
   },
   {
    "path": "deepdark.html",
-   "sha256": "968484b9663b00c28b48c3bfa2e4d617348f3a032e5bd032894cfbe6e5a68637",
-   "size": 107043
+   "sha256": "6fe4601aaa851dd21b72d5bba56e8afd91f5e68a51ba7a148c1cce7bdea0811e",
+   "size": 109566
   },
   {
    "path": "delight.html",
@@ -68,8 +68,8 @@
   },
   {
    "path": "progression.html",
-   "sha256": "90aa5264359a3175014ad5e09cf7467ce02f035b61005298c5ab6fcae8eaabcb",
-   "size": 66690
+   "sha256": "ba702745ee0ec8714db85546a7280e0b38f4768ccc924c49ac43e041452b3413",
+   "size": 73852
   },
   {
    "path": "relics.html",
@@ -88,8 +88,8 @@
   },
   {
    "path": "stellarity.html",
-   "sha256": "ea25968e1b2698ab3bfdcac3c4003e88ed8a181ffe80416d7bb8a1993de06b16",
-   "size": 217544
+   "sha256": "629fbf66f6164c19d1db402daba4c6bb4e5ed9f7cf156d6a790a86761c1d9a4c",
+   "size": 218614
   },
   {
    "path": "tidebound.html",
@@ -113,13 +113,13 @@
   },
   {
    "path": "style.css",
-   "sha256": "c4291485d0ac0806ba1b82b352a4571a33c82a6dbbf480417f052352352721d6",
-   "size": 2856394
+   "sha256": "3cb7e82626387aba1897dea86461443b48504440c47eb83888ce80fb539c2479",
+   "size": 2856463
   },
   {
    "path": "search-index.js",
-   "sha256": "daf05a8295d4910e0a49cb6c6bde1d1589711055cd0b7c24c83758f336138c7a",
-   "size": 598928
+   "sha256": "cc7f933006d21bda7245b435f6dbd49c388c3bff66833e9a03383dac77848b20",
+   "size": 601873
   },
   {
    "path": "search.js",
@@ -3003,8 +3003,8 @@
   },
   {
    "path": "img/pg_icons.webp",
-   "sha256": "f7b46e7704bae9aa91cd0dd3c768d78fc24fcb4450d87156923aa00f2a16ff6c",
-   "size": 333716
+   "sha256": "765e728860b43971c517280773c03f841d2004a77a8ef99cfea13489519ec620",
+   "size": 365396
   },
   {
    "path": "img/rc_aghanim_aghanim_scepter.png",
@@ -3907,11 +3907,6 @@
    "size": 758
   },
   {
-   "path": "img/st_dragon_wings.png",
-   "sha256": "740ffeadd6f7b35de5ab6e755c14f8614bf4d5424c1abd92dd14242ede7f3321",
-   "size": 706
-  },
-  {
    "path": "img/st_enderite_shard.png",
    "sha256": "057354120011ec551de9ed91048b661df5bdd6e0246cb0d50f26b792df28e9dd",
    "size": 923
@@ -4005,6 +4000,11 @@
    "path": "img/stg_armor_shulker.png",
    "sha256": "1e2ed1b0e76ec75f72cf4b3433889cbc6c7d575e3371f1a0d2fe5cfb8aa7bb04",
    "size": 57570
+  },
+  {
+   "path": "img/stg_dragon.webp",
+   "sha256": "40e823c831773009a5ede8c41cf80e19626ecc70f0eb4322930a76f1fee22b06",
+   "size": 336824
   },
   {
    "path": "img/stg_empress.png",
