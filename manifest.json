@@ -1,10 +1,10 @@
 {
- "version": "dd37fe2c8ee70958",
+ "version": "b333e4edcf9bec1e",
  "files": [
   {
    "path": "index.html",
-   "sha256": "9e86c4859d709bb41e9baf8b20c39678ea32a0fdec2f75aacc640d1e7fddc99f",
-   "size": 432904
+   "sha256": "64ba461184795cfcafd8c559697c3b32afe1a4d3bf728d77fa8449002e663b5e",
+   "size": 432978
   },
   {
    "path": "aghanim.html",
@@ -13,8 +13,8 @@
   },
   {
    "path": "commands.html",
-   "sha256": "d7f80e4d70e3864778b79ac0030f9567add57a587b9d9eaa0992b35d043b136c",
-   "size": 96228
+   "sha256": "e8224ba3d6c95791418a216142d93e458d60887cb47e428af7b5de4a28b2b262",
+   "size": 96381
   },
   {
    "path": "deepdark.html",
@@ -28,8 +28,8 @@
   },
   {
    "path": "ender.html",
-   "sha256": "92798d2b37619fcfd3aa062218f4ff208d7cfed4b61e807b201a4d5ba86734b0",
-   "size": 22072
+   "sha256": "b972b5a9676017d4f9196bbf77c1c2f334e2fb0f5016062e15384cd3c7c93bd5",
+   "size": 24965
   },
   {
    "path": "enderscape.html",
@@ -68,8 +68,8 @@
   },
   {
    "path": "progression.html",
-   "sha256": "932b2fd4b36f7dd00e7a07c742568d0f8ed977d16c11a72a8504e01ca4811867",
-   "size": 57810
+   "sha256": "90aa5264359a3175014ad5e09cf7467ce02f035b61005298c5ab6fcae8eaabcb",
+   "size": 66690
   },
   {
    "path": "relics.html",
@@ -88,8 +88,8 @@
   },
   {
    "path": "stellarity.html",
-   "sha256": "24bf1325e3a5c1af5fae2f0cee8745fcca02785b2cd68e95803c36aab9e018fe",
-   "size": 216725
+   "sha256": "cb3486875e178efd8d28154aa455295721c78f34bd2da919f981dee2648d31a8",
+   "size": 216825
   },
   {
    "path": "tidebound.html",
@@ -108,18 +108,18 @@
   },
   {
    "path": "voidshell.html",
-   "sha256": "fcd834f73e4d722dd5014df65f622923bb44b4b5bacf3163ddea7fbb167e074c",
-   "size": 17904
+   "sha256": "ef7e1846c7153c35a2965bd65b62a3bfb6ce5dcd80b87c25f4da7f50b55f88cf",
+   "size": 20400
   },
   {
    "path": "style.css",
-   "sha256": "d560fadb5e8ef6efe0222dde8e42e9b8b502030ad22e028634de70785ce507d5",
-   "size": 2856327
+   "sha256": "c4291485d0ac0806ba1b82b352a4571a33c82a6dbbf480417f052352352721d6",
+   "size": 2856394
   },
   {
    "path": "search-index.js",
-   "sha256": "58b98c7b114204971fb96f1e6b4fa162914d9d20ab300881def4885936c7e0fe",
-   "size": 594381
+   "sha256": "663a6efd5e68bd01cec6f321c84cd39c5ee42fe6456af678cc3bac1a78d25916",
+   "size": 598859
   },
   {
    "path": "search.js",
@@ -3003,8 +3003,8 @@
   },
   {
    "path": "img/pg_icons.webp",
-   "sha256": "17769ca351d6091941515b40234493c3b5ec7158f1553f279cd1bfd2fb63d690",
-   "size": 303948
+   "sha256": "f7b46e7704bae9aa91cd0dd3c768d78fc24fcb4450d87156923aa00f2a16ff6c",
+   "size": 333716
   },
   {
    "path": "img/rc_aghanim_aghanim_scepter.png",
