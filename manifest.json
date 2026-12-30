@@ -1,10 +1,10 @@
 {
- "version": "706301f566599d14",
+ "version": "af4c588683555426",
  "files": [
   {
    "path": "index.html",
-   "sha256": "97a9abe80bef47a08f51b71aa9113281743bb5c94a5a0a840c27645b1e9097cf",
-   "size": 432768
+   "sha256": "f7c539a6a0d2ed5fe9a10d0257a3a4c0a6126c05950a681e7d24f5a8bd36e0fb",
+   "size": 432795
   },
   {
    "path": "aghanim.html",
@@ -13,8 +13,8 @@
   },
   {
    "path": "commands.html",
-   "sha256": "9b9d440db40a659c00c0da3ec928771d9510077f762f106225d8ebd3763b1f2e",
-   "size": 95865
+   "sha256": "891d098d7cc21ca68c9dd17aff201e57f886c032424c2bba82909bbd408a1c52",
+   "size": 95922
   },
   {
    "path": "deepdark.html",
@@ -38,13 +38,13 @@
   },
   {
    "path": "exchange.html",
-   "sha256": "d10ed6279c7af0eba33997bacdd5912814b0e1be812716379429153f8bcfea2b",
-   "size": 123578
+   "sha256": "46939e5ae09161f9f8a8fed612a0fce34c48924bac290a1b153e16bd33afb7f6",
+   "size": 123622
   },
   {
    "path": "gilded.html",
-   "sha256": "a7b8b038f323125024bccd2ea4e7ae17f1db47bf582199a8fa3f332d6ae802ca",
-   "size": 133028
+   "sha256": "759686874f3aafa2c10c172dae944da036abb0abd466ad026e4c9165e20ae494",
+   "size": 135103
   },
   {
    "path": "glazed.html",
@@ -103,8 +103,8 @@
   },
   {
    "path": "totems.html",
-   "sha256": "183a0d75e5c9476660a98b8946a97813f177f49620772301fa9ac12290ff2d56",
-   "size": 58094
+   "sha256": "f8a09373873601a9c4663b6c9331feb735238dabd2564ddae0270524668cd310",
+   "size": 58112
   },
   {
    "path": "voidshell.html",
@@ -118,8 +118,8 @@
   },
   {
    "path": "search-index.js",
-   "sha256": "d5c4ed59fd82c2acdec3762e97e20147af6f14aefd34610d7200e3855240e707",
-   "size": 584997
+   "sha256": "2c9c7d556c6b5a6b8253772b1ca87a4afadad75e8baecf841f2792d076735697",
+   "size": 586841
   },
   {
    "path": "search.js",
@@ -6435,11 +6435,6 @@
    "path": "img/ydlm_the_devourer.png",
    "sha256": "f0e268b7720eb3b005558a81b694dff0915f098c0c83f66633d7971239de72dd",
    "size": 135914
-  },
-  {
-   "path": "img/ydlm_the_greathog.png",
-   "sha256": "952ab78f802099422773f642bac3f4006049b3df6bcfda7fbb56f7b21311ce0f",
-   "size": 109934
   },
   {
    "path": "img/ydlm_the_unbreakable.png",
