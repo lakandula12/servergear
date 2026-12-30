@@ -1,5 +1,5 @@
 {
- "version": "b9542a30d8ccbf55",
+ "version": "4c29269068e2a87e",
  "files": [
   {
    "path": "index.html",
@@ -68,8 +68,8 @@
   },
   {
    "path": "progression.html",
-   "sha256": "3a8d10d3be577f2c4b4543213e3272c55c67de5427aafe8f076c193977a7d047",
-   "size": 23594
+   "sha256": "1c17133deb0f6bdf8ba326ad251cc3f07d6d97e2b6d8994b3307fd831b7a71d1",
+   "size": 45787
   },
   {
    "path": "relics.html",
@@ -113,13 +113,13 @@
   },
   {
    "path": "style.css",
-   "sha256": "4da1a11747e7fe34cfddb0e119fd76e99a670c3fe2f0aa13d8fb34092fa1bd3d",
-   "size": 2855595
+   "sha256": "bad69991c59dd4000fa3d618f33b8c9faa6c5d03d4c3702244538ceb9887cdb4",
+   "size": 2855918
   },
   {
    "path": "search-index.js",
-   "sha256": "2c9c7d556c6b5a6b8253772b1ca87a4afadad75e8baecf841f2792d076735697",
-   "size": 586841
+   "sha256": "88d08d94393568430ce80a1b6c24a284dcdac7a91556bf2e33e2ec4b344596ce",
+   "size": 589461
   },
   {
    "path": "search.js",
@@ -3000,6 +3000,11 @@
    "path": "img/lg_monsters.png",
    "sha256": "5fd4fcc0648162124dca0725d890e65d8d905861caf86c62921ad42305a98621",
    "size": 170406
+  },
+  {
+   "path": "img/pg_icons.webp",
+   "sha256": "946d89472c66f5a6a727417c04700a23403457744fc1f305b656e33d96a57d0b",
+   "size": 247152
   },
   {
    "path": "img/rc_aghanim_aghanim_scepter.png",
