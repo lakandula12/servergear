@@ -1,5 +1,5 @@
 {
- "version": "d4f63749f71ab63b",
+ "version": "ca2551d1eb262af5",
  "files": [
   {
    "path": "index.html",
@@ -83,8 +83,8 @@
   },
   {
    "path": "souls.html",
-   "sha256": "6f705f738a3171c265b8c4f89f619b073f5960e10f5586c1bc30a35c151c55d8",
-   "size": 156294
+   "sha256": "c77d20ff95e35e6e9f7593420cbc8b80ad35dba06ec4aafcd27aec2318ab7f73",
+   "size": 156453
   },
   {
    "path": "stellarity.html",
@@ -113,8 +113,8 @@
   },
   {
    "path": "style.css",
-   "sha256": "28c38fcea8693a531affabd198288d5900073bec54760fb1ce4b9e637e89f352",
-   "size": 2172697
+   "sha256": "1b04018b387cc7e8882b98929a5af0a5208e9e6cbca39dfee3acc7830a4be056",
+   "size": 2482088
   },
   {
    "path": "search-index.js",
