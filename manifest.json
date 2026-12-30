@@ -1,10 +1,10 @@
 {
- "version": "4c29269068e2a87e",
+ "version": "37db7c430b3005bf",
  "files": [
   {
    "path": "index.html",
-   "sha256": "f996fc710219fd207c8cfd60e4e34ba0d7e75dc7fd904a2ab8c6b6166357e420",
-   "size": 432795
+   "sha256": "c519e65c913906e6940ad367771cc5efbbfe33510c1bccde784ef369027a3208",
+   "size": 432850
   },
   {
    "path": "aghanim.html",
@@ -13,8 +13,8 @@
   },
   {
    "path": "commands.html",
-   "sha256": "891d098d7cc21ca68c9dd17aff201e57f886c032424c2bba82909bbd408a1c52",
-   "size": 95922
+   "sha256": "8eefdcd19d8657278b33e5f36caeaddeb0784af79517be469f3c070d92852ee2",
+   "size": 96075
   },
   {
    "path": "deepdark.html",
@@ -63,13 +63,13 @@
   },
   {
    "path": "mythos.html",
-   "sha256": "cfe7fc020cb33cf495aeb135842db9e84ef17347e08d2c06803c4a3858d36fdb",
-   "size": 353874
+   "sha256": "9c60d7ce6e3355fc8c1a3017534751d109d8ee2c23d4803403f99d3d99ff3d26",
+   "size": 353935
   },
   {
    "path": "progression.html",
-   "sha256": "1c17133deb0f6bdf8ba326ad251cc3f07d6d97e2b6d8994b3307fd831b7a71d1",
-   "size": 45787
+   "sha256": "e554f403d1c12ab7c4d8b41693c97d1c382e75bf8466bd61470a4dc5007c4060",
+   "size": 49469
   },
   {
    "path": "relics.html",
@@ -93,8 +93,8 @@
   },
   {
    "path": "tidebound.html",
-   "sha256": "59a9e43e648b3724333c1fbbcd5593ff94338dfa9a8d231e3a7e53fbcc625f2f",
-   "size": 31951
+   "sha256": "9ad98864cd3b453324260a1981bb4d8dea192bc044641740709e964ed4546f30",
+   "size": 34727
   },
   {
    "path": "titans.html",
@@ -113,13 +113,13 @@
   },
   {
    "path": "style.css",
-   "sha256": "bad69991c59dd4000fa3d618f33b8c9faa6c5d03d4c3702244538ceb9887cdb4",
-   "size": 2855918
+   "sha256": "f0d6996504644c257f2755f6e71f851cbb25d1530a4af51da45ce2c967426676",
+   "size": 2856260
   },
   {
    "path": "search-index.js",
-   "sha256": "88d08d94393568430ce80a1b6c24a284dcdac7a91556bf2e33e2ec4b344596ce",
-   "size": 589461
+   "sha256": "a653c4a98f2023a30d9de10671f96ab8c79e9cb02af3e63eec83eed04bd83779",
+   "size": 591686
   },
   {
    "path": "search.js",
@@ -3003,8 +3003,8 @@
   },
   {
    "path": "img/pg_icons.webp",
-   "sha256": "946d89472c66f5a6a727417c04700a23403457744fc1f305b656e33d96a57d0b",
-   "size": 247152
+   "sha256": "64e8c8bc4fbf92091c883b873dbc63cf92102b0998238ba96f291f803f36f102",
+   "size": 258960
   },
   {
    "path": "img/rc_aghanim_aghanim_scepter.png",
