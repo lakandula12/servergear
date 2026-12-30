@@ -1,5 +1,5 @@
 {
- "version": "4fc8f687d7f8d7e1",
+ "version": "dd37fe2c8ee70958",
  "files": [
   {
    "path": "index.html",
@@ -18,8 +18,8 @@
   },
   {
    "path": "deepdark.html",
-   "sha256": "2d2bf4a5f3086824b69c7475e979925b2e137ae72902523df9a1fe03bbff41ae",
-   "size": 107034
+   "sha256": "968484b9663b00c28b48c3bfa2e4d617348f3a032e5bd032894cfbe6e5a68637",
+   "size": 107043
   },
   {
    "path": "delight.html",
@@ -43,8 +43,8 @@
   },
   {
    "path": "gilded.html",
-   "sha256": "a0a955b688cf15aed18ec04357a3c02b66594623972a5076ac9cbc076aff7b08",
-   "size": 137207
+   "sha256": "dedd17d0e206c0486d7cfb8836a5e3c7cfdc3191f242fba51d80006797dba8c3",
+   "size": 137849
   },
   {
    "path": "glazed.html",
@@ -68,8 +68,8 @@
   },
   {
    "path": "progression.html",
-   "sha256": "d8feac85c1abf10144cf61a644f076db9c247f3bc5c0235e8f4ea41e03a9523f",
-   "size": 57661
+   "sha256": "932b2fd4b36f7dd00e7a07c742568d0f8ed977d16c11a72a8504e01ca4811867",
+   "size": 57810
   },
   {
    "path": "relics.html",
@@ -118,8 +118,8 @@
   },
   {
    "path": "search-index.js",
-   "sha256": "868724c52f4f434a50186162748b2d5a07053cb43ebd79a8f05ce5a95331ca22",
-   "size": 593544
+   "sha256": "58b98c7b114204971fb96f1e6b4fa162914d9d20ab300881def4885936c7e0fe",
+   "size": 594381
   },
   {
    "path": "search.js",
@@ -3003,8 +3003,8 @@
   },
   {
    "path": "img/pg_icons.webp",
-   "sha256": "c50832a489a5c0273d1e880cabe52b2125a46a6329269a555192691a8e08c1a0",
-   "size": 305262
+   "sha256": "17769ca351d6091941515b40234493c3b5ec7158f1553f279cd1bfd2fb63d690",
+   "size": 303948
   },
   {
    "path": "img/rc_aghanim_aghanim_scepter.png",
@@ -5583,8 +5583,8 @@
   },
   {
    "path": "img/ydl_magma_cannon.png",
-   "sha256": "74320341d4dd03a60c52f84325180958c9ddfd55abc98d0942e8f3e260f4743e",
-   "size": 2904
+   "sha256": "eaafa4753ec3dc07c855d1f51d1f7404ffff96c0882a0b691c7a72a693ca4de6",
+   "size": 16720
   },
   {
    "path": "img/ydl_magma_lantern.png",
