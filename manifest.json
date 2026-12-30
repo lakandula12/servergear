@@ -1,10 +1,10 @@
 {
- "version": "f7a3b048863e3ec0",
+ "version": "706301f566599d14",
  "files": [
   {
    "path": "index.html",
-   "sha256": "4baf2d9c4f6c545ee7856398d17d3797dac0f4ccbc8fd699c5b0ea7fd8b9621e",
-   "size": 432703
+   "sha256": "97a9abe80bef47a08f51b71aa9113281743bb5c94a5a0a840c27645b1e9097cf",
+   "size": 432768
   },
   {
    "path": "aghanim.html",
@@ -13,8 +13,8 @@
   },
   {
    "path": "commands.html",
-   "sha256": "918183829f5322eb93ce80d848c527d8363903ef1dce3aecf1713917b289ee60",
-   "size": 95143
+   "sha256": "9b9d440db40a659c00c0da3ec928771d9510077f762f106225d8ebd3763b1f2e",
+   "size": 95865
   },
   {
    "path": "deepdark.html",
@@ -38,13 +38,13 @@
   },
   {
    "path": "exchange.html",
-   "sha256": "02093451af8f3ebe7e230821c64e505d40adec4261115b749aee8c29ce7c3916",
-   "size": 123184
+   "sha256": "d10ed6279c7af0eba33997bacdd5912814b0e1be812716379429153f8bcfea2b",
+   "size": 123578
   },
   {
    "path": "gilded.html",
-   "sha256": "2164dfddc9658efa8ed2d75d9851761e4655ec1d6edc3a41466741b7fb79db4c",
-   "size": 126795
+   "sha256": "a7b8b038f323125024bccd2ea4e7ae17f1db47bf582199a8fa3f332d6ae802ca",
+   "size": 133028
   },
   {
    "path": "glazed.html",
@@ -113,13 +113,13 @@
   },
   {
    "path": "style.css",
-   "sha256": "4dd79d40ab87e1176aedec936db230e129fb848656c63a740a1838dc9babee23",
-   "size": 2854969
+   "sha256": "4da1a11747e7fe34cfddb0e119fd76e99a670c3fe2f0aa13d8fb34092fa1bd3d",
+   "size": 2855595
   },
   {
    "path": "search-index.js",
-   "sha256": "a145632df3d8e7937d033f0aad3691301ae167262c6036533006518a84b84cbc",
-   "size": 582398
+   "sha256": "d5c4ed59fd82c2acdec3762e97e20147af6f14aefd34610d7200e3855240e707",
+   "size": 584997
   },
   {
    "path": "search.js",
@@ -185,6 +185,26 @@
    "path": "img/ba_axeblade_gilded.png",
    "sha256": "7524e3d0473f4e15a9498f301b4ce0443835ecb28fa9b0611e531c220bd8153e",
    "size": 6204
+  },
+  {
+   "path": "img/ba_black_crown_boots.png",
+   "sha256": "1f7a0fd18810dbf303cab92298f9794bfa1e1b31a5685d2689de3724d1dc3629",
+   "size": 8143
+  },
+  {
+   "path": "img/ba_black_crown_chestplate.png",
+   "sha256": "555c053e21710dcf5cf0e3090830005af187930ed5a88e1a2d5bb10b6c268d31",
+   "size": 13590
+  },
+  {
+   "path": "img/ba_black_crown_helmet.png",
+   "sha256": "2301649839b391d708d934668123a8f587bcf7be523c3ee66450080afcde5c61",
+   "size": 13440
+  },
+  {
+   "path": "img/ba_black_crown_leggings.png",
+   "sha256": "eaf2bbff08a61baee81b8db2ce9b1aea0568bb10cb41acbf9c5d43ce2a14ed18",
+   "size": 12235
   },
   {
    "path": "img/ba_brute_beast.png",
@@ -317,6 +337,11 @@
    "size": 887
   },
   {
+   "path": "img/ba_great_hog.png",
+   "sha256": "1f5c2d15d36a5bc4713ad8ed973e64bd3d9e36543c89b9bf62c4b690cc5f0e73",
+   "size": 47160
+  },
+  {
    "path": "img/ba_great_hogs_glory.png",
    "sha256": "77d4da4f15b43111288fa5c7039c562736f7c62a7ab6d612ff6926e3da646097",
    "size": 18994
@@ -420,6 +445,26 @@
    "path": "img/ba_royal_trim.png",
    "sha256": "bccb7a62076ac22a7a6ba612232bb4730abb07316a75f17978da309f19d1896e",
    "size": 759
+  },
+  {
+   "path": "img/ba_sunlord_boots.png",
+   "sha256": "29980020109a60479c5584d56676a8732baaa0cfd6d8eca0f74f3f526275f4a4",
+   "size": 8514
+  },
+  {
+   "path": "img/ba_sunlord_chestplate.png",
+   "sha256": "741c32a44141cbc668cc6233896ae4d4d863b7b4d9e5654255a3e5b56136deae",
+   "size": 14397
+  },
+  {
+   "path": "img/ba_sunlord_helmet.png",
+   "sha256": "dffb85dab48210b6fdb60503d9d5a9b23d98e6f8f2aff34283fc1fb4f6f87886",
+   "size": 14042
+  },
+  {
+   "path": "img/ba_sunlord_leggings.png",
+   "sha256": "6379b2aec57ed79243ff227600279236277cd4f1807ed5bab45a50d309106493",
+   "size": 14047
   },
   {
    "path": "img/dd_ancient_compass.png",

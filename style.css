@@ -146,6 +146,7 @@ nav img{width:24px;height:24px;image-rendering:pixelated}
 .bavar img{width:120px;height:180px;image-rendering:auto}.bavar figcaption{display:flex;flex-direction:column;gap:3px;font-size:.92em}
 .bavar .where{opacity:.7;font-size:.9em}.bavar .crest{color:#ffcf6a;font-weight:700}
 .balook img{image-rendering:auto;height:220px;width:auto}
+.gn .band>h4,.gn .band>.lede,.gn .band>.note{margin-left:max(0px,calc((100% - 1240px)/2))}.gn .band>.balook,.gn .band>.bashields,.gn .band>.bavars,.gn .band>.recipes,.gn .band>.rgset,.gn .band>.wlhead{margin-left:auto;margin-right:auto}.gn .band>.wlhead{margin-bottom:18px}.rgset{display:flex;flex-wrap:wrap;gap:28px;align-items:center;margin-top:34px;scroll-margin-top:80px}.rgset figure{margin:0}.rgset figure img{image-rendering:auto;height:220px;width:auto;display:block}.rgset>div{flex:1;min-width:260px;max-width:70ch}.gn .rgset h4{margin:0;font-size:1.5em}.rgfull{margin-top:14px}.rgfull b{display:block;color:#f2c14e}
 .wlhead{display:flex;flex-wrap:wrap;gap:24px;align-items:center}.wlhead img{image-rendering:auto;height:300px;width:auto}.wlhead .lede{flex:1;min-width:260px}.balook figcaption{font-size:.9em;opacity:.8;margin-top:6px}
 .gz{--panel:#3a2a10;--acc:#ffc23d;background:#21170a;color:#fff4dc}
 .gz .hero{background:#8a5a12;color:#fff8e6}.gz .hero .figs b{color:#ffe27a}
