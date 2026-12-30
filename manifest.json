@@ -1,5 +1,5 @@
 {
- "version": "dfaed3c855eb1ea2",
+ "version": "9e45ba757f19a7a7",
  "files": [
   {
    "path": "index.html",
@@ -23,8 +23,8 @@
   },
   {
    "path": "delight.html",
-   "sha256": "f511180d324f7806101cb4c3814db1b7c5acc42e1f28cb994af6c8a293d6dfea",
-   "size": 585850
+   "sha256": "e1a251e6161cdab531f955880ec217802908ff717d08eaf44b8a08b1aa752d6f",
+   "size": 583887
   },
   {
    "path": "ender.html",
@@ -68,8 +68,8 @@
   },
   {
    "path": "progression.html",
-   "sha256": "b5de62cf1fadc9e87ac149ec22f8d907c24608925a48a34553f46a31b8adc3d9",
-   "size": 74461
+   "sha256": "dadbbb1ebb0e6e79567af6a2423cede09f90080588d5428eed4e43dbacad90f1",
+   "size": 74440
   },
   {
    "path": "relics.html",
@@ -93,8 +93,8 @@
   },
   {
    "path": "tidebound.html",
-   "sha256": "d36dffd278f667dd7da583e7d856c4fa6980c9fb2d22ab983d67f00a5433d0b9",
-   "size": 34780
+   "sha256": "2413c2e9f2d0cbfb970a620a745f38e60df01707dc756e1e91336ef53ca1f861",
+   "size": 34761
   },
   {
    "path": "titans.html",
@@ -118,8 +118,8 @@
   },
   {
    "path": "search-index.js",
-   "sha256": "7b112ef48652721c4a30410d63b9d93156757c35eb2ec266e1dab3910ecdfbac",
-   "size": 609214
+   "sha256": "9b963560ff0493e86c894a412068cc4426ac416fe905489f9a4127717958d011",
+   "size": 608306
   },
   {
    "path": "search.js",
