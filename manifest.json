@@ -1,5 +1,5 @@
 {
- "version": "67a7dc29aeb54210",
+ "version": "b9542a30d8ccbf55",
  "files": [
   {
    "path": "index.html",
@@ -443,8 +443,8 @@
   },
   {
    "path": "img/ba_royal_trim.png",
-   "sha256": "bccb7a62076ac22a7a6ba612232bb4730abb07316a75f17978da309f19d1896e",
-   "size": 759
+   "sha256": "d9b3631c6c0d26f348875c683ef9914f5d4407aadc980e8bdeab9f1ce8136336",
+   "size": 2461
   },
   {
    "path": "img/ba_sunlord_boots.png",
