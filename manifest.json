@@ -1,5 +1,5 @@
 {
- "version": "b333e4edcf9bec1e",
+ "version": "421bf2cf54f97db1",
  "files": [
   {
    "path": "index.html",
@@ -88,8 +88,8 @@
   },
   {
    "path": "stellarity.html",
-   "sha256": "cb3486875e178efd8d28154aa455295721c78f34bd2da919f981dee2648d31a8",
-   "size": 216825
+   "sha256": "ea25968e1b2698ab3bfdcac3c4003e88ed8a181ffe80416d7bb8a1993de06b16",
+   "size": 217544
   },
   {
    "path": "tidebound.html",
@@ -118,8 +118,8 @@
   },
   {
    "path": "search-index.js",
-   "sha256": "663a6efd5e68bd01cec6f321c84cd39c5ee42fe6456af678cc3bac1a78d25916",
-   "size": 598859
+   "sha256": "daf05a8295d4910e0a49cb6c6bde1d1589711055cd0b7c24c83758f336138c7a",
+   "size": 598928
   },
   {
    "path": "search.js",
@@ -3977,11 +3977,6 @@
    "size": 881
   },
   {
-   "path": "img/st_shulker_body.png",
-   "sha256": "5976701bd3770887620109c8928c65b5a0580d7f303bb85d33451a93215df24c",
-   "size": 590
-  },
-  {
    "path": "img/st_starlight_soot.png",
    "sha256": "100128481a69d3794860c5fab26d0e88064a60e262df32b4dfe59d56b73329fe",
    "size": 691
@@ -4030,6 +4025,11 @@
    "path": "img/stg_empress_radiant.gif",
    "sha256": "c9378898f4a72bb19aa4673014b100924e8ea97169e8c67ea6bc2e74428c391f",
    "size": 309150
+  },
+  {
+   "path": "img/stg_shulking.webp",
+   "sha256": "e8ddd260417bc58b8ba2159846ce1dd67a63ad5a6ba886b9def6944f190655b8",
+   "size": 189562
   },
   {
    "path": "img/stg_void_fishing.png",
